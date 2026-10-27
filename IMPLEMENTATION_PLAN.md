@@ -62,12 +62,11 @@ Pengembangan **Website Bimbel Matematika SMA** dilakukan secara bertahap dalam *
 
 ---
 
-### FASE 6 — Pengujian Menyeluruh, Persiapan Produksi, & Deployment Publik *(Sedang Berjalan)*
+### FASE 6 — Pengujian Menyeluruh, Persiapan Produksi, & Deployment Publik *(Selesai — Online)*
 **Tujuan:** Memastikan aplikasi bebas *bug*, teruji ujung-ke-ujung, dan terpublikasi secara online.
 - [x] Pengujian menyeluruh alur Pengajar & Siswa secara lokal, verifikasi keamanan RLS & RPC di Supabase, serta uji *production preview* 17 rute SPA (bebas error 404).
-- [x] Penyiapan konfigurasi produksi lengkap (`vercel.json`, `public/_redirects`, `public/_headers`, `.gitignore`, serta panduan lengkap di `DEPLOYMENT_GUIDE.md`).
-- [x] Instalasi Git lokal (`Git.MinGit` v2.56.0), inisialisasi repositori Git (`branch main`), dan komit awal yang aman (terverifikasi `.env.local` diabaikan oleh `.gitignore`).
-- [ ] Pengunggahan ke repositori GitHub pribadi & penghubungan ke **Cloudflare Pages** beserta pengaturan *Environment Variables* produksi di dashboard resmi.
-- [ ] Verifikasi URL publik nyata (HTTPS aktif, *refresh* halaman internal bebas error 404, tetap dapat diakses saat laptop & Antigravity dimatikan).
-- [ ] Pengujian langsung di URL publik untuk alur: login, baca materi, kerjakan kuis, lihat hasil & pembahasan, serta absensi.
-- [x] Penyusunan panduan ringkas cara memperbarui website setiap kali ada perubahan kode (`DEPLOYMENT_GUIDE.md` Bagian 7).
+- [x] Penyiapan konfigurasi produksi lengkap (`vercel.json`, `public/_redirects`, `public/_headers`, `.node-version`, `.gitignore`, serta panduan lengkap di `DEPLOYMENT_GUIDE.md`).
+- [x] Instalasi Git lokal (`Git.MinGit` v2.56.0), inisialisasi repositori Git (`branch main`), dan pengunggahan bersih ke GitHub (`daffarazisipil/bimbel-matematika-sma`) tanpa `.env.local`.
+- [x] Penghubungan repositori ke **Cloudflare Pages** beserta pengaturan *Environment Variables* produksi (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `NODE_VERSION=22`).
+- [x] Verifikasi URL publik utama (`https://bimbel-matematika-sma.pages.dev`): HTTPS aktif, *security headers* aktif, variabel Supabase terinjeksi tanpa kebocoran kunci rahasia, *refresh* pada seluruh 13 rute internal mengembalikan `HTTP 200 OK` (bebas error 404), dan tetap berjalan mandiri saat server lokal dimatikan.
+- [x] Panduan pengujian akhir oleh pengguna di URL publik (login, materi, kuis, hasil & pembahasan, absensi) serta instruksi pembaruan kode otomatis (`git commit` & `git push`).

@@ -94,7 +94,7 @@ git push -u origin main
 4. Isi konfigurasi build persis seperti berikut:
    - **Project name:** `bimbel-matematika-sma` (atau nama pilihan Anda)
    - **Production branch:** `main`
-   - **Framework preset:** `Vite`
+   - **Framework preset:** `None` *(atau `React (Vite)` jika muncul — preset hanya mengisi otomatis 2 kolom di bawah)*
    - **Build command:** `npm run build`
    - **Build output directory:** `dist`
 5. Pada bagian **Environment variables (advanced)**, klik **Add variable** untuk menambahkan variabel berikut (salin nilainya dari file `.env.local` Anda):
