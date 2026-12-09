@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Mobil ini sedang melaju ke kiri dengan kecepatan awal minus empat meter per detik dan mengalami percepatan minus dua meter per detik kuadrat... Dua kartu analisis di bawah mengomentari gerak mobil tersebut. Coba temukan kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Tanda minus di Fisika itu penunjuk arah ke kiri, bukan otomatis berarti mengerem... Karena panah kecepatan dan panah percepatan sama-sama menunjuk ke kiri, mobil justru didorong makin kencang ke kiri, dari minus empat jadi minus enam, minus delapan, minus sepuluh meter per detik! Mobil baru melambat kalau arah v dan a saling berlawanan.
+
+[jeda panjang 3 detik]
+
+Kartu Kiri justru tepat! Coba perhatikan arah kedua panah di papan tulis: panah v ke kiri dan panah a juga ke kiri... Kalau seseorang yang lagi lari ke kiri kamu dorong lagi ke kiri, dia melambat atau malah makin kencang?
+
+[jeda panjang 3 detik]
+
+Uji penyamaran pertama... Sebuah mobil melaju dua puluh meter per detik di jalan tol lalu melihat penghalang jalan sejauh empat puluh lima meter di depan. Pengemudi langsung mengerem penuh dengan perlambatan konstan lima meter per detik kuadrat, alias a sama dengan minus lima meter per detik kuadrat. Apakah mobil aman berhenti sebelum menabrak?
+
+[jeda panjang 3 detik]
+
+Aman terkendali! Karena waktu pengereman tidak diketahui, Rumus tiga langsung menemukan jarak henti empat puluh meter... Dibanding penghalang di empat puluh lima meter, masih tersisa jarak aman lima meter!
+
+[jeda panjang 3 detik]
+
+Hampir tepat rumusnya, tapi cek lagi pembaginya... Di Rumus tiga ada faktor dua kali a, jadi dua dikali minus lima sama dengan minus sepuluh, bukan minus delapan. Coba hitung ulang empat ratus dibagi sepuluh!
+
+[jeda panjang 3 detik]
+
+Belum tepat! Coba substitusi ke v t kuadrat sama dengan v nol kuadrat ditambah dua a delta eks, dengan v t nol, v nol dua puluh, dan a minus lima... Jarak hentinya jatuh tepat di angka bulat yang lebih pendek dari empat puluh lima meter!
+
+[jeda panjang 3 detik]
+
+Uji penyamaran kedua... Mobil pelanggar melaju konstan sepuluh meter per detik melewati pos polisi di eks sama dengan nol. Tepat saat dilewati, motor polisi tancap gas dari diam dengan percepatan konstan empat meter per detik kuadrat. Kapan dan di jarak berapa dari pos motor polisi berhasil menyusul pelanggar?
+
+[jeda panjang 3 detik]
+
+Sempurna! Cukup samakan posisi eks polisi sama dengan eks pelanggar: dua t kuadrat sama dengan sepuluh t, langsung ketemu t sama dengan lima detik pada jarak lima puluh meter... Menariknya, di detik ke-lima itu laju polisi sudah dua puluh meter per detik, dua kali lipat laju pelanggar, untuk menebus ketinggalan di detik-detik awal. Ge El Be Be horizontal tuntas!
+
+[jeda panjang 3 detik]
+
+Hati-hati jebakan klasik! Di dua koma lima detik, kecepatan polisi memang baru menyamai pelanggar di sepuluh meter per detik, tapi posisinya masih jauh tertinggal di belakang... Polisi butuh waktu dua kali lebih lama untuk mengejar ketertinggalan jarak!
+
+[jeda panjang 3 detik]
+
+Terlalu jauh! Coba cek lagi faktor setengah pada Rumus dua: setengah dikali empat dikali t kuadrat menghasilkan dua t kuadrat, bukan satu t kuadrat... Samakan dua t kuadrat sama dengan sepuluh t untuk mendapat waktunya!

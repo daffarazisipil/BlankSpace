@@ -1,0 +1,44 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Keren! Kelihatan ya polanya... kalau searah, mereka saling bantu penuh, empat tambah tiga sama dengan tujuh. Kalau berlawanan, saling menghabisi, empat kurang tiga sama dengan satu. Nah, pas tegak lurus, arahnya miring membentuk segitiga siku-siku, makanya panjangnya jadi lima.
+
+[jeda panjang 3 detik]
+
+Oke, lupakan peti dulu... Bayangin kamu jalan kaki empat langkah ke kanan, lalu belok tiga langkah ke atas. Total capek kakimu memang tujuh langkah, tapi tali lurus dari titik berangkat ke posisimu sekarang, cuma lima langkah miring.
+
+[jeda panjang 3 detik]
+
+Eh, tunggu dulu... Buat gambar gabungan dua panah, mau disambung ujung ke pangkal, atau mulai dari pangkal yang sama, hasilnya pasti identik. Tapi di layar ini, ada satu kartu yang melanggar aturan sampai hasilnya melenceng... Coba klik kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Panjang panah B itu ngawur, harusnya dua kotak malah digambar lima kotak... Begitu panjangnya dibenerin, lihat deh, mau pakai cara sambung atau cara pangkal sama, hasil akhirnya identik seratus persen.
+
+[jeda panjang 3 detik]
+
+Coba cek lagi pelan-pelan... Di kartu kiri, panah A panjangnya dua kotak ke kanan, terus disambung panah B sepanjang dua kotak ke atas, udah bener semua tuh. Sekarang, coba bandingin panjang panah B di kartu kanan.
+
+[jeda panjang 3 detik]
+
+Sekarang, kita balik permainannya... Gimana kalau ada satu tarikan miring, dan kita pengin tahu berapa besar tenaga yang bikin benda geser ke depan, dan berapa yang narik ke atas? Coba nyalakan kedua senter, lalu gerakkan sudut talinya.
+
+[jeda panjang 3 detik]
+
+Lihat efeknya?... Pas talinya makin tegak ke atas, bayangan di lantai makin pendek, artinya tenaga buat narik benda maju makin kecil. Sebaliknya, bayangan di dinding makin panjang, karena hampir semua tenagamu habis buat ngangkat benda ke atas.
+
+[jeda panjang 3 detik]
+
+Kalau yang narik miring ada dua sekaligus, pusing kan kalau ukur sudut satu per satu?... Triknya licik tapi gampang. Pecah dulu pakai bayangan senter, kumpulkan semua yang di lantai dan di dinding, lalu klik kedua tombol aksi di bawah.
+
+[jeda panjang 3 detik]
+
+Tuh kan, balik lagi ke segitiga siku-siku sederhana! Mau ada sepuluh tarikan miring sekalipun, cukup kumpulkan semua jatah mendatarnya dan semua jatah tegaknya, lalu gabungkan terakhir... Nanti pas cuma dikasih sudutnya, kita pakai alat bantu kos untuk sisi samping, dan sin untuk sisi depan.
+
+[jeda panjang 3 detik]
+
+Ingat layar dua tadi ya... Bayangan panah satu narik ke kanan, positif lima, sedangkan bayangan panah dua narik balik ke kiri, minus dua. Karena arahnya berlawanan, mereka saling mengurangi, jadi sisa tarikan ke kanannya tinggal tiga.

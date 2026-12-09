@@ -1,0 +1,173 @@
+import { STUDENT_STUDY_MATERIALS } from './studentDemo'
+import type {
+  ManagedStudentAccount,
+  PracticeExercise,
+  StudyMaterial,
+  TeacherAttendanceSession,
+  TeacherProfile,
+} from '../types/domain'
+
+export const TEACHER_DEMO_PROFILE: TeacherProfile = {
+  name: 'Hendra Wijaya, M.Sc.',
+  specialization: 'Pengajar Matematika & Sains SMA/SMP',
+  teachingLevels: ['SMP', 'SMA'],
+  activeTermLabel: 'Semester Ganjil 2026/2027 (Data Demo)',
+}
+
+export const TEACHER_MATERIALS_DEMO: StudyMaterial[] = STUDENT_STUDY_MATERIALS
+
+export const TEACHER_EXERCISES_DEMO: PracticeExercise[] = [
+  {
+    id: 'tex-1',
+    title: 'Latihan Bab 4: Turunan Fungsi Aljabar (Kelas 11A)',
+    subject: 'Matematika',
+    chapterLabel: 'Bab 4',
+    category: 'Latihan Bab',
+    questionCount: 20,
+    durationMinutes: 35,
+    status: 'Tersedia',
+    sampleQuestion:
+      'Tentukan interval fungsi f(x) = x³ - 6x² + 9x + 1 naik dan turun.',
+  },
+  {
+    id: 'tex-2',
+    title: 'Latihan Terbimbing SPLDV (Kelas 8 Reguler)',
+    subject: 'Matematika',
+    chapterLabel: 'Bab 3',
+    category: 'Latihan Bab',
+    questionCount: 15,
+    durationMinutes: 30,
+    status: 'Tersedia',
+    sampleQuestion:
+      'Harga 2 buku dan 3 pensil adalah Rp21.000, sedangkan 3 buku dan 2 pensil Rp24.000. Tentukan harga 1 buku.',
+  },
+  {
+    id: 'tex-3',
+    title: 'Ujian Tengah Semester — Matematika & Sains (Tryout 1)',
+    subject: 'Lintas Mapel',
+    chapterLabel: 'UTS / Tryout 1',
+    category: 'Ujian / Tryout',
+    questionCount: 40,
+    durationMinutes: 90,
+    status: 'Selesai',
+    sampleQuestion:
+      'Paket ujian terukur bobot 60% untuk penghitungan Hasil Studi semester.',
+  },
+  {
+    id: 'tex-4',
+    title: 'Ujian Akhir Semester (Tryout 2 — Persiapan PAS)',
+    subject: 'Lintas Mapel',
+    chapterLabel: 'UAS / Tryout 2',
+    category: 'Ujian / Tryout',
+    questionCount: 45,
+    durationMinutes: 90,
+    status: 'Terjadwal',
+    scheduledDateLabel: 'Sabtu, 12 Desember 2026 • 09.00 WIB',
+    sampleQuestion:
+      'Jadwal ujian akhir semester (pengelolaan soal aktif pada Fase 2 Supabase).',
+  },
+]
+
+export const TEACHER_ATTENDANCE_SESSIONS_DEMO: TeacherAttendanceSession[] = [
+  {
+    id: 'tatt-1',
+    dateLabel: 'Senin, 30 November 2026',
+    timeLabel: '19.00 – 20.30 WIB',
+    className: 'Matematika Wajib & Lanjut — Kelas 11A',
+    topic: 'Aplikasi Turunan: Nilai Maksimum & Minimum',
+    presentCount: 16,
+    excusedCount: 1,
+    absentCount: 1,
+    totalStudents: 18,
+  },
+  {
+    id: 'tatt-2',
+    dateLabel: 'Sabtu, 28 November 2026',
+    timeLabel: '17.00 – 18.30 WIB',
+    className: 'Intensif Penalaran SNBT — Kelompok B',
+    topic: 'Analisis Grafik & Rasio Pertumbuhan',
+    presentCount: 19,
+    excusedCount: 1,
+    absentCount: 0,
+    totalStudents: 20,
+  },
+  {
+    id: 'tatt-3',
+    dateLabel: 'Jumat, 27 November 2026',
+    timeLabel: '16.00 – 17.30 WIB',
+    className: 'Matematika Penalaran Aljabar — Kelas 8',
+    topic: 'SPLDV Metode Eliminasi & Substitusi',
+    presentCount: 15,
+    excusedCount: 0,
+    absentCount: 1,
+    totalStudents: 16,
+  },
+]
+
+export const MANAGED_STUDENTS_DEMO: ManagedStudentAccount[] = [
+  {
+    id: 'stu-01',
+    name: 'Nadia Putri Maharani',
+    email: 'nadia.putri@demo-blankspace.id',
+    level: 'SMA',
+    gradeLabel: 'Kelas 11 SMA',
+    attendancePercent: 92,
+    practiceAverage: 83,
+    examAverage: 82,
+    finalAverage: 82,
+    status: 'Aktif',
+    lastLoginLabel: 'Hari ini, 14.20 WIB',
+  },
+  {
+    id: 'stu-02',
+    name: 'Rafi Pratama Nugroho',
+    email: 'rafi.pratama@demo-blankspace.id',
+    level: 'SMA',
+    gradeLabel: 'Kelas 12 SMA',
+    attendancePercent: 95,
+    practiceAverage: 89,
+    examAverage: 91,
+    finalAverage: 90,
+    status: 'Aktif',
+    lastLoginLabel: 'Kemarin, 20.05 WIB',
+  },
+  {
+    id: 'stu-03',
+    name: 'Aulia Rahmawati',
+    email: 'aulia.rahma@demo-blankspace.id',
+    level: 'SMP',
+    gradeLabel: 'Kelas 8 SMP',
+    attendancePercent: 84,
+    practiceAverage: 72,
+    examAverage: 70,
+    finalAverage: 71,
+    status: 'Aktif',
+    lastLoginLabel: '2 hari lalu',
+  },
+  {
+    id: 'stu-04',
+    name: 'Bagas Kurniawan',
+    email: 'bagas.kurniawan@demo-blankspace.id',
+    level: 'SMP',
+    gradeLabel: 'Kelas 9 SMP',
+    attendancePercent: 88,
+    practiceAverage: 79,
+    examAverage: null,
+    finalAverage: 79,
+    status: 'Aktif',
+    lastLoginLabel: '3 hari lalu',
+  },
+  {
+    id: 'stu-05',
+    name: 'Kirana Dewi Lestari',
+    email: 'kirana.dewi@demo-blankspace.id',
+    level: 'SD',
+    gradeLabel: 'Kelas 6 SD',
+    attendancePercent: 96,
+    practiceAverage: 86,
+    examAverage: 88,
+    finalAverage: 87,
+    status: 'Aktif',
+    lastLoginLabel: 'Hari ini, 11.10 WIB',
+  },
+]

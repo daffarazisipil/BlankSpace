@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Di dalam tabung kaca besar yang seluruh udaranya sudah disedot habis alias ruang hampa... bola besi lima kilogram dan sehelai bulu ayam dijatuhkan bersamaan dari ketinggian yang sama. Menurutmu, mana yang sampai dasar tabung duluan?
+
+[jeda panjang 3 detik]
+
+Tepat sekali! Tanpa hambatan udara, Bumi menarik semua benda dengan percepatan jatuh yang sama... sekitar sembilan koma delapan meter per detik kuadrat ke bawah, dan kita bulatkan jadi sepuluh meter per detik kuadrat agar fokus ke fisikanya, tidak peduli berat atau ringannya benda!
+
+[jeda panjang 3 detik]
+
+Itu yang terjadi kalau masih ada udara! Di ruang biasa bulu ayam melayang pelan karena tertahan angin... Coba geser saklar ke Ruang Hampa lalu klik Jatuhkan, dan lihat sendiri apa yang terjadi!
+
+[jeda panjang 3 detik]
+
+Bulu ayam tidak jatuh lebih cepat dari bola besi... tanpa udara, keduanya justru mengalami percepatan gravitasi yang persis sama. Coba uji langsung pakai saklar Ruang Hampa!
+
+[jeda panjang 3 detik]
+
+Banyak orang mengira Gerak Vertikal punya sembilan rumus hafalan baru... Padahal tidak ada satu pun rumus baru! Putar jalanan Ge El Be Be tadi sembilan puluh derajat ke atas di Fase A, lalu uji tiga kasus gerak vertikal di Fase B untuk melihat bahwa hanya kecepatan awalnya saja yang berubah.
+
+[jeda panjang 3 detik]
+
+Mantap! Dengan konvensi tanda vektor yang konsisten, atas positif dan bawah negatif, percepatan gravitasi selalu a sama dengan minus g, yaitu minus sepuluh meter per detik kuadrat... Mau jatuh bebas, lempar ke bawah, atau lempar ke atas, ketiga persamaan Ge El Be Be dasarnya sama persis, cukup atur nilai v nol!
+
+[jeda panjang 3 detik]
+
+Sebuah batu dilepaskan begitu saja, v nol sama dengan nol, dari atap gedung setinggi empat puluh lima meter... Geser slider waktu sampai tiga detik dan amati jarak antar detik yang makin melebar serta bagaimana rumus Ge El Be Be dasar langsung menemukan waktunya!
+
+[jeda panjang 3 detik]
+
+Pas banget! Tanpa menghafal rumus pintas akar dua ha per ge, cukup masukkan delta y sama dengan minus empat puluh lima meter dan v nol sama dengan nol ke rumus Ge El Be Be dasar... langsung ketemu t sama dengan tiga detik dan kecepatan tepat sebelum menyentuh tanah v t sama dengan minus tiga puluh meter per detik ke bawah!
+
+[jeda panjang 3 detik]
+
+Ingat definisi perpindahan: posisi akhir dikurangi posisi awal... Karena batu mulai di atap empat puluh lima meter dan berakhir di tanah nol meter, perpindahannya adalah nol dikurangi empat puluh lima sama dengan minus empat puluh lima meter. Bertanda minus karena arahnya turun ke bawah!
+
+[jeda panjang 3 detik]
+
+Sekarang bola dilempar tegak lurus ke atas dari tanah dengan v nol plus dua puluh meter per detik... Geser slider waktu dari nol sampai empat detik, perhatikan panah kecepatan dan panah gravitasi tepat di Titik Puncak pada dua detik, serta simetri naik turunnya!
+
+[jeda panjang 3 detik]
+
+Keren! Gerak lempar ke atas itu simetris sempurna... butuh dua detik untuk naik ke puncak dua puluh meter, saat v nol tapi g tetap minus sepuluh meter per detik kuadrat ke bawah, dan persis dua detik lagi untuk turun kembali ke tanah dengan laju yang sama tapi arah berbalik!

@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Di atas tebing setinggi empat puluh lima meter, Bola A dijatuhkan lurus ke bawah tanpa dorongan, jadi ve nol sama dengan nol... sedangkan di detik yang sama, Bola B ditembakkan lurus mendatar ke kanan dengan kecepatan dua puluh meter per detik, dengan ge sama dengan sepuluh meter per detik kuadrat. Menurut kamu, mana yang menyentuh tanah duluan?
+
+[jeda panjang 3 detik]
+
+Tepat banget! Lihat garis putus-putus horizontal yang menghubungkan kedua bola tiap detik... ketinggian mereka selalu persis sejajar, empat puluh meter, dua puluh lima meter, lalu nol meter pada tiga detik. Gerak ke samping tidak pernah menghambat maupun mempercepat gerak jatuh, karena Sumbu eks dan Sumbu ye seratus persen saling bebas!
+
+[jeda panjang 3 detik]
+
+Sekilas memang terasa Bola A menempuh jalan lebih pendek... Tapi ingat, gravitasi hanya menarik ke bawah. Kecepatan awal ke bawah Bola A dan Bola B sama-sama nol meter per detik. Coba lihat lagi, siapa yang benar-benar jatuh lebih cepat?
+
+[jeda panjang 3 detik]
+
+Ditembak kencang ke kanan cuma membuat Bola B mendarat lebih jauh ke samping sebesar enam puluh meter, bukan membuatnya melayang lebih lama di udara... Tarikan gravitasi ke bawahnya sama persis dengan Bola A!
+
+[jeda panjang 3 detik]
+
+Bola ditendang miring dua puluh lima meter per detik pada sudut lima puluh tiga derajat, dengan kos lima puluh tiga derajat nol koma enam, dan sin lima puluh tiga derajat nol koma delapan... Nyalakan dua senter di Fase A untuk memecah geraknya jadi bayangan eks dan bayangan ye, lalu putar atau geser slider waktu di Fase B untuk melihat bahwa Parabola itu murni gabungan Ge El Be dan Gerak Vertikal!
+
+[jeda panjang 3 detik]
+
+Mantap! Tidak ada rumus parabola baru yang perlu kita hafal... bayangan kuning di lantai selalu maju konstan lima belas meter tiap detik seperti Ge El Be, sedangkan bayangan merah muda di tembok naik turun persis seperti Gerak Vertikal, dari plus dua puluh, plus sepuluh, nol, minus sepuluh, sampai minus dua puluh meter per detik!
+
+[jeda panjang 3 detik]
+
+Lihat arah panah gravitasi ge... dia selalu menunjuk lurus ke bawah sepanjang Sumbu ye. Selama kita mengabaikan angin, tidak ada tarikan apa pun ke kiri maupun ke kanan pada Sumbu eks, jadi laju mendatar ve eks tetap awet konstan!
+
+[jeda panjang 3 detik]
+
+Pakai bola yang sama, ve eks lima belas meter per detik, ve nol ye dua puluh meter per detik, dan ge sama dengan sepuluh meter per detik kuadrat... Kita tidak perlu menghafal rumus puncak maupun rumus jarak terjauh. Ikuti tiga langkah klik ini untuk menurunkannya langsung dari Gerak Vertikal dan Ge El Be!
+
+[jeda panjang 3 detik]
+
+Gampang banget kan? Dari Sumbu ye, ketemu waktu puncak dua detik dan tinggi maksimum dua puluh meter... Karena lintasan simetris, total waktu di udara empat detik, tinggal dikalikan ve eks lima belas meter per detik di Sumbu eks, langsung ketemu jarak terjauh enam puluh meter!
+
+[jeda panjang 3 detik]
+
+Sekarang uji meriam bersudut dengan kecepatan tembak tetap dua puluh meter per detik!... Tembakkan minimal tiga sudut berbeda, coba empat puluh lima derajat serta pasangan sudut yang jumlahnya sembilan puluh derajat seperti tiga puluh dan enam puluh derajat, atau lima belas dan tujuh puluh lima derajat, lalu amati titik mendaratnya!
+
+[jeda panjang 3 detik]
+
+Keren! Sudut empat puluh lima derajat memberi jarak terjauh maksimum empat puluh meter karena kompromi paling pas antara melayang lama dan maju cepat... Sementara pasangan sudut komplemen yang jumlahnya sembilan puluh derajat, seperti tiga puluh dan enam puluh derajat, atau lima belas dan tujuh puluh lima derajat, selalu jatuh di titik mendarat yang persis sama!

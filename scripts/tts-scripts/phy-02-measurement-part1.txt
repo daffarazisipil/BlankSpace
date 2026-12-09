@@ -1,0 +1,44 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Bayangin kamu mau pesan papan kayu buat nutup celah meja... Kamu ukur pakai tanganmu pas lima jengkal, lalu telepon tukang kayu dewasa, Bang, potongin lima jengkal ya. Pas kayunya datang, kira-kira gimana nasibnya?
+
+[jeda panjang 3 detik]
+
+Tepat! Jengkal tiap orang ukurannya beda-beda... Makanya, manusia sedunia akhirnya sepakat bikin ukuran standar yang sama persis, kayak meter, detik, dan kilogram, biar nggak ada drama salah potong.
+
+[jeda panjang 3 detik]
+
+Coba bandingin ukuran telapak tangan mereka berdua... Tangan tukang kayunya jauh lebih lebar, jadi lima jengkal versi dia bakal jauh lebih panjang daripada lima jengkal punyamu.
+
+[jeda panjang 3 detik]
+
+Sekilas angkanya sama-sama lima, tapi alat ukurnya beda ukuran! Karena jengkal orang dewasa lebih lebar, lima jengkal versi tukang kayu bakal jauh lebih panjang dari celah mejamu.
+
+[jeda panjang 3 detik]
+
+Angka seratus dua puluh kelihatan jauh lebih gede dari satu koma lima, kan?... Tapi tunggu dulu. Pipa A panjangnya satu koma lima meter, sedangkan Pipa B seratus dua puluh sentimeter. Coba tebak mana yang lebih panjang, lalu samakan satuannya!
+
+[jeda panjang 3 detik]
+
+Kelihatan jelas, kan! Begitu satu koma lima meter diubah jadi seratus lima puluh sentimeter, Pipa A ternyata tiga puluh sentimeter lebih panjang dari Pipa B... Ingat prinsip ini ya, angka tanpa satuan itu buta, selalu samakan bahasa satuannya sebelum membandingkan.
+
+[jeda panjang 3 detik]
+
+Wajar banget ketipu angka seratus dua puluh yang kelihatan lebih besar! Coba klik tombol Ubah ke Satuan Sama di papan, buat lihat ukuran aslinya setelah satu koma lima meter dipecah jadi sentimeter.
+
+[jeda panjang 3 detik]
+
+Sepeda A menempuh jarak lebih jauh, tiga puluh meter, tapi waktunya juga lebih lama, enam detik... Gimana cara tahu mana yang beneran lebih ngebut? Coba potong lintasan mereka, supaya kita lihat jarak dalam satu detik saja.
+
+[jeda panjang 3 detik]
+
+Mantap! Dalam satu detik yang sama, Sepeda B melesat sepuluh meter, sedangkan Sepeda A cuma lima meter... Dengan membagi jarak terhadap waktu, kita baru saja merakit ukuran baru yang adil, bernama kelajuan, dalam meter per detik.
+
+[jeda panjang 3 detik]
+
+Sepeda A memang jalan lebih jauh, tiga puluh meter, tapi dia butuh enam detik! Coba klik Potong Rata per Satu Detik, lalu bandingkan panjang lintasan mereka dalam satu detik saja.

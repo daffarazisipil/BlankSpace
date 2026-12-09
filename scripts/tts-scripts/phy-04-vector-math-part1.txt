@@ -1,0 +1,48 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Perahu ini melaju lurus ke utara tiga meter per detik, tapi pada saat yang sama arus sungai mendorongnya ke timur empat meter per detik... Menurutmu, seberapa cepat laju miring perahu yang sebenarnya?
+
+[jeda panjang 3 detik]
+
+Tepat! Jejak perahunya jadi sisi miring segitiga siku-siku dengan tinggi tiga dan alas empat, jadi panjangnya akar dari tiga kuadrat ditambah empat kuadrat, sama dengan lima meter per detik... Enak kalau panahnya pas tegak lurus sembilan puluh derajat. Gimana kalau ada panah yang miring di sudut nanggung?
+
+[jeda panjang 3 detik]
+
+Kalau arus dan mesinnya searah, baru jadi tiga tambah empat sama dengan tujuh meter per detik... Tapi ini arahnya saling tegak lurus membentuk sudut siku-siku, coba lihat panjang garis miringnya!
+
+[jeda panjang 3 detik]
+
+Hasil satu meter per detik cuma terjadi kalau arusnya persis melawan mesin dari depan, empat kurang tiga... Di sini arusnya mendorong menyamping ke kanan, bukan menahan dari depan.
+
+[jeda panjang 3 detik]
+
+Saat panah miring tiga puluh tujuh derajat, kita pakai dua senter buat melihat bayangan lantai dan temboknya... Mainkan Fase A sampai C untuk menyaksikan lahirnya kos dan sin dari rasio bayangan, lalu turunkan sendiri rumus ef eks dan ef ye tanpa menghafal!
+
+[jeda panjang 3 detik]
+
+Nah, kebongkar kan rahasianya! Kos itu cuma nama untuk rasio samping dibagi miring, dan sin untuk depan dibagi miring... Begitu sudutnya pindah nempel ke dinding ye, sisi samping ikut pindah ke ef ye, jadi bukan hafalan eks selalu kos!
+
+[jeda panjang 3 detik]
+
+Biar makin kebayang, putar panahnya ke dua posisi ekstrem... tidur rata di nol derajat dan berdiri tegak di sembilan puluh derajat. Lihat ke mana seluruh seratus persen panjang bayangannya jatuh!
+
+[jeda panjang 3 detik]
+
+Sekarang masalah kedua... dua panah A dan B membentuk jajargenjang tanpa sudut siku-siku. Ikuti tiga klik penurunan murni dari Pythagoras di Fase A, lalu uji rumusnya di Fase B dan arahkan sudutnya ke enam puluh derajat!
+
+[jeda panjang 3 detik]
+
+Keren! Rumus er sama dengan akar a kuadrat tambah be kuadrat tambah dua a be kos teta ternyata lahir murni dari Pythagoras segitiga besar, plus trik segitiga kecil di ujung kanan, tanpa hafalan identitas... Di enam puluh derajat, lima newton dan tiga newton pas menghasilkan akar empat puluh sembilan, sama dengan tujuh newton!
+
+[jeda panjang 3 detik]
+
+Bagaimana kalau tiga gaya sekaligus menarik satu kotak?... Jalankan langkah tarik tambang sumbu eks dan ye, gabung balik pakai Pythagoras, lalu turunkan cara membaca sudut kemiringannya dari nol!
+
+[jeda panjang 3 detik]
+
+Selesai rapi! Berapa pun jumlah panahnya, cukup pecah ke eks dan ye, tarik tambang per sumbu, lalu gabung balik jadi akar tiga kuadrat tambah empat kuadrat sama dengan lima newton... Rasio naik dibagi maju, yaitu depan per samping sama dengan empat per tiga, itulah yang dinamai tan alfa, arahnya lima puluh tiga derajat!

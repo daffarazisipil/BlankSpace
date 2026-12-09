@@ -1,0 +1,48 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Masalah berikutnya di meja ujian... gimana cara tahu rumus fisika masuk akal atau ngawur saat kamu lupa hafalannya? Pakai tiga label warna, massa berdimensi em, panjang berdimensi el, dan waktu berdimensi te di papan ini, untuk membongkar rumus yang mustahil!
+
+[jeda panjang 3 detik]
+
+Keren! Selama dimensi sisi kiri dan sisi kanan cocok persis setelah dicoret, kayak dimensi em el te pangkat minus dua pada gaya, rumus itu sah secara fisika... Kalau dimensinya beda, kayak el dibanding el per te kuadrat, rumus itu langsung ketahuan salah tanpa perlu hafal.
+
+[jeda panjang 3 detik]
+
+Lihat hasil coretannya... ve dibagi te malah menghasilkan el per te kuadrat, bukan panjang el! Artinya es sama dengan ve per te mustahil secara fisika. Sekarang uji rumus satunya dan lanjut ke uji gaya.
+
+[jeda panjang 3 detik]
+
+Dua tim mengukur pelat logam tipis pakai mikrometer yang sama persis, lalu menghitung luasnya... Salah satu laporan ini punya dua kesalahan fatal sekaligus. Coba klik kartu laporan yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Kartu kanan melewatkan garis bawah nol koma lima milimeter di mikrometer, ditulis tiga koma satu empat padahal tiga koma enam empat milimeter... sekaligus menyalin mentah enam digit kalkulator, delapan koma sembilan empat enam nol nol sentimeter persegi, yang jauh lebih sok teliti dari alat ukurnya.
+
+[jeda panjang 3 detik]
+
+Cek pelan-pelan kartu kiri... garis bawah tiga koma lima milimeter sudah ikut dihitung jadi tiga koma enam empat plus minus nol koma nol nol lima milimeter, dan luasnya juga sudah dibulatkan jujur ke dua angka penting, delapan koma sembilan sentimeter persegi. Sekarang cek kartu kanan!
+
+[jeda panjang 3 detik]
+
+Sekarang masuk bengkel mesin presisi... Kamu diminta mengecek tebal ring baja yang toleransinya sampai nol koma nol satu milimeter. Pilih dulu alat yang paling cocok, lalu pilih laporan pengukuran yang paling jujur!
+
+[jeda panjang 3 detik]
+
+Tepat sasaran! Cuma mikrometer sekrup yang sanggup membaca ketelitian nol koma nol satu milimeter, dan hasil bacanya dua koma lima ditambah nol koma tiga enam, sama dengan dua koma delapan enam plus minus nol koma nol nol lima milimeter... Ring baja ini lulus inspeksi bengkel dengan catatan jujur!
+
+[jeda panjang 3 detik]
+
+Ujian terakhir! Ingat eksperimen bandul di materi paling pertama?... Waktu satu ayunan te besar bergantung pada panjang tali el yang berdimensi el, dan gravitasi ge yang berdimensi el te pangkat minus dua. Tanpa menghafal rumus, mana satu-satunya rumus yang sah secara dimensi?
+
+[jeda panjang 3 detik]
+
+Brilian! Di dalam akar el per ge, dimensi el atas dan bawah saling coret, menyisakan akar te kuadrat yang sama persis dengan waktu te... Jadi te sama dengan dua pi akar el per ge. Kamu baru saja membuktikan rumus fisika kelas atas cuma bermodal logika dimensi!
+
+[jeda panjang 3 detik]
+
+Coba lihat coretan kapurnya! Di dalam akar ge per el, yang tersisa malah satu per te, kebalikan dari waktu... Coba uji rumus satunya biar dimensi kiri dan kanannya pas!

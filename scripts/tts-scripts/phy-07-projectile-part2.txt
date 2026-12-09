@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Foto ini membekukan bola tepat di titik puncak lintasan parabolanya, dengan ve eks lima belas meter per detik dan ge sama dengan minus sepuluh meter per detik kuadrat... Dua kartu analisis di bawah mengomentari kondisi bola di titik puncak. Coba kamu temukan kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Di puncak parabola, yang nol hanyalah kecepatan vertikalnya, yaitu ve ye sama dengan nol... Bola masih melaju penuh ke kanan sebesar ve eks lima belas meter per detik. Kalau kecepatan totalnya ikut nol, bola itu bakal jatuh lurus tegak ke bawah seperti batu, bukan melengkung mulus!
+
+[jeda panjang 3 detik]
+
+Kartu Kiri justru tepat! Perhatikan panah mendatar ve eks di papan tulis... apakah bola di puncak parabola berhenti maju ke kanan, atau tetap bergerak maju sambil berbalik turun?
+
+[jeda panjang 3 detik]
+
+Uji penyamaran pertama... Pesawat kargo terbang lurus mendatar pada ketinggian delapan puluh meter dengan kecepatan tetap lima puluh meter per detik, dengan ge sama dengan sepuluh meter per detik kuadrat. Pilot melepaskan paket bantuan dari pintu kargo sehingga ve nol ye sama dengan nol, dan ve eks sama dengan lima puluh meter per detik. Seberapa jauh sebelum posko target paket harus dilepaskan agar tepat sasaran?
+
+[jeda panjang 3 detik]
+
+Tepat sasaran! Dari Sumbu ye jatuh bebas delapan puluh meter, kita dapat te kuadrat sama dengan enam belas, jadi te sama dengan akar enam belas, yaitu empat detik... Selama empat detik itu paket tetap membawa kecepatan mendatar pesawat lima puluh meter per detik, sehingga meluncur maju dua ratus meter dan mendarat persis di posko!
+
+[jeda panjang 3 detik]
+
+Waktu jatuh dari ketinggian delapan puluh meter bukan delapan detik!... Ingat rumus jatuh bebas, bagi delapan puluh dengan lima dulu menjadi enam belas, lalu tarik akar enam belas untuk mendapat te sama dengan empat detik!
+
+[jeda panjang 3 detik]
+
+Kalau dilepas tepat di atas target nol meter, paket bakal meleset jauh ke depan!... Begitu dilepas dari pesawat yang ngebut lima puluh meter per detik, paket ikut membawa kecepatan mendatar lima puluh meter per detik ke depan.
+
+[jeda panjang 3 detik]
+
+Uji penyamaran kedua... Bola ditendang dari tanah dengan kecepatan awal dua puluh lima meter per detik pada sudut tiga puluh tujuh derajat, dengan kos tiga puluh tujuh derajat nol koma delapan, sin tiga puluh tujuh derajat nol koma enam, dan ge sama dengan sepuluh meter per detik kuadrat. Tepat sejauh dua puluh meter di depannya berdiri tembok setinggi delapan meter. Apakah bola berhasil melewati atas tembok atau menabrak?
+
+[jeda panjang 3 detik]
+
+Gol indah! Pecah kecepatan awal menjadi ve eks dua puluh meter per detik dan ve nol ye lima belas meter per detik... Untuk menempuh jarak dua puluh meter sampai tembok butuh tepat satu detik, dan pada satu detik ketinggian bola adalah sepuluh meter, lolos dua meter di atas tembok delapan meter! Selamat, Wilayah satu Kinematika resmi tuntas!
+
+[jeda panjang 3 detik]
+
+Cek lagi ve nol ye-nya! Karena sudutnya tiga puluh tujuh derajat, ve nol ye bernilai dua puluh lima dikali nol koma enam, sama dengan lima belas meter per detik... Di satu detik, hitung lima belas dikurangi lima, hasilnya jauh di atas enam meter!
+
+[jeda panjang 3 detik]
+
+Hampir! Cek lagi pengurangan setengah dikali sepuluh dikali satu kuadrat, yaitu lima meter, dari lima belas meter... Bola berada di ketinggian sepuluh meter, bukan delapan meter, jadi masih ada celah aman di atas ujung tembok!

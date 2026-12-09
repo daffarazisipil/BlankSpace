@@ -1,0 +1,40 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Sama persis kayak milih jajan paling murah di warung... Jangan lihat harga totalnya, cek harga per satu bungkusnya. Di fisika, kecepatan itu ya jatah jarak per satu detik.
+
+[jeda panjang 3 detik]
+
+Eh, penggarisnya patah di ujung nol, jadi baloknya ditaruh mulai dari angka dua... Ada dua orang yang mencatat panjang balok ini, tapi salah satunya ketipu mata sendiri. Coba klik kartu yang catatannya keliru!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Panjang itu jarak antara ujung akhir dan titik awal, enam koma lima dikurangi dua, sama dengan empat koma lima sentimeter... bukan sekadar angka terakhir yang kebaca mata.
+
+[jeda panjang 3 detik]
+
+Cek lagi pelan-pelan... Di kartu kiri, dia sudah mengurangi ujung akhir enam koma lima dengan titik awal dua, sehingga dapat empat koma lima sentimeter. Udah tepat banget tuh! Sekarang, coba lihat kartu kanan.
+
+[jeda panjang 3 detik]
+
+Keren! Sekarang kamu udah paham kenapa angka butuh satuan baku, gimana merakit besaran gabungan, dan cara baca alat biar nggak ketipu... Tapi ada satu masalah lagi nih. Gimana kalau dua hasil ukuran yang kita punya, ternyata punya arah yang beda?
+
+[jeda panjang 3 detik]
+
+Satu ujian penyamaran lagi, sebelum kita melompat ke rahasia arah di topik berikutnya!
+
+[jeda panjang 3 detik]
+
+Terakhir, lupakan penggaris sama sepeda tadi... Kamu mau sewa mobil paling irit. Mobil A butuh empat liter buat enam puluh kilometer, sedangkan Mobil B cuma butuh lima ratus mililiter buat sepuluh kilometer. Tanpa rumus buku paket, mobil mana yang sebenarnya lebih irit?
+
+[jeda panjang 3 detik]
+
+Brilian! Begitu disamakan ke satu liter, Mobil A menempuh enam puluh dibagi empat, sama dengan lima belas kilometer per liter... Sedangkan Mobil B, karena lima ratus mililiter itu setengah liter, bisa menempuh sepuluh dikali dua, sama dengan dua puluh kilometer per liter. Kamu barusan menggabungkan konversi satuan dan perbandingan adil sekaligus!
+
+[jeda panjang 3 detik]
+
+Jangan langsung tergiur angka enam puluh kilometer yang kelihatan besar! Coba klik Samakan ke Satu Liter, buat melihat berapa jauh tiap mobil melaju dengan jatah bensin satu liter yang sama.

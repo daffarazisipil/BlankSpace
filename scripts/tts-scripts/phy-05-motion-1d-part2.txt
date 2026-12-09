@@ -1,0 +1,48 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Perhatikan baik-baik label sumbu tegak grafik ini sebelum menyimpulkan!... Garisnya lurus mendatar di angka empat selama lima detik. Salah satu kesimpulan di bawah jatuh ke jebakan klasik salah baca sumbu. Klik kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Kartu kanan terkecoh mengira ini grafik posisi... Padahal sumbu tegaknya adalah kecepatan ve, jadi garis datar di angka empat artinya benda terus melaju stabil empat meter per detik dan berpindah sejauh dua puluh meter!
+
+[jeda panjang 3 detik]
+
+Cek lagi kartu kiri... karena sumbu tegaknya adalah ve alias kecepatan, garis mendatar di empat meter per detik memang berarti laju konstan dan perpindahannya luas empat kali lima sama dengan dua puluh meter. Bandingkan dengan kartu kanan!
+
+[jeda panjang 3 detik]
+
+Uji penyamaran pertama! Drone survei melaju plus lima meter per detik selama empat detik pertama, lalu berbalik arah minus empat meter per detik selama dua detik berikutnya seperti grafik ve terhadap te di papan... Berapa perpindahan dan jarak tempuh drone setelah enam detik?
+
+[jeda panjang 3 detik]
+
+Mantap! Luas di atas sumbu, plus dua puluh meter, berarti maju, sedangkan luas di bawah sumbu, minus delapan meter, berarti mundur... Jadi perpindahannya plus dua puluh ditambah minus delapan sama dengan plus dua belas meter, sementara total jarak tempuhnya dua puluh ditambah delapan sama dengan dua puluh delapan meter!
+
+[jeda panjang 3 detik]
+
+Total jarak tempuh dua puluh delapan meter sudah benar, tapi ingat blok kedua ada di bawah sumbu waktu, minus empat meter per detik, artinya drone berbalik mundur delapan meter... Perpindahan harus mengurangkan arah mundur.
+
+[jeda panjang 3 detik]
+
+Perpindahan plus dua belas meter sudah pas, tapi jarak tempuh menghitung seluruh panjang lintasan bolak-balik tanpa peduli tanda minus... Jumlahkan dua puluh meter maju dan delapan meter mundur!
+
+[jeda panjang 3 detik]
+
+Misi terakhir! Kereta A berangkat dari Stasiun Barat di nol meter ke timur dengan kecepatan plus dua puluh meter per detik... Bersamaan, Kereta B berangkat dari Stasiun Timur di tiga ratus meter ke barat dengan kecepatan minus sepuluh meter per detik. Kapan dan di mana keduanya berpapasan?
+
+[jeda panjang 3 detik]
+
+Sempurna! Cukup pakai satu prinsip inti berpapasan... posisi sama, eks A sama dengan eks B, jadi dua puluh te sama dengan tiga ratus dikurang sepuluh te. Ketemu tiga puluh te sama dengan tiga ratus, alias te sama dengan sepuluh detik, tepat di dua ratus meter dari Stasiun Barat. Fondasi Kinematika gerak lurusmu tuntas!
+
+[jeda panjang 3 detik]
+
+Angka lima belas detik biasanya muncul kalau cuma dibagi dua puluh meter per detik seolah Kereta B diam... Padahal Kereta B juga melaju mendekat dari timur sepuluh meter per detik, jadi keduanya bertemu lebih cepat!
+
+[jeda panjang 3 detik]
+
+Waktunya sepuluh detik sudah tepat! Tapi hati-hati menukar posisi... seratus meter itu jarak tempuh Kereta B dari timur. Diukur dari Stasiun Barat, Kereta A yang lebih cepat sudah menempuh dua puluh kali sepuluh sama dengan dua ratus meter!

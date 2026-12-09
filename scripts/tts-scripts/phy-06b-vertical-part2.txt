@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Foto ini membekukan sebuah bola tepat di titik tertingginya setelah dilempar lurus ke atas... Dua kartu analisis di bawah mengomentari kondisi bola di puncak tersebut. Coba temukan kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Tepat sasaran! Di titik tertinggi, kecepatan memang sesaat nol untuk berbalik arah, tapi gravitasi Bumi tidak pernah cuti, a tetap minus sepuluh meter per detik kuadrat... Kalau di puncak v sama dengan nol sekaligus a sama dengan nol, bola itu bakal melayang diam selamanya di udara kayak di luar angkasa!
+
+[jeda panjang 3 detik]
+
+Kartu Kiri justru benar! Coba bayangkan apa yang terjadi pada bola jika di puncak kecepatannya nol dan gravitasinya juga ikut nol... apakah bola bisa jatuh kembali ke bawah?
+
+[jeda panjang 3 detik]
+
+Uji penyamaran pertama... Kamu menjatuhkan batu kecil tanpa dorongan, v nol sama dengan nol, ke dalam sumur tua yang gelap. Tepat empat detik kemudian batu menyentuh permukaan air. Dengan g sepuluh meter per detik kuadrat, berapa kedalaman sumur dan laju batu saat menyentuh air?
+
+[jeda panjang 3 detik]
+
+Jitu! Pakai rumus Ge El Be Be dasar dengan v nol sama dengan nol dan t empat detik... delta y sama dengan minus setengah dikali sepuluh dikali empat kuadrat, hasilnya minus delapan puluh meter alias kedalaman delapan puluh meter, dan kecepatan akhirnya minus empat puluh meter per detik alias laju empat puluh meter per detik ke bawah!
+
+[jeda panjang 3 detik]
+
+Lajunya memang empat puluh meter per detik, tapi cek lagi kuadrat waktunya saat menghitung kedalaman... Pada setengah g t kuadrat, nilai t sama dengan empat harus dikuadratkan menjadi enam belas, lalu dikali lima!
+
+[jeda panjang 3 detik]
+
+Jangan lupa faktor setengah di setengah g t kuadrat!... Dan untuk laju akhir setelah empat detik dengan g sepuluh meter per detik kuadrat, kalikan sepuluh dikali empat, bukan sepuluh dikali dua!
+
+[jeda panjang 3 detik]
+
+Uji penyamaran kedua... Dari tepi atap gedung setinggi dua puluh lima meter, kamu melempar bola lurus ke atas dengan kecepatan awal plus dua puluh meter per detik. Bola naik ke puncak, lalu jatuh melewati atap sampai menghantam tanah di bawah. Berapa total waktu bola melayang di udara?
+
+[jeda panjang 3 detik]
+
+Luar biasa! Inilah kekuatan konvensi tanda vektor... cukup masukkan delta y sama dengan minus dua puluh lima meter ke satu persamaan Ge El Be Be, langsung ketemu t sama dengan lima detik tanpa perlu memecah soal jadi tahap naik dan turun secara terpisah. Gerak Vertikal tuntas!
+
+[jeda panjang 3 detik]
+
+Di empat detik, bola baru kembali melewati ketinggian atap gedung di dua puluh lima meter, belum jatuh sampai ke tanah di bawahnya... Masih perlu waktu ekstra untuk turun dua puluh lima meter lagi!
+
+[jeda panjang 3 detik]
+
+Di tiga detik bola bahkan masih di atas ketinggian atap!... Masukkan delta y sama dengan minus dua puluh lima meter dan v nol plus dua puluh meter per detik ke persamaan delta y sama dengan v nol t dikurangi setengah g t kuadrat, lalu faktorkan persamaan kuadratnya!

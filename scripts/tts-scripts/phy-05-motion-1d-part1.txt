@@ -1,0 +1,48 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Selamat datang di Kinematika! Di wilayah ini kita fokus mengamati bagaimana benda bergerak dulu tanpa memedulikan gaya dorongnya... Kurir ini jalan lurus ke timur empat puluh meter lalu balik mundur ke barat tiga puluh meter dalam sepuluh detik. Dari titik start, berapa perpindahan bersih kurir sekarang?
+
+[jeda panjang 3 detik]
+
+Tepat! Total tapak kakinya memang tujuh puluh meter, itu jarak yang bersifat skalar... tapi posisi akhirnya cuma geser plus sepuluh meter ke timur dari start, itu perpindahan yang bersifat vektor. Karena dibagi sepuluh detik, kelajuannya tujuh meter per detik, sedangkan kecepatannya cuma plus satu meter per detik ke timur!
+
+[jeda panjang 3 detik]
+
+Angka tujuh puluh meter, empat puluh ditambah tiga puluh, itu total panjang tapak kaki alias jarak tempuh... Yang ditanya adalah perpindahan bersih dari titik start sampai posisi akhir sekarang!
+
+[jeda panjang 3 detik]
+
+Perpindahan baru jadi nol meter kalau kurir mundur penuh empat puluh meter balik tepat ke titik start... Di sini dia baru mundur tiga puluh meter, jadi masih tersisa di sebelah timur start!
+
+[jeda panjang 3 detik]
+
+Daripada cuma menebak gerak benda lewat cerita, fisika merekam posisi tiap detik ke dalam grafik!... Rekam gerak mobil di Fase A, hitung kemiringannya menjadi grafik kecepatan di Fase B, lalu uji empat skenario gerak di Fase C!
+
+[jeda panjang 3 detik]
+
+Keren! Sekarang kamu bisa baca bahasa grafik langsung dari polanya... kemiringan grafik eks terhadap te adalah kecepatan. Makin curam makin ngebut, datar artinya diam, miring turun artinya mundur, dan di grafik ve terhadap te, gerak beraturan selalu berupa garis mendatar!
+
+[jeda panjang 3 detik]
+
+Kalau kemiringan grafik eks terhadap te menghasilkan kecepatan, bagaimana cara membalik bacaan dari grafik ve terhadap te kembali ke perpindahan?... Geser slider waktu sampai lima detik dan lihat kecocokan luas arsiran dengan posisi mobil!
+
+[jeda panjang 3 detik]
+
+Pas banget! Setiap satu detik muncul satu blok seluas empat meter... jadi dalam lima detik, luas total di bawah garis ve terhadap te adalah empat kali lima sama dengan dua puluh meter, sama persis dengan jarak tempuh mobil di lintasan!
+
+[jeda panjang 3 detik]
+
+Ingat trik detektor dimensi di materi sebelumnya?... Luas persegi panjang itu tinggi dikali lebar. Begitu satuan tinggi meter per detik dikalikan satuan lebar detik, detiknya langsung saling coret dan menyisakan meter!
+
+[jeda panjang 3 detik]
+
+Mobil A melaju enam meter per detik dari titik nol meter mengejar Mobil B yang sudah start duluan di dua puluh meter dengan laju dua meter per detik... Geser slider waktu sampai kedua mobil tepat sejajar dan lihat apa arti titik potong dua garis di grafik eks terhadap te!
+
+[jeda panjang 3 detik]
+
+Ketemu! Titik potong pada grafik eks terhadap te artinya kedua mobil berada di posisi yang persis sama pada waktu yang sama, yaitu eks A sama dengan eks B... Tanpa menghafal rumus kejar-kejaran, aljabar sederhana langsung menemukan te sama dengan lima detik di posisi tiga puluh meter!

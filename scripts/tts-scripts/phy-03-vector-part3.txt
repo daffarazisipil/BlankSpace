@@ -1,0 +1,40 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Selamat ya... Tanpa sadar, dari tadi kamu udah menguasai seluruh fondasi vektor dari nol sampai cara hitungnya! Baru sekarang kita tempelkan nama resminya, biar kalau ketemu di buku atau ujian, kamu langsung ngeh.
+
+[jeda panjang 3 detik]
+
+Simpan insting panah dan bayangan senter ini baik-baik... Sebentar lagi kita bakal pakai lagi, buat membongkar kenapa benda bisa meluncur dan jatuh melengkung.
+
+[jeda panjang 3 detik]
+
+Sekarang, lupakan perahu, peti, dan panah fisika... Kamu lagi buru-buru narik koper berat di bandara, dengan tenaga yang sama persis. Supaya kopernya paling enteng meluncur maju ke depan, gagangnya mending kamu tarik agak rendah dan landai, atau tinggi hampir tegak?
+
+[jeda panjang 3 detik]
+
+Tepat! Makin landai gagangnya, makin besar porsi tenagamu yang benar-benar menarik koper maju... nggak kebuang percuma buat ngangkat koper ke atas.
+
+[jeda panjang 3 detik]
+
+Coba nyalakan senternya deh... Kalau gagangnya hampir tegak, sebagian besar tenagamu malah lari ke atas buat ngangkat koper, bukan narik maju.
+
+[jeda panjang 3 detik]
+
+Ujian terakhir sebelum kita balik ke mindmap... Kamu jadi pilot yang harus terbang lurus ke bandara di Utara, tapi angin samping kencang banget ke Timur, tiga ratus kilometer per jam. Ke arah mana moncong pesawat harus kamu arahkan, supaya sampai tepat di bandara Utara?
+
+[jeda panjang 3 detik]
+
+Brilian! Kamu sengaja mencuri arah ke kiri, supaya bayangan dorongan ke kirimu membatalkan dorongan angin ke kanan... Kalau kamu bisa nebak ini tanpa rumus, selamat ya, otakmu sekarang udah mikir kayak fisikawan beneran.
+
+[jeda panjang 3 detik]
+
+Waduh, kebawa angin sampai lewat bandara! Ingat perahu di layar satu tadi... kalau angin dorong ke kanan, hidung pesawat harus dimiringkan ke arah mana buat ngelawan?
+
+[jeda panjang 3 detik]
+
+Kalau moncongnya ikutan miring ke kanan, pesawatmu makin kencang keseret angin ke Timur! Coba arahkan ke sisi yang melawan dorongan angin.

@@ -1,0 +1,1510 @@
+{
+  "version": "3.0.0",
+  "project": "blankspace",
+  "source": "Google AI Studio TTS (manual batch + ffmpeg smart slicer)",
+  "styleInstructions": "Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.",
+  "batches": [
+    {
+      "batchId": "phy-01-intro-part1",
+      "moduleId": "phy-01-intro",
+      "label": "Apa sih itu Fisika? (Bagian 1: Layar 1-3)",
+      "clipCount": 9
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "moduleId": "phy-01-intro",
+      "label": "Apa sih itu Fisika? (Bagian 2: Layar 4-6)",
+      "clipCount": 9
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "moduleId": "phy-02-measurement",
+      "label": "Cara Alam Diukur & Dibandingkan (Bagian 1: Layar 1-3)",
+      "clipCount": 10
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "moduleId": "phy-02-measurement",
+      "label": "Cara Alam Diukur & Dibandingkan (Bagian 2: Fallback 3 & Layar 4-6)",
+      "clipCount": 9
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "moduleId": "phy-02b-precision",
+      "label": "Seberapa Jujur Alat Ukurmu? (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "moduleId": "phy-02b-precision",
+      "label": "Seberapa Jujur Alat Ukurmu? (Bagian 2: Layar 5-7B)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "moduleId": "phy-03-vector",
+      "label": "Kenapa 4 + 3 Tidak Selalu 7? (Bagian 1: Layar 1-3)",
+      "clipCount": 10
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "moduleId": "phy-03-vector",
+      "label": "Kenapa 4 + 3 Tidak Selalu 7? (Bagian 2: Layar 3-6)",
+      "clipCount": 10
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "moduleId": "phy-03-vector",
+      "label": "Kenapa 4 + 3 Tidak Selalu 7? (Bagian 3: Layar 7-8B)",
+      "clipCount": 9
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "moduleId": "phy-04-vector-math",
+      "label": "Saat Panah Harus Dihitung (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "moduleId": "phy-04-vector-math",
+      "label": "Saat Panah Harus Dihitung (Bagian 2: Layar 5-6B)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "moduleId": "phy-05-motion-1d",
+      "label": "Gerak Lurus & Bahasa Grafik (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "moduleId": "phy-05-motion-1d",
+      "label": "Gerak Lurus & Bahasa Grafik (Bagian 2: Layar 5-7)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "moduleId": "phy-06-glbb",
+      "label": "Saat Kecepatan Berubah — GLBB (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "moduleId": "phy-06-glbb",
+      "label": "Saat Kecepatan Berubah — GLBB (Bagian 2: Layar 5-7)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "moduleId": "phy-06b-vertical",
+      "label": "Jatuh & Lempar — Gerak Vertikal (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "moduleId": "phy-06b-vertical",
+      "label": "Jatuh & Lempar — Gerak Vertikal (Bagian 2: Layar 5-7)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "moduleId": "phy-07-projectile",
+      "label": "Gerak 2 Dimensi — Parabola (Bagian 1: Layar 1-4 & Fallback)",
+      "clipCount": 11
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "moduleId": "phy-07-projectile",
+      "label": "Gerak 2 Dimensi — Parabola (Bagian 2: Layar 5-7)",
+      "clipCount": 11
+    }
+  ],
+  "clips": [
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-01-hook",
+      "outputPath": "public/audio/phy-01-intro/01-hook.mp3",
+      "screenText": "Sebelum ngomongin buku pelajaran yang bikin ngantuk, tes instingmu dulu deh. Bola ini lagi ngebut di atas meja, lalu lewat ujungnya. Menurutmu lintasannya bakal jadi yang mana?",
+      "spokenText": "Sebelum ngomongin buku pelajaran yang bikin ngantuk, tes instingmu dulu deh... Bola ini lagi ngebut di atas meja, lalu lewat ujungnya. Menurutmu, lintasannya bakal jadi yang mana?"
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-01-correct",
+      "outputPath": "public/audio/phy-01-intro/01-correct.mp3",
+      "screenText": "Nah! Tanpa satu pun rumus, otakmu barusan udah nebak masa depan dengan benar. Bola nggak mungkin diam di udara kayak kartun, dia tetap maju sambil ditarik turun.",
+      "spokenText": "Nah! Tanpa satu pun rumus, otakmu barusan udah nebak masa depan dengan benar... Bola nggak mungkin diam di udara kayak kartun, dia tetap maju sambil ditarik turun."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-01-wrong-a",
+      "outputPath": "public/audio/phy-01-intro/01-wrong-a.mp3",
+      "screenText": "Haha, ini logika kartun banget nih! Di dunia nyata, tarikan bumi nggak nunggu dulu. Begitu meja habis, bola langsung mulai turun sambil tetap kebawa laju majunya.",
+      "spokenText": "Haha, ini logika kartun banget nih! Di dunia nyata, tarikan bumi nggak nunggu dulu... Begitu meja habis, bola langsung mulai turun, sambil tetap kebawa laju majunya."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-01-wrong-b",
+      "outputPath": "public/audio/phy-01-intro/01-wrong-b.mp3",
+      "screenText": "Kalau bolanya cuma diam di pinggir baru jatuh lurus. Tapi ini lagi ngebut ke kanan, jadi dorongan majunya masih kebawa pas jatuh.",
+      "spokenText": "Kalau bolanya cuma diam di pinggir, baru jatuh lurus... Tapi ini kan lagi ngebut ke kanan, jadi dorongan majunya masih kebawa pas jatuh."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-02-sandbox",
+      "outputPath": "public/audio/phy-01-intro/02-sandbox.mp3",
+      "screenText": "Banyak orang kira benda berat selalu jatuh lebih dulu. Coba jatuhkan bola besi dan bulu ini saat tabung penuh udara, lalu sedot udaranya sampai kosong dan jatuhkan lagi. Lihat keanehannya!",
+      "spokenText": "Banyak orang kira, benda berat selalu jatuh lebih dulu... Coba jatuhkan bola besi dan bulu ini saat tabung penuh udara, lalu sedot udaranya sampai kosong, dan jatuhkan lagi. Lihat keanehannya!"
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-02-correct",
+      "outputPath": "public/audio/phy-01-intro/02-correct.mp3",
+      "screenText": "Kaget nggak? Tanpa udara yang menghalangi, bola besi dan bulu burung mendarat persis di detik yang sama! Ternyata yang bikin bulu lambat bukan karena dia ringan, tapi karena hambatan udara.",
+      "spokenText": "Kaget nggak?... Tanpa udara yang menghalangi, bola besi dan bulu burung mendarat persis di detik yang sama! Ternyata, yang bikin bulu lambat bukan karena dia ringan, tapi karena hambatan udara."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-02-fallback",
+      "outputPath": "public/audio/phy-01-intro/02-fallback.mp3",
+      "screenText": "Berat kedua kertas ini sama persis! Yang bikin lembaran lambat bukan karena dia ringan, tapi karena dia nabrak banyak udara. Begitu udaranya dibuang, tarikan bumi ternyata adil ke semua benda.",
+      "spokenText": "Berat kedua kertas ini sama persis, lho... Yang bikin kertas lembaran lambat bukan karena dia ringan, tapi karena dia nabrak banyak udara. Begitu udaranya dibuang, tarikan bumi ternyata adil ke semua benda."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-03-sandbox",
+      "outputPath": "public/audio/phy-01-intro/03-sandbox.mp3",
+      "screenText": "Alam ternyata punya aturan yang konsisten. Masalahnya, kata \"kenceng\" buat tiap orang beda-beda. Coba pasang dua alat di bawah ini supaya perdebatan mereka langsung selesai.",
+      "spokenText": "Alam ternyata punya aturan yang konsisten... Masalahnya, kata kenceng buat tiap orang itu beda-beda. Coba pasang dua alat di bawah ini, supaya perdebatan mereka langsung selesai."
+    },
+    {
+      "batchId": "phy-01-intro-part1",
+      "id": "phy-01-intro-03-correct",
+      "outputPath": "public/audio/phy-01-intro/03-correct.mp3",
+      "screenText": "Langsung beres debatnya! Begitu ada penggaris jarak dan stopwatch, opini \"kenceng\" atau \"biasa aja\" berubah jadi fakta angka yang semua orang sepakat: 20 meter dalam 2 detik.",
+      "spokenText": "Langsung beres debatnya! Begitu ada penggaris jarak dan stopwatch, opini kenceng atau biasa aja langsung berubah jadi fakta angka yang semua orang sepakat... dua puluh meter dalam dua detik."
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-04-spot-flaw",
+      "outputPath": "public/audio/phy-01-intro/04-spot-flaw.mp3",
+      "screenText": "Eh, tunggu dulu. Seseorang mau ngebuktiin apakah panjang tali memengaruhi ayunan bandul. Ada dua rancangan percobaan di papan ini, tapi salah satunya nggak adil dan bakal nipu hasilnya. Klik kartu yang janggal!",
+      "spokenText": "Eh, tunggu dulu... Seseorang mau ngebuktiin apakah panjang tali memengaruhi ayunan bandul. Ada dua rancangan percobaan di papan ini, tapi salah satunya nggak adil, dan bakal nipu hasilnya... Coba klik kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-04-correct",
+      "outputPath": "public/audio/phy-01-intro/04-correct.mp3",
+      "screenText": "Jeli! Kalau panjang tali, ukuran bola, dan sudutnya diubah barengan, kita nggak bakal tahu mana penyebab aslinya. Di fisika, ubah satu hal saja biar adil.",
+      "spokenText": "Jeli banget! Kalau panjang tali, ukuran bola, dan sudutnya diubah barengan, kita nggak bakal tahu mana penyebab aslinya... Di fisika, ubah satu hal saja biar adil."
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-04-wrong-left",
+      "outputPath": "public/audio/phy-01-intro/04-wrong-left.mp3",
+      "screenText": "Coba cek lagi pelan-pelan. Di kartu kiri, ukuran bola dan sudut lepasnya sama persis, cuma panjang talinya yang dibedakan, udah adil banget tuh. Sekarang lihat kartu kanan.",
+      "spokenText": "Coba cek lagi pelan-pelan... Di kartu kiri, ukuran bola dan sudut lepasnya sama persis, cuma panjang talinya yang dibedakan, udah adil banget tuh. Sekarang, coba lihat kartu kanan."
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-05-naming",
+      "outputPath": "public/audio/phy-01-intro/05-naming.mp3",
+      "screenText": "Jadi kalau ada yang nanya \"Apa sih itu Fisika?\", jawabannya bukan hafalan rumus! Fisika itu seni membaca aturan tersembunyi alam supaya kita bisa menebak apa yang bakal terjadi. Langkah pertama buat membacanya secara akurat adalah belajar cara mengukur dan membandingkan.",
+      "spokenText": "Jadi, kalau ada yang nanya, apa sih itu fisika?... Jawabannya bukan hafalan rumus! Fisika itu seni membaca aturan tersembunyi alam, supaya kita bisa menebak apa yang bakal terjadi... Langkah pertama buat membacanya secara akurat, adalah belajar cara mengukur dan membandingkan."
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-05-bridge",
+      "outputPath": "public/audio/phy-01-intro/05-bridge.mp3",
+      "screenText": "Sekarang kamu udah punya kacamata fisikawan. Siap uji insting itu di skenario baru tanpa bola dan bandul?",
+      "spokenText": "Sekarang, kamu udah punya kacamata fisikawan... Siap uji insting itu di skenario baru, tanpa bola dan bandul?"
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-06-disguise",
+      "outputPath": "public/audio/phy-01-intro/06-disguise.mp3",
+      "screenText": "Terakhir, lupakan bola dan bandul tadi. Kamu lagi debat sama teman: meniup kopi panas beneran bikin lebih cepat dingin nggak sih? Tanpa satu pun rumus, cara pembuktian mana yang paling valid ala fisikawan?",
+      "spokenText": "Terakhir, lupakan bola dan bandul tadi... Kamu lagi debat sama teman, meniup kopi panas beneran bikin lebih cepat dingin nggak sih? Tanpa satu pun rumus, cara pembuktian mana yang paling valid ala fisikawan?"
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-06-correct",
+      "outputPath": "public/audio/phy-01-intro/06-correct.mp3",
+      "screenText": "Tepat banget! Kamu menjaga semua hal lain tetap sama (cangkir, isi, suhu awal), cuma mengubah satu hal (ditiup vs didiamkan), lalu mengukurnya pakai angka. Selamat, cara berpikirmu udah resmi kayak fisikawan!",
+      "spokenText": "Tepat banget! Kamu menjaga semua hal lain tetap sama, mulai dari cangkir, isi, sampai suhu awal... lalu cuma mengubah satu hal, ditiup lawan didiamkan, dan mengukurnya pakai angka. Selamat ya, cara berpikirmu udah resmi kayak fisikawan!"
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-06-wrong-a",
+      "outputPath": "public/audio/phy-01-intro/06-wrong-a.mp3",
+      "screenText": "Hati-hati, ini jebakan eksperimen nggak adil kayak bandul tadi! Kalau ukuran cangkirnya beda, kita nggak tahu kopi cepat dingin karena ditiup atau karena ukuran cangkirnya.",
+      "spokenText": "Hati-hati, ini jebakan eksperimen nggak adil kayak bandul tadi! Kalau ukuran cangkirnya beda, kita nggak bakal tahu... kopi cepat dingin karena ditiup, atau karena ukuran cangkirnya."
+    },
+    {
+      "batchId": "phy-01-intro-part2",
+      "id": "phy-01-intro-06-wrong-c",
+      "outputPath": "public/audio/phy-01-intro/06-wrong-c.mp3",
+      "screenText": "Wah, lidah itu mirip debat \"kenceng banget\" vs \"biasa aja\" tadi, tiap orang bisa beda rasa, plus nggak ada cangkir pembandingnya. Coba cari cara yang adil dan terukur!",
+      "spokenText": "Wah, lidah itu mirip debat kenceng banget lawan biasa aja tadi... tiap orang bisa beda rasa, plus nggak ada cangkir pembandingnya. Coba cari cara yang adil dan terukur!"
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-01-hook",
+      "outputPath": "public/audio/phy-02-measurement/01-hook.mp3",
+      "screenText": "Bayangin kamu mau pesan papan kayu buat nutup celah meja. Kamu ukur pakai tanganmu pas 5 jengkal, lalu telepon tukang kayu dewasa: \"Bang, potongin 5 jengkal ya.\" Pas kayunya datang, kira-kira gimana nasibnya?",
+      "spokenText": "Bayangin kamu mau pesan papan kayu buat nutup celah meja... Kamu ukur pakai tanganmu pas lima jengkal, lalu telepon tukang kayu dewasa, Bang, potongin lima jengkal ya. Pas kayunya datang, kira-kira gimana nasibnya?"
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-01-correct",
+      "outputPath": "public/audio/phy-02-measurement/01-correct.mp3",
+      "screenText": "Tepat! Jengkal tiap orang ukurannya beda-beda. Makanya manusia sedunia akhirnya sepakat bikin ukuran standar yang sama persis, kayak meter, detik, dan kilogram, biar nggak ada drama salah potong.",
+      "spokenText": "Tepat! Jengkal tiap orang ukurannya beda-beda... Makanya, manusia sedunia akhirnya sepakat bikin ukuran standar yang sama persis, kayak meter, detik, dan kilogram, biar nggak ada drama salah potong."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-01-wrong-short",
+      "outputPath": "public/audio/phy-02-measurement/01-wrong-short.mp3",
+      "screenText": "Coba bandingin ukuran telapak tangan mereka berdua. Tangan tukang kayunya jauh lebih lebar, jadi 5 jengkal versi dia bakal jauh lebih panjang daripada 5 jengkal punyamu.",
+      "spokenText": "Coba bandingin ukuran telapak tangan mereka berdua... Tangan tukang kayunya jauh lebih lebar, jadi lima jengkal versi dia bakal jauh lebih panjang daripada lima jengkal punyamu."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-01-wrong-fit",
+      "outputPath": "public/audio/phy-02-measurement/01-wrong-fit.mp3",
+      "screenText": "Sekilas angkanya sama-sama 5, tapi alat ukurnya beda ukuran! Karena jengkal orang dewasa lebih lebar, 5 jengkal versi tukang kayu bakal jauh lebih panjang dari celah mejamu.",
+      "spokenText": "Sekilas angkanya sama-sama lima, tapi alat ukurnya beda ukuran! Karena jengkal orang dewasa lebih lebar, lima jengkal versi tukang kayu bakal jauh lebih panjang dari celah mejamu."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-02-sandbox",
+      "outputPath": "public/audio/phy-02-measurement/02-sandbox.mp3",
+      "screenText": "Angka 120 kelihatan jauh lebih gede dari 1,5, kan? Tapi tunggu dulu: Pipa A panjangnya 1,5 meter, sedangkan Pipa B 120 sentimeter. Coba tebak mana yang lebih panjang, lalu samakan satuannya!",
+      "spokenText": "Angka seratus dua puluh kelihatan jauh lebih gede dari satu koma lima, kan?... Tapi tunggu dulu. Pipa A panjangnya satu koma lima meter, sedangkan Pipa B seratus dua puluh sentimeter. Coba tebak mana yang lebih panjang, lalu samakan satuannya!"
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-02-correct",
+      "outputPath": "public/audio/phy-02-measurement/02-correct.mp3",
+      "screenText": "Kelihatan jelas kan! Begitu 1,5 meter diubah jadi 150 cm, Pipa A ternyata 30 cm lebih panjang dari Pipa B. Ingat prinsip ini: angka tanpa satuan itu buta, selalu samakan bahasa satuannya sebelum membandingkan.",
+      "spokenText": "Kelihatan jelas, kan! Begitu satu koma lima meter diubah jadi seratus lima puluh sentimeter, Pipa A ternyata tiga puluh sentimeter lebih panjang dari Pipa B... Ingat prinsip ini ya, angka tanpa satuan itu buta, selalu samakan bahasa satuannya sebelum membandingkan."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-02-wrong-b",
+      "outputPath": "public/audio/phy-02-measurement/02-wrong-b.mp3",
+      "screenText": "Wajar banget ketipu angka 120 yang kelihatan lebih besar! Coba klik tombol \"Ubah ke Satuan Sama (cm)\" di papan buat lihat ukuran aslinya setelah 1,5 meter dipecah jadi sentimeter.",
+      "spokenText": "Wajar banget ketipu angka seratus dua puluh yang kelihatan lebih besar! Coba klik tombol Ubah ke Satuan Sama di papan, buat lihat ukuran aslinya setelah satu koma lima meter dipecah jadi sentimeter."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-03-sandbox",
+      "outputPath": "public/audio/phy-02-measurement/03-sandbox.mp3",
+      "screenText": "Sepeda A menempuh jarak lebih jauh (30 meter), tapi waktunya juga lebih lama (6 detik). Gimana cara tahu mana yang beneran lebih ngebut? Coba potong lintasan mereka supaya kita lihat jarak dalam 1 detik saja.",
+      "spokenText": "Sepeda A menempuh jarak lebih jauh, tiga puluh meter, tapi waktunya juga lebih lama, enam detik... Gimana cara tahu mana yang beneran lebih ngebut? Coba potong lintasan mereka, supaya kita lihat jarak dalam satu detik saja."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-03-correct",
+      "outputPath": "public/audio/phy-02-measurement/03-correct.mp3",
+      "screenText": "Mantap! Dalam 1 detik yang sama, Sepeda B melesat 10 meter sedangkan Sepeda A cuma 5 meter. Dengan membagi jarak terhadap waktu, kita baru saja merakit ukuran baru yang adil bernama kelajuan (meter per detik).",
+      "spokenText": "Mantap! Dalam satu detik yang sama, Sepeda B melesat sepuluh meter, sedangkan Sepeda A cuma lima meter... Dengan membagi jarak terhadap waktu, kita baru saja merakit ukuran baru yang adil, bernama kelajuan, dalam meter per detik."
+    },
+    {
+      "batchId": "phy-02-measurement-part1",
+      "id": "phy-02-measurement-03-wrong-a",
+      "outputPath": "public/audio/phy-02-measurement/03-wrong-a.mp3",
+      "screenText": "Sepeda A memang jalan lebih jauh (30 m), tapi dia butuh 6 detik! Coba klik \"Potong Rata per 1 Detik\" lalu bandingkan panjang lintasan mereka dalam 1 detik saja.",
+      "spokenText": "Sepeda A memang jalan lebih jauh, tiga puluh meter, tapi dia butuh enam detik! Coba klik Potong Rata per Satu Detik, lalu bandingkan panjang lintasan mereka dalam satu detik saja."
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-03-fallback",
+      "outputPath": "public/audio/phy-02-measurement/03-fallback.mp3",
+      "screenText": "Sama persis kayak milih jajan paling murah di warung! Jangan lihat harga totalnya, cek harga per 1 bungkusnya. Di fisika, kecepatan itu ya jatah jarak per 1 detik.",
+      "spokenText": "Sama persis kayak milih jajan paling murah di warung... Jangan lihat harga totalnya, cek harga per satu bungkusnya. Di fisika, kecepatan itu ya jatah jarak per satu detik."
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-04-spot-flaw",
+      "outputPath": "public/audio/phy-02-measurement/04-spot-flaw.mp3",
+      "screenText": "Eh, penggarisnya patah di ujung nol, jadi baloknya ditaruh mulai dari angka 2. Ada dua orang yang mencatat panjang balok ini, tapi salah satunya ketipu mata sendiri. Coba klik kartu yang catatannya keliru!",
+      "spokenText": "Eh, penggarisnya patah di ujung nol, jadi baloknya ditaruh mulai dari angka dua... Ada dua orang yang mencatat panjang balok ini, tapi salah satunya ketipu mata sendiri. Coba klik kartu yang catatannya keliru!"
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-04-correct",
+      "outputPath": "public/audio/phy-02-measurement/04-correct.mp3",
+      "screenText": "Jeli banget! Panjang itu jarak antara ujung akhir dan titik awal (6,5 - 2 = 4,5 cm), bukan sekadar angka terakhir yang kebaca mata.",
+      "spokenText": "Jeli banget! Panjang itu jarak antara ujung akhir dan titik awal, enam koma lima dikurangi dua, sama dengan empat koma lima sentimeter... bukan sekadar angka terakhir yang kebaca mata."
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-04-wrong-left",
+      "outputPath": "public/audio/phy-02-measurement/04-wrong-left.mp3",
+      "screenText": "Cek lagi pelan-pelan: di kartu kiri, dia sudah mengurangi ujung akhir 6,5 dengan titik awal 2 sehingga dapat 4,5 cm, udah tepat banget! Sekarang lihat kartu kanan.",
+      "spokenText": "Cek lagi pelan-pelan... Di kartu kiri, dia sudah mengurangi ujung akhir enam koma lima dengan titik awal dua, sehingga dapat empat koma lima sentimeter. Udah tepat banget tuh! Sekarang, coba lihat kartu kanan."
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-05-naming",
+      "outputPath": "public/audio/phy-02-measurement/05-naming.mp3",
+      "screenText": "Keren! Sekarang kamu udah paham kenapa angka butuh satuan baku, gimana merakit besaran gabungan, dan cara baca alat biar nggak ketipu. Tapi ada satu masalah lagi nih: gimana kalau dua hasil ukuran yang kita punya ternyata punya arah yang beda?",
+      "spokenText": "Keren! Sekarang kamu udah paham kenapa angka butuh satuan baku, gimana merakit besaran gabungan, dan cara baca alat biar nggak ketipu... Tapi ada satu masalah lagi nih. Gimana kalau dua hasil ukuran yang kita punya, ternyata punya arah yang beda?"
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-05-bridge",
+      "outputPath": "public/audio/phy-02-measurement/05-bridge.mp3",
+      "screenText": "Satu ujian penyamaran lagi sebelum kita melompat ke rahasia arah di topik berikutnya!",
+      "spokenText": "Satu ujian penyamaran lagi, sebelum kita melompat ke rahasia arah di topik berikutnya!"
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-06-disguise",
+      "outputPath": "public/audio/phy-02-measurement/06-disguise.mp3",
+      "screenText": "Terakhir, lupakan penggaris sama sepeda tadi. Kamu mau sewa mobil paling irit: Mobil A butuh 4 liter buat 60 km, sedangkan Mobil B cuma butuh 500 mililiter buat 10 km. Tanpa rumus buku paket, mobil mana yang sebenarnya lebih irit?",
+      "spokenText": "Terakhir, lupakan penggaris sama sepeda tadi... Kamu mau sewa mobil paling irit. Mobil A butuh empat liter buat enam puluh kilometer, sedangkan Mobil B cuma butuh lima ratus mililiter buat sepuluh kilometer. Tanpa rumus buku paket, mobil mana yang sebenarnya lebih irit?"
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-06-correct",
+      "outputPath": "public/audio/phy-02-measurement/06-correct.mp3",
+      "screenText": "Brilian! Begitu disamakan ke 1 liter, Mobil A menempuh 60 : 4 = 15 km/liter, sedangkan Mobil B (500 ml = 0,5 liter) bisa menempuh 10 x 2 = 20 km/liter. Kamu barusan menggabungkan konversi satuan dan perbandingan adil sekaligus!",
+      "spokenText": "Brilian! Begitu disamakan ke satu liter, Mobil A menempuh enam puluh dibagi empat, sama dengan lima belas kilometer per liter... Sedangkan Mobil B, karena lima ratus mililiter itu setengah liter, bisa menempuh sepuluh dikali dua, sama dengan dua puluh kilometer per liter. Kamu barusan menggabungkan konversi satuan dan perbandingan adil sekaligus!"
+    },
+    {
+      "batchId": "phy-02-measurement-part2",
+      "id": "phy-02-measurement-06-wrong-a",
+      "outputPath": "public/audio/phy-02-measurement/06-wrong-a.mp3",
+      "screenText": "Jangan langsung tergiur angka 60 km yang kelihatan besar! Coba klik \"Samakan ke 1 Liter\" buat melihat berapa jauh tiap mobil melaju dengan jatah bensin 1 liter yang sama.",
+      "spokenText": "Jangan langsung tergiur angka enam puluh kilometer yang kelihatan besar! Coba klik Samakan ke Satu Liter, buat melihat berapa jauh tiap mobil melaju dengan jatah bensin satu liter yang sama."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-01-hook",
+      "outputPath": "public/audio/phy-03-vector/01-hook.mp3",
+      "screenText": "Oke, lupakan dulu rumus yang bikin pusing. Kamu lagi dayung perahu, pengin lurus nyebrang ke dermaga di depan, tapi arus sungainya deras banget ke kanan. Kalau moncong perahumu lurus aja, kira-kira bakal mendarat di mana?",
+      "spokenText": "Oke, lupakan dulu rumus yang bikin pusing... Kamu lagi dayung perahu, pengin lurus nyebrang ke dermaga di depan, tapi arus sungainya deras banget ke kanan. Kalau moncong perahumu lurus aja, kira-kira bakal mendarat di mana?"
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-01-correct",
+      "outputPath": "public/audio/phy-03-vector/01-correct.mp3",
+      "screenText": "Nah, kebayang kan! Kamu dorong lurus ke atas, tapi airnya ikut dorong ke kanan, jadinya melenceng miring. Di alam nyata, kita nggak bisa cuma peduli seberapa kuat dorongannya, tapi juga ke mana arahnya.",
+      "spokenText": "Nah, kebayang kan! Kamu dorong lurus ke atas, tapi airnya ikut dorong ke kanan, jadinya melenceng miring... Di alam nyata, kita nggak bisa cuma peduli seberapa kuat dorongannya, tapi juga ke mana arahnya."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-01-wrong-center",
+      "outputPath": "public/audio/phy-03-vector/01-wrong-center.mp3",
+      "screenText": "Masuk akal sih karena kamu dayung lurus. Tapi coba lihat deh: selama kamu mendayung, air di bawah perahumu ikut jalan ke kanan, persis kayak jalan lurus di atas eskalator samping. Pasti ikut keseret miring, kan?",
+      "spokenText": "Masuk akal sih karena kamu dayung lurus... Tapi coba lihat deh, selama kamu mendayung, air di bawah perahumu ikut jalan ke kanan, persis kayak jalan lurus di atas eskalator samping. Pasti ikut keseret miring, kan?"
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-01-wrong-left",
+      "outputPath": "public/audio/phy-03-vector/01-wrong-left.mp3",
+      "screenText": "Eh, tunggu dulu, coba lihat arah aliran airnya. Arusnya kan mendorong ke kanan, bukan ke kiri. Coba klik sekali lagi ke arah mana perahumu bakal keseret.",
+      "spokenText": "Eh, tunggu dulu... coba lihat arah aliran airnya. Arusnya kan mendorong ke kanan, bukan ke kiri. Coba klik sekali lagi, ke arah mana perahumu bakal keseret."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-02-sandbox",
+      "outputPath": "public/audio/phy-03-vector/02-sandbox.mp3",
+      "screenText": "Biar gampang dilihat mata, dorongan atau kecepatan tadi kita gambar pakai anak panah. Kalau kecepatan 10 ke kanan panjangnya 2 kotak, coba seret ujung panah di bawah supaya jadi 20 ke kiri.",
+      "spokenText": "Biar gampang dilihat mata, dorongan atau kecepatan tadi kita gambar pakai anak panah... Kalau kecepatan sepuluh ke kanan panjangnya dua kotak, coba seret ujung panah di bawah, supaya jadi dua puluh ke kiri."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-02-correct",
+      "outputPath": "public/audio/phy-03-vector/02-correct.mp3",
+      "screenText": "Pas banget! Panjang panah nunjukin seberapa besar nilainya, sementara ujung lancipnya nunjukin ke mana arahnya. Kalau arahnya dibalik ke kiri, di matematika nanti kita cukup kasih tanda minus.",
+      "spokenText": "Pas banget! Panjang panah nunjukin seberapa besar nilainya, sementara ujung lancipnya nunjukin ke mana arahnya... Kalau arahnya dibalik ke kiri, di matematika nanti kita cukup kasih tanda minus."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-02-wrong-dir",
+      "outputPath": "public/audio/phy-03-vector/02-wrong-dir.mp3",
+      "screenText": "Panjangnya udah cakep nih, pas dua kali lipat! Cuma arahnya masih ke kanan, coba balik seret ke sebelah kiri.",
+      "spokenText": "Panjangnya udah cakep nih, pas dua kali lipat! Cuma arahnya masih ke kanan... coba balik seret ke sebelah kiri."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-02-wrong-len",
+      "outputPath": "public/audio/phy-03-vector/02-wrong-len.mp3",
+      "screenText": "Arahnya udah bener ke kiri, tapi panjangnya belum konsisten. Kalau 10 itu 2 kotak, berarti 20 harus sepanjang berapa kotak?",
+      "spokenText": "Arahnya udah bener ke kiri, tapi panjangnya belum konsisten... Kalau sepuluh itu dua kotak, berarti dua puluh harus sepanjang berapa kotak?"
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-02-wrong-both",
+      "outputPath": "public/audio/phy-03-vector/02-wrong-both.mp3",
+      "screenText": "Coba seret ujung panah ke sebelah kiri dulu, lalu hitung panjangnya. Ingat patokan di atas: tiap 10 nilainya 2 kotak.",
+      "spokenText": "Coba seret ujung panah ke sebelah kiri dulu, lalu hitung panjangnya... Ingat patokan di atas, tiap sepuluh nilainya dua kotak."
+    },
+    {
+      "batchId": "phy-03-vector-part1",
+      "id": "phy-03-vector-03-sandbox",
+      "outputPath": "public/audio/phy-03-vector/03-sandbox.mp3",
+      "screenText": "Sekarang kita rusak aturan SD dulu. Ada peti didorong dua orang: satu tenaganya 4 ke kanan, satu lagi 3. Coba putar arah orang kedua sampai kamu nemu gimana 4 dan 3 bisa menghasilkan 7, 1, dan 5.",
+      "spokenText": "Sekarang, kita rusak aturan waktu sekolah dasar dulu... Ada peti didorong dua orang, satu tenaganya empat ke kanan, satu lagi tiga. Coba putar arah orang kedua, sampai kamu nemu gimana empat dan tiga bisa menghasilkan tujuh, satu, dan lima."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-03-correct",
+      "outputPath": "public/audio/phy-03-vector/03-correct.mp3",
+      "screenText": "Keren! Kelihatan ya polanya: kalau searah mereka saling bantu penuh (4 + 3 = 7), kalau berlawanan saling menghabisi (4 - 3 = 1). Pas tegak lurus, arahnya miring membentuk segitiga siku-siku, makanya panjangnya jadi 5.",
+      "spokenText": "Keren! Kelihatan ya polanya... kalau searah, mereka saling bantu penuh, empat tambah tiga sama dengan tujuh. Kalau berlawanan, saling menghabisi, empat kurang tiga sama dengan satu. Nah, pas tegak lurus, arahnya miring membentuk segitiga siku-siku, makanya panjangnya jadi lima."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-03-fallback",
+      "outputPath": "public/audio/phy-03-vector/03-fallback.mp3",
+      "screenText": "Oke, lupakan peti dulu. Bayangin kamu jalan kaki 4 langkah ke kanan, lalu belok 3 langkah ke atas. Total capek kakimu memang 7 langkah, tapi tali lurus dari titik berangkat ke posisimu sekarang cuma 5 langkah miring.",
+      "spokenText": "Oke, lupakan peti dulu... Bayangin kamu jalan kaki empat langkah ke kanan, lalu belok tiga langkah ke atas. Total capek kakimu memang tujuh langkah, tapi tali lurus dari titik berangkat ke posisimu sekarang, cuma lima langkah miring."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-04-spot-flaw",
+      "outputPath": "public/audio/phy-03-vector/04-spot-flaw.mp3",
+      "screenText": "Eh, tunggu dulu. Buat gambar gabungan dua panah, mau disambung ujung-ke-pangkal atau mulai dari pangkal sama hasilnya pasti identik. Tapi di layar ini ada satu kartu yang melanggar aturan sampai hasilnya melenceng. Coba klik kartu yang janggal!",
+      "spokenText": "Eh, tunggu dulu... Buat gambar gabungan dua panah, mau disambung ujung ke pangkal, atau mulai dari pangkal yang sama, hasilnya pasti identik. Tapi di layar ini, ada satu kartu yang melanggar aturan sampai hasilnya melenceng... Coba klik kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-04-correct",
+      "outputPath": "public/audio/phy-03-vector/04-correct.mp3",
+      "screenText": "Jeli banget! Panjang panah B-nya ngawur, harusnya 2 kotak malah digambar 5 kotak. Begitu panjangnya dibenerin, lihat deh: mau pakai cara sambung atau cara pangkal sama, hasil akhirnya identik 100%.",
+      "spokenText": "Jeli banget! Panjang panah B itu ngawur, harusnya dua kotak malah digambar lima kotak... Begitu panjangnya dibenerin, lihat deh, mau pakai cara sambung atau cara pangkal sama, hasil akhirnya identik seratus persen."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-04-wrong-left",
+      "outputPath": "public/audio/phy-03-vector/04-wrong-left.mp3",
+      "screenText": "Coba cek lagi pelan-pelan. Di kartu kiri, A panjangnya 2 kotak ke kanan, terus disambung B sepanjang 2 kotak ke atas, udah bener semua tuh. Sekarang coba bandingin panjang panah B di kartu kanan.",
+      "spokenText": "Coba cek lagi pelan-pelan... Di kartu kiri, panah A panjangnya dua kotak ke kanan, terus disambung panah B sepanjang dua kotak ke atas, udah bener semua tuh. Sekarang, coba bandingin panjang panah B di kartu kanan."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-05-sandbox",
+      "outputPath": "public/audio/phy-03-vector/05-sandbox.mp3",
+      "screenText": "Sekarang kita balik permainannya. Gimana kalau ada satu tarikan miring dan kita pengin tahu berapa besar tenaga yang bikin benda geser ke depan dan berapa yang narik ke atas? Coba nyalakan kedua senter, lalu gerakkan sudut talinya.",
+      "spokenText": "Sekarang, kita balik permainannya... Gimana kalau ada satu tarikan miring, dan kita pengin tahu berapa besar tenaga yang bikin benda geser ke depan, dan berapa yang narik ke atas? Coba nyalakan kedua senter, lalu gerakkan sudut talinya."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-05-correct",
+      "outputPath": "public/audio/phy-03-vector/05-correct.mp3",
+      "screenText": "Lihat efeknya? Pas talinya makin tegak ke atas, bayangan di lantai makin pendek, artinya tenaga buat narik benda maju makin kecil. Sebaliknya, bayangan di dinding makin panjang karena hampir semua tenagamu habis buat ngangkat benda ke atas.",
+      "spokenText": "Lihat efeknya?... Pas talinya makin tegak ke atas, bayangan di lantai makin pendek, artinya tenaga buat narik benda maju makin kecil. Sebaliknya, bayangan di dinding makin panjang, karena hampir semua tenagamu habis buat ngangkat benda ke atas."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-06-sandbox",
+      "outputPath": "public/audio/phy-03-vector/06-sandbox.mp3",
+      "screenText": "Kalau yang narik miring ada dua sekaligus, pusing kan kalau ukur sudut satu-satu? Triknya licik tapi gampang: pecah dulu pakai bayangan senter, kumpulkan semua yang di lantai dan di dinding, lalu klik kedua tombol aksi di bawah.",
+      "spokenText": "Kalau yang narik miring ada dua sekaligus, pusing kan kalau ukur sudut satu per satu?... Triknya licik tapi gampang. Pecah dulu pakai bayangan senter, kumpulkan semua yang di lantai dan di dinding, lalu klik kedua tombol aksi di bawah."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-06-correct",
+      "outputPath": "public/audio/phy-03-vector/06-correct.mp3",
+      "screenText": "Tuh kan, balik lagi ke segitiga siku-siku sederhana! Mau ada sepuluh tarikan miring, cukup kumpulkan semua jatah mendatarnya dan semua jatah tegaknya, lalu gabungkan terakhir. Nanti pas cuma dikasih sudutnya, kita pakai alat bantu cos (samping) dan sin (depan).",
+      "spokenText": "Tuh kan, balik lagi ke segitiga siku-siku sederhana! Mau ada sepuluh tarikan miring sekalipun, cukup kumpulkan semua jatah mendatarnya dan semua jatah tegaknya, lalu gabungkan terakhir... Nanti pas cuma dikasih sudutnya, kita pakai alat bantu kos untuk sisi samping, dan sin untuk sisi depan."
+    },
+    {
+      "batchId": "phy-03-vector-part2",
+      "id": "phy-03-vector-06-fallback",
+      "outputPath": "public/audio/phy-03-vector/06-fallback.mp3",
+      "screenText": "Ingat Layar 2 tadi: bayangan Panah 1 narik ke kanan (+5), sedangkan bayangan Panah 2 narik balik ke kiri (-2). Karena arahnya berlawanan, mereka saling mengurangi, jadi sisa tarikan ke kanannya tinggal 3.",
+      "spokenText": "Ingat layar dua tadi ya... Bayangan panah satu narik ke kanan, positif lima, sedangkan bayangan panah dua narik balik ke kiri, minus dua. Karena arahnya berlawanan, mereka saling mengurangi, jadi sisa tarikan ke kanannya tinggal tiga."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-07-naming",
+      "outputPath": "public/audio/phy-03-vector/07-naming.mp3",
+      "screenText": "Selamat, tanpa sadar dari tadi kamu udah menguasai seluruh fondasi Vektor dari nol sampai cara hitungnya. Baru sekarang kita tempelkan nama resminya biar kalau ketemu di buku atau ujian, kamu langsung ngeh.",
+      "spokenText": "Selamat ya... Tanpa sadar, dari tadi kamu udah menguasai seluruh fondasi vektor dari nol sampai cara hitungnya! Baru sekarang kita tempelkan nama resminya, biar kalau ketemu di buku atau ujian, kamu langsung ngeh."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-07-bridge",
+      "outputPath": "public/audio/phy-03-vector/07-bridge.mp3",
+      "screenText": "Simpan insting panah dan bayangan senter ini baik-baik. Sebentar lagi kita bakal pakai lagi buat membongkar kenapa benda bisa meluncur dan jatuh melengkung.",
+      "spokenText": "Simpan insting panah dan bayangan senter ini baik-baik... Sebentar lagi kita bakal pakai lagi, buat membongkar kenapa benda bisa meluncur dan jatuh melengkung."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08a-disguise",
+      "outputPath": "public/audio/phy-03-vector/08a-disguise.mp3",
+      "screenText": "Sekarang lupakan perahu, peti, dan panah fisika. Kamu lagi buru-buru narik koper berat di bandara dengan tenaga yang sama persis. Supaya kopernya paling enteng meluncur maju ke depan, gagangnya mending kamu tarik agak rendah (landai) atau tinggi hampir tegak?",
+      "spokenText": "Sekarang, lupakan perahu, peti, dan panah fisika... Kamu lagi buru-buru narik koper berat di bandara, dengan tenaga yang sama persis. Supaya kopernya paling enteng meluncur maju ke depan, gagangnya mending kamu tarik agak rendah dan landai, atau tinggi hampir tegak?"
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08a-correct",
+      "outputPath": "public/audio/phy-03-vector/08a-correct.mp3",
+      "screenText": "Tepat! Makin landai gagangnya, makin besar porsi tenagamu yang benar-benar menarik koper maju, nggak kebuang percuma buat ngangkat koper ke atas.",
+      "spokenText": "Tepat! Makin landai gagangnya, makin besar porsi tenagamu yang benar-benar menarik koper maju... nggak kebuang percuma buat ngangkat koper ke atas."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08a-wrong-high",
+      "outputPath": "public/audio/phy-03-vector/08a-wrong-high.mp3",
+      "screenText": "Coba nyalakan senternya deh. Kalau gagangnya hampir tegak, sebagian besar tenagamu malah lari ke atas buat ngangkat koper, bukan narik maju.",
+      "spokenText": "Coba nyalakan senternya deh... Kalau gagangnya hampir tegak, sebagian besar tenagamu malah lari ke atas buat ngangkat koper, bukan narik maju."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08b-disguise",
+      "outputPath": "public/audio/phy-03-vector/08b-disguise.mp3",
+      "screenText": "Ujian terakhir sebelum kita balik ke Mindmap. Kamu jadi pilot yang harus terbang lurus ke bandara di Utara, tapi angin samping kencang banget ke Timur (300 km/jam). Ke arah mana moncong pesawat harus kamu arahkan supaya sampai tepat di bandara Utara?",
+      "spokenText": "Ujian terakhir sebelum kita balik ke mindmap... Kamu jadi pilot yang harus terbang lurus ke bandara di Utara, tapi angin samping kencang banget ke Timur, tiga ratus kilometer per jam. Ke arah mana moncong pesawat harus kamu arahkan, supaya sampai tepat di bandara Utara?"
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08b-correct",
+      "outputPath": "public/audio/phy-03-vector/08b-correct.mp3",
+      "screenText": "Brilian! Kamu sengaja mencuri arah ke kiri supaya bayangan dorongan ke kirimu membatalkan dorongan angin ke kanan. Kalau kamu bisa nebak ini tanpa rumus, selamat, otakmu sekarang udah mikir kayak fisikawan beneran.",
+      "spokenText": "Brilian! Kamu sengaja mencuri arah ke kiri, supaya bayangan dorongan ke kirimu membatalkan dorongan angin ke kanan... Kalau kamu bisa nebak ini tanpa rumus, selamat ya, otakmu sekarang udah mikir kayak fisikawan beneran."
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08b-wrong-north",
+      "outputPath": "public/audio/phy-03-vector/08b-wrong-north.mp3",
+      "screenText": "Waduh, kebawa angin sampai lewat bandara! Ingat perahu di Layar 1 tadi: kalau angin dorong ke kanan, hidung pesawat harus dimiringkan ke arah mana buat ngelawan?",
+      "spokenText": "Waduh, kebawa angin sampai lewat bandara! Ingat perahu di layar satu tadi... kalau angin dorong ke kanan, hidung pesawat harus dimiringkan ke arah mana buat ngelawan?"
+    },
+    {
+      "batchId": "phy-03-vector-part3",
+      "id": "phy-03-vector-08b-wrong-ne",
+      "outputPath": "public/audio/phy-03-vector/08b-wrong-ne.mp3",
+      "screenText": "Kalau moncongnya ikutan miring ke kanan, pesawatmu makin kencang keseret angin ke Timur! Coba arahkan ke sisi yang melawan dorongan angin.",
+      "spokenText": "Kalau moncongnya ikutan miring ke kanan, pesawatmu makin kencang keseret angin ke Timur! Coba arahkan ke sisi yang melawan dorongan angin."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-01-hook",
+      "outputPath": "public/audio/phy-02b-precision/01-hook.mp3",
+      "screenText": "Ujung paku kecil ini jatuh persis di tengah antara 2,4 cm dan 2,5 cm pada penggaris biasa. Tiga orang mencatat hasilnya seperti di papan. Menurutmu, catatan siapa yang jelas-jelas ngarang?",
+      "spokenText": "Ujung paku kecil ini jatuh persis di tengah antara dua koma empat sentimeter dan dua koma lima sentimeter pada penggaris biasa... Tiga orang mencatat hasilnya seperti di papan. Menurutmu, catatan siapa yang jelas-jelas ngarang?"
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-01-correct",
+      "outputPath": "public/audio/phy-02b-precision/01-correct.mp3",
+      "screenText": "Tepat! Penggaris biasa batas jujurnya cuma sampai 1 mm, jadi 2,4538 cm jelas ngarang. Cara jujurnya 2,45 ± 0,05 cm (Δx = setengah NST untuk ukur sekali; kalau diukur berulang dan goyang, pakai sebaran datanya). Nah, kalau penggaris mentok di setengah milimeter, gimana caranya ngukur sampai sepersepuluh milimeter?",
+      "spokenText": "Tepat! Penggaris biasa batas jujurnya cuma sampai satu milimeter, jadi dua koma empat lima tiga delapan sentimeter jelas ngarang... Cara jujurnya dua koma empat lima plus minus nol koma nol lima sentimeter, karena delta eks sama dengan setengah nilai skala terkecil untuk ukur sekali, dan kalau diukur berulang dan goyang, pakai sebaran datanya. Nah, kalau penggaris mentok di setengah milimeter, gimana caranya ngukur sampai sepersepuluh milimeter?"
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-02-sandbox",
+      "outputPath": "public/audio/phy-02b-precision/02-sandbox.mp3",
+      "screenText": "Karena penggaris mentok di 0,5 mm, kita panggil Jangka Sorong! Selesaikan dulu 3 tantangan cepat buat kenalan sama bagian alatnya lewat aksi, lalu geser skala nonius (0,9 mm) untuk membaca diameter cincin sampai 0,01 cm.",
+      "spokenText": "Karena penggaris mentok di nol koma lima milimeter, kita panggil jangka sorong!... Selesaikan dulu tiga tantangan cepat buat kenalan sama bagian alatnya lewat aksi, lalu geser skala nonius nol koma sembilan milimeter untuk membaca diameter cincin sampai nol koma nol satu sentimeter."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-02-correct",
+      "outputPath": "public/audio/phy-02b-precision/02-correct.mp3",
+      "screenText": "Pas banget! Angka 0 nonius sudah lewat 2,3 cm, lalu garis ke-4 nonius sejajar lurus dengan skala utama. Jadi diameter cincinnya 2,3 cm + 0,04 cm = 2,34 cm (dilaporkan 2,34 ± 0,005 cm).",
+      "spokenText": "Pas banget! Angka nol nonius sudah lewat dua koma tiga sentimeter, lalu garis keempat nonius sejajar lurus dengan skala utama... Jadi diameter cincinnya dua koma tiga ditambah nol koma nol empat, sama dengan dua koma tiga empat sentimeter, dan dilaporkan dua koma tiga empat plus minus nol koma nol nol lima sentimeter."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-02-fallback",
+      "outputPath": "public/audio/phy-02b-precision/02-fallback.mp3",
+      "screenText": "Bayangkan dua pelari yang panjang langkahnya beda 0,1 mm saja. Setiap rahang digeser 0,1 mm, garis nonius berikutnya langsung menyusul dan berimpit lurus dengan skala utama!",
+      "spokenText": "Bayangkan dua pelari yang panjang langkahnya beda nol koma satu milimeter saja... Setiap rahang digeser nol koma satu milimeter, garis nonius berikutnya langsung menyusul dan berimpit lurus dengan skala utama!"
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-03-sandbox",
+      "outputPath": "public/audio/phy-02b-precision/03-sandbox.mp3",
+      "screenText": "Sekarang masalah baru muncul: tebal kertas HVS atau kawat 0,08 mm bikin jangka sorong mentok! Kenalan dulu sama Mikrometer Sekrup lewat aksi biar kawat nggak penyok, lalu baca tebal kawatnya dan awas jebakan garis bawah 0,5 mm.",
+      "spokenText": "Sekarang masalah baru muncul... tebal kertas ha ve es atau kawat nol koma nol delapan milimeter bikin jangka sorong mentok! Kenalan dulu sama mikrometer sekrup lewat aksi biar kawat nggak penyok, lalu baca tebal kawatnya dan awas jebakan garis bawah nol koma lima milimeter."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-03-correct",
+      "outputPath": "public/audio/phy-02b-precision/03-correct.mp3",
+      "screenText": "Jeli banget! Garis bawah 4,5 mm kelihatan jelas ditambah 28 skala putar (0,28 mm), jadi tebal kawatnya 4,78 mm. Karena NST mikrometer 0,01 mm, pelaporan jujurnya 4,78 ± 0,005 mm.",
+      "spokenText": "Jeli banget! Garis bawah empat koma lima milimeter kelihatan jelas ditambah dua puluh delapan skala putar, yaitu nol koma dua delapan milimeter, jadi tebal kawatnya empat koma tujuh delapan milimeter... Karena nilai skala terkecil mikrometer nol koma nol satu milimeter, pelaporan jujurnya empat koma tujuh delapan plus minus nol koma nol nol lima milimeter."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-03-wrong-half",
+      "outputPath": "public/audio/phy-02b-precision/03-wrong-half.mp3",
+      "screenText": "Nah, ini jebakan paling sering kejadian! Coba tengok bagian bawah skala utama: garis setengah milimeter setelah angka 4 sudah kelihatan, jadi skala utamanya 4,5 mm bukan 4,0 mm.",
+      "spokenText": "Nah, ini jebakan paling sering kejadian! Coba tengok bagian bawah skala utama... garis setengah milimeter setelah angka empat sudah kelihatan, jadi skala utamanya empat koma lima milimeter, bukan empat koma nol milimeter."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-04-sandbox",
+      "outputPath": "public/audio/phy-02b-precision/04-sandbox.mp3",
+      "screenText": "Alat makin teliti, tapi muncul masalah baru: panjang kartu diukur pakai jangka sorong (12,34 cm), sedangkan lebarnya cuma pakai penggaris (2,1 cm). Boleh nggak hasil kalkulator mengaku lebih teliti dari alat paling kasar? Cek pembulatannya, lalu mainkan Trik Lompat Koma!",
+      "spokenText": "Alat makin teliti, tapi muncul masalah baru... panjang kartu diukur pakai jangka sorong, dua belas koma tiga empat sentimeter, sedangkan lebarnya cuma pakai penggaris, dua koma satu sentimeter. Boleh nggak hasil kalkulator mengaku lebih teliti dari alat paling kasar? Cek pembulatannya, lalu mainkan Trik Lompat Koma!"
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-04-correct",
+      "outputPath": "public/audio/phy-02b-precision/04-correct.mp3",
+      "screenText": "Mantap! Hasil hitungan nggak boleh lebih sok teliti dari alat paling kasar (jadi 26 cm²), dan Trik Lompat Koma bikin angka ekstrem langsung rapi: geser kanan pangkat -1 (0,005 jadi 5 × 10⁻³), geser kiri pangkat +1 (4500 jadi 4,5 × 10³), sampai angka depannya di 1 sampai 9.",
+      "spokenText": "Mantap! Hasil hitungan nggak boleh lebih sok teliti dari alat paling kasar, jadi dibulatkan dua puluh enam sentimeter persegi... Dan Trik Lompat Koma bikin angka ekstrem langsung rapi: geser koma ke kanan pangkat minus satu per langkah, jadi nol koma nol nol lima menjadi lima kali sepuluh pangkat minus tiga. Geser ke kiri pangkat plus satu per langkah, jadi empat ribu lima ratus menjadi empat koma lima kali sepuluh pangkat tiga, sampai angka depannya ada di satu sampai sembilan."
+    },
+    {
+      "batchId": "phy-02b-precision-part1",
+      "id": "phy-02b-precision-04-fallback",
+      "outputPath": "public/audio/phy-02b-precision/04-fallback.mp3",
+      "screenText": "Bayangkan truk ditimbang di jembatan timbang yang skalanya per 100 kg, lalu kamu lempar sebutir kelereng 5 gram ke baknya. Masa iya totalnya jadi 2000,005 kg?",
+      "spokenText": "Bayangkan truk ditimbang di jembatan timbang yang skalanya per seratus kilogram, lalu kamu lempar sebutir kelereng lima gram ke baknya... Masa iya totalnya jadi dua ribu koma nol nol lima kilogram?"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-05-sandbox",
+      "outputPath": "public/audio/phy-02b-precision/05-sandbox.mp3",
+      "screenText": "Masalah berikutnya di meja ujian: gimana cara tahu rumus fisika masuk akal atau ngawur saat kamu lupa hafalannya? Pakai tiga label warna massa [M], panjang [L], dan waktu [T] di papan ini untuk membongkar rumus yang mustahil!",
+      "spokenText": "Masalah berikutnya di meja ujian... gimana cara tahu rumus fisika masuk akal atau ngawur saat kamu lupa hafalannya? Pakai tiga label warna, massa berdimensi em, panjang berdimensi el, dan waktu berdimensi te di papan ini, untuk membongkar rumus yang mustahil!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-05-correct",
+      "outputPath": "public/audio/phy-02b-precision/05-correct.mp3",
+      "screenText": "Keren! Selama dimensi sisi kiri dan sisi kanan cocok persis setelah dicoret, rumus itu sah secara fisika. Kalau dimensinya beda kayak [L] dibanding [L]/[T]², rumus itu langsung ketahuan salah tanpa perlu hafal.",
+      "spokenText": "Keren! Selama dimensi sisi kiri dan sisi kanan cocok persis setelah dicoret, kayak dimensi em el te pangkat minus dua pada gaya, rumus itu sah secara fisika... Kalau dimensinya beda, kayak el dibanding el per te kuadrat, rumus itu langsung ketahuan salah tanpa perlu hafal."
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-05-wrong-dist",
+      "outputPath": "public/audio/phy-02b-precision/05-wrong-dist.mp3",
+      "screenText": "Lihat hasil coretannya: v/t menghasilkan [L]/[T]², bukan panjang [L]! Artinya s = v/t mustahil secara fisika. Sekarang uji rumus satunya dan lanjut ke uji gaya.",
+      "spokenText": "Lihat hasil coretannya... ve dibagi te malah menghasilkan el per te kuadrat, bukan panjang el! Artinya es sama dengan ve per te mustahil secara fisika. Sekarang uji rumus satunya dan lanjut ke uji gaya."
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-06-spot-flaw",
+      "outputPath": "public/audio/phy-02b-precision/06-spot-flaw.mp3",
+      "screenText": "Dua tim mengukur pelat logam tipis pakai mikrometer yang sama persis lalu menghitung luasnya. Salah satu laporan ini punya dua kesalahan fatal sekaligus. Coba klik kartu laporan yang janggal!",
+      "spokenText": "Dua tim mengukur pelat logam tipis pakai mikrometer yang sama persis, lalu menghitung luasnya... Salah satu laporan ini punya dua kesalahan fatal sekaligus. Coba klik kartu laporan yang janggal!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-06-correct",
+      "outputPath": "public/audio/phy-02b-precision/06-correct.mp3",
+      "screenText": "Jeli banget! Kartu kanan melewatkan garis bawah 0,5 mm di mikrometer (tulis 3,14 padahal 3,64 mm) sekaligus menyalin mentah 6 digit kalkulator (8,94600 cm²) yang jauh lebih sok teliti dari alat ukurnya.",
+      "spokenText": "Jeli banget! Kartu kanan melewatkan garis bawah nol koma lima milimeter di mikrometer, ditulis tiga koma satu empat padahal tiga koma enam empat milimeter... sekaligus menyalin mentah enam digit kalkulator, delapan koma sembilan empat enam nol nol sentimeter persegi, yang jauh lebih sok teliti dari alat ukurnya."
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-06-wrong-left",
+      "outputPath": "public/audio/phy-02b-precision/06-wrong-left.mp3",
+      "screenText": "Cek pelan-pelan kartu kiri: garis bawah 3,5 mm sudah ikut dihitung jadi 3,64 ± 0,005 mm, dan luasnya juga sudah dibulatkan jujur ke 2 angka penting (8,9 cm²). Sekarang cek kartu kanan!",
+      "spokenText": "Cek pelan-pelan kartu kiri... garis bawah tiga koma lima milimeter sudah ikut dihitung jadi tiga koma enam empat plus minus nol koma nol nol lima milimeter, dan luasnya juga sudah dibulatkan jujur ke dua angka penting, delapan koma sembilan sentimeter persegi. Sekarang cek kartu kanan!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-07a-disguise",
+      "outputPath": "public/audio/phy-02b-precision/07a-disguise.mp3",
+      "screenText": "Sekarang masuk bengkel mesin presisi. Kamu diminta mengecek tebal ring baja yang toleransinya sampai 0,01 mm. Pilih dulu alat yang paling cocok, lalu pilih laporan pengukuran yang paling jujur!",
+      "spokenText": "Sekarang masuk bengkel mesin presisi... Kamu diminta mengecek tebal ring baja yang toleransinya sampai nol koma nol satu milimeter. Pilih dulu alat yang paling cocok, lalu pilih laporan pengukuran yang paling jujur!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-07a-correct",
+      "outputPath": "public/audio/phy-02b-precision/07a-correct.mp3",
+      "screenText": "Tepat sasaran! Cuma mikrometer sekrup yang sanggup membaca ketelitian 0,01 mm, dan hasil bacanya 2,5 mm + 0,36 mm = 2,86 ± 0,005 mm. Ring baja ini lulus inspeksi bengkel dengan catatan jujur!",
+      "spokenText": "Tepat sasaran! Cuma mikrometer sekrup yang sanggup membaca ketelitian nol koma nol satu milimeter, dan hasil bacanya dua koma lima ditambah nol koma tiga enam, sama dengan dua koma delapan enam plus minus nol koma nol nol lima milimeter... Ring baja ini lulus inspeksi bengkel dengan catatan jujur!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-07b-disguise",
+      "outputPath": "public/audio/phy-02b-precision/07b-disguise.mp3",
+      "screenText": "Ujian terakhir! Ingat eksperimen bandul di materi paling pertama? Waktu satu ayunan T bergantung pada panjang tali L (dimensi [L]) dan gravitasi g (dimensi [L][T]⁻²). Tanpa menghafal rumus, mana satu-satunya rumus yang sah secara dimensi?",
+      "spokenText": "Ujian terakhir! Ingat eksperimen bandul di materi paling pertama?... Waktu satu ayunan te besar bergantung pada panjang tali el yang berdimensi el, dan gravitasi ge yang berdimensi el te pangkat minus dua. Tanpa menghafal rumus, mana satu-satunya rumus yang sah secara dimensi?"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-07b-correct",
+      "outputPath": "public/audio/phy-02b-precision/07b-correct.mp3",
+      "screenText": "Brilian! Di dalam akar L/g, dimensi [L] atas dan bawah saling coret, menyisakan akar [T]² yang sama persis dengan waktu [T]. Kamu baru saja membuktikan rumus fisika kelas atas cuma bermodal logika dimensi!",
+      "spokenText": "Brilian! Di dalam akar el per ge, dimensi el atas dan bawah saling coret, menyisakan akar te kuadrat yang sama persis dengan waktu te... Jadi te sama dengan dua pi akar el per ge. Kamu baru saja membuktikan rumus fisika kelas atas cuma bermodal logika dimensi!"
+    },
+    {
+      "batchId": "phy-02b-precision-part2",
+      "id": "phy-02b-precision-07b-wrong-inv",
+      "outputPath": "public/audio/phy-02b-precision/07b-wrong-inv.mp3",
+      "screenText": "Coba lihat coretan kapurnya! Di dalam akar g/L, yang tersisa malah akar (1/[T]²) alias 1/[T], kebalikan dari waktu. Coba uji rumus satunya biar dimensi kiri dan kanannya pas!",
+      "spokenText": "Coba lihat coretan kapurnya! Di dalam akar ge per el, yang tersisa malah satu per te, kebalikan dari waktu... Coba uji rumus satunya biar dimensi kiri dan kanannya pas!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-01-hook",
+      "outputPath": "public/audio/phy-04-vector-math/01-hook.mp3",
+      "screenText": "Perahu ini melaju lurus ke Utara 3 m/s, tapi pada saat yang sama arus sungai mendorongnya ke Timur 4 m/s. Menurutmu, seberapa cepat laju miring perahu yang sebenarnya?",
+      "spokenText": "Perahu ini melaju lurus ke utara tiga meter per detik, tapi pada saat yang sama arus sungai mendorongnya ke timur empat meter per detik... Menurutmu, seberapa cepat laju miring perahu yang sebenarnya?"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-01-correct",
+      "outputPath": "public/audio/phy-04-vector-math/01-correct.mp3",
+      "screenText": "Tepat! Jejak perahunya jadi sisi miring segitiga siku-siku dengan tinggi 3 dan alas 4, jadi panjangnya √(3² + 4²) = 5 m/s. Enak kalau panahnya pas tegak lurus 90°. Gimana kalau ada panah yang miring di sudut nanggung?",
+      "spokenText": "Tepat! Jejak perahunya jadi sisi miring segitiga siku-siku dengan tinggi tiga dan alas empat, jadi panjangnya akar dari tiga kuadrat ditambah empat kuadrat, sama dengan lima meter per detik... Enak kalau panahnya pas tegak lurus sembilan puluh derajat. Gimana kalau ada panah yang miring di sudut nanggung?"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-01-wrong-7",
+      "outputPath": "public/audio/phy-04-vector-math/01-wrong-7.mp3",
+      "screenText": "Kalau arus dan mesinnya searah baru jadi 3 + 4 = 7 m/s. Tapi ini arahnya saling tegak lurus membentuk sudut siku-siku, coba lihat panjang garis miringnya!",
+      "spokenText": "Kalau arus dan mesinnya searah, baru jadi tiga tambah empat sama dengan tujuh meter per detik... Tapi ini arahnya saling tegak lurus membentuk sudut siku-siku, coba lihat panjang garis miringnya!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-01-wrong-1",
+      "outputPath": "public/audio/phy-04-vector-math/01-wrong-1.mp3",
+      "screenText": "Hasil 1 m/s cuma terjadi kalau arusnya persis melawan mesin dari depan (4 - 3). Di sini arusnya mendorong menyamping ke kanan, bukan menahan dari depan.",
+      "spokenText": "Hasil satu meter per detik cuma terjadi kalau arusnya persis melawan mesin dari depan, empat kurang tiga... Di sini arusnya mendorong menyamping ke kanan, bukan menahan dari depan."
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-02-sandbox",
+      "outputPath": "public/audio/phy-04-vector-math/02-sandbox.mp3",
+      "screenText": "Saat panah miring 37°, kita pakai dua senter buat melihat bayangan lantai dan temboknya. Mainkan Fase A sampai C untuk menyaksikan lahirnya cos dan sin dari rasio bayangan, lalu turunkan sendiri rumus Fx dan Fy tanpa menghafal!",
+      "spokenText": "Saat panah miring tiga puluh tujuh derajat, kita pakai dua senter buat melihat bayangan lantai dan temboknya... Mainkan Fase A sampai C untuk menyaksikan lahirnya kos dan sin dari rasio bayangan, lalu turunkan sendiri rumus ef eks dan ef ye tanpa menghafal!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-02-correct",
+      "outputPath": "public/audio/phy-04-vector-math/02-correct.mp3",
+      "screenText": "Nah, kebongkar kan rahasianya! cos itu cuma nama untuk rasio Samping/Miring dan sin untuk Depan/Miring. Begitu sudutnya pindah nempel ke dinding Y, sisi Samping ikut pindah ke Fy, jadi bukan hafalan x selalu cos!",
+      "spokenText": "Nah, kebongkar kan rahasianya! Kos itu cuma nama untuk rasio samping dibagi miring, dan sin untuk depan dibagi miring... Begitu sudutnya pindah nempel ke dinding ye, sisi samping ikut pindah ke ef ye, jadi bukan hafalan eks selalu kos!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-02-fallback",
+      "outputPath": "public/audio/phy-04-vector-math/02-fallback.mp3",
+      "screenText": "Biar makin kebayang, putar panahnya ke dua posisi ekstrem: tidur rata di 0° dan berdiri tegak di 90°. Lihat ke mana seluruh 100% panjang bayangannya jatuh!",
+      "spokenText": "Biar makin kebayang, putar panahnya ke dua posisi ekstrem... tidur rata di nol derajat dan berdiri tegak di sembilan puluh derajat. Lihat ke mana seluruh seratus persen panjang bayangannya jatuh!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-03-sandbox",
+      "outputPath": "public/audio/phy-04-vector-math/03-sandbox.mp3",
+      "screenText": "Sekarang masalah kedua: dua panah A dan B membentuk jajargenjang tanpa sudut siku-siku. Ikuti 3 klik penurunan murni dari Pythagoras di Fase A, lalu uji rumusnya di Fase B dan arahkan sudutnya ke 60°!",
+      "spokenText": "Sekarang masalah kedua... dua panah A dan B membentuk jajargenjang tanpa sudut siku-siku. Ikuti tiga klik penurunan murni dari Pythagoras di Fase A, lalu uji rumusnya di Fase B dan arahkan sudutnya ke enam puluh derajat!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-03-correct",
+      "outputPath": "public/audio/phy-04-vector-math/03-correct.mp3",
+      "screenText": "Keren! Rumus R = √(A² + B² + 2AB cos θ) ternyata lahir murni dari Pythagoras segitiga besar plus trik segitiga kecil di ujung kanan, tanpa hafalan identitas. Di 60°, 5 N dan 3 N pas menghasilkan √49 = 7 N!",
+      "spokenText": "Keren! Rumus er sama dengan akar a kuadrat tambah be kuadrat tambah dua a be kos teta ternyata lahir murni dari Pythagoras segitiga besar, plus trik segitiga kecil di ujung kanan, tanpa hafalan identitas... Di enam puluh derajat, lima newton dan tiga newton pas menghasilkan akar empat puluh sembilan, sama dengan tujuh newton!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-04-sandbox",
+      "outputPath": "public/audio/phy-04-vector-math/04-sandbox.mp3",
+      "screenText": "Bagaimana kalau tiga gaya sekaligus menarik satu kotak? Jalankan langkah tarik tambang sumbu X dan Y, gabung balik pakai Pythagoras, lalu turunkan cara membaca sudut kemiringannya dari nol!",
+      "spokenText": "Bagaimana kalau tiga gaya sekaligus menarik satu kotak?... Jalankan langkah tarik tambang sumbu eks dan ye, gabung balik pakai Pythagoras, lalu turunkan cara membaca sudut kemiringannya dari nol!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part1",
+      "id": "phy-04-vector-math-04-correct",
+      "outputPath": "public/audio/phy-04-vector-math/04-correct.mp3",
+      "screenText": "Selesai rapi! Berapa pun jumlah panahnya, cukup pecah ke X dan Y, tarik tambang per sumbu, lalu gabung balik jadi √(3² + 4²) = 5 N. Rasio naik dibagi maju (Depan/Samping = 4/3) itulah yang dinamai tan α, arahnya 53°!",
+      "spokenText": "Selesai rapi! Berapa pun jumlah panahnya, cukup pecah ke eks dan ye, tarik tambang per sumbu, lalu gabung balik jadi akar tiga kuadrat tambah empat kuadrat sama dengan lima newton... Rasio naik dibagi maju, yaitu depan per samping sama dengan empat per tiga, itulah yang dinamai tan alfa, arahnya lima puluh tiga derajat!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-05-spot-flaw",
+      "outputPath": "public/audio/phy-04-vector-math/05-spot-flaw.mp3",
+      "screenText": "Gaya 20 N menarik benda ke kiri atas (Kuadran II) dengan sudut 37° menempel pada sumbu Y. Salah satu catatan papan ini jatuh ke dua jebakan sekaligus. Coba klik kartu yang janggal!",
+      "spokenText": "Gaya dua puluh newton menarik benda ke kiri atas, alias kuadran dua, dengan sudut tiga puluh tujuh derajat menempel pada sumbu ye... Salah satu catatan papan ini jatuh ke dua jebakan sekaligus. Coba klik kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-05-correct",
+      "outputPath": "public/audio/phy-04-vector-math/05-correct.mp3",
+      "screenText": "Jeli banget! Kartu kanan memaksa x pakai cos padahal sudut 37° nempel di sumbu Y, plus lupa tanda minus padahal panahnya condong ke kiri. Yang benar Fy = +20 cos 37° = +16 N dan Fx = -20 sin 37° = -12 N.",
+      "spokenText": "Jeli banget! Kartu kanan memaksa eks pakai kos padahal sudut tiga puluh tujuh derajat nempel di sumbu ye, plus lupa tanda minus padahal panahnya condong ke kiri... Yang benar, ef ye sama dengan plus dua puluh kos tiga puluh tujuh derajat yaitu plus enam belas newton, dan ef eks sama dengan minus dua puluh sin tiga puluh tujuh derajat yaitu minus dua belas newton."
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-05-wrong-honest",
+      "outputPath": "public/audio/phy-04-vector-math/05-wrong-honest.mp3",
+      "screenText": "Cek pelan-pelan kartu kiri: sudut 37° menempel di sumbu Y, jadi sisi Samping memang Fy (+16 N) dan sisi Depan itu Fx ke kiri (-12 N). Nah, bandingkan dengan kartu kanan!",
+      "spokenText": "Cek pelan-pelan kartu kiri... sudut tiga puluh tujuh derajat menempel di sumbu ye, jadi sisi samping memang ef ye sebesar plus enam belas newton, dan sisi depan itu ef eks ke kiri sebesar minus dua belas newton. Nah, bandingkan dengan kartu kanan!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06a-disguise",
+      "outputPath": "public/audio/phy-04-vector-math/06a-disguise.mp3",
+      "screenText": "Masuk ke pelabuhan! Dua kapal tunda menarik tongkang raksasa dengan gaya 300 N dan 500 N membentuk sudut 60° (cos 60° = 0,5). Berapa total gaya tarik bersih yang dirasakan tongkang?",
+      "spokenText": "Masuk ke pelabuhan! Dua kapal tunda menarik tongkang raksasa dengan gaya tiga ratus newton dan lima ratus newton membentuk sudut enam puluh derajat, dengan kos enam puluh derajat sama dengan nol koma lima... Berapa total gaya tarik bersih yang dirasakan tongkang?"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06a-correct",
+      "outputPath": "public/audio/phy-04-vector-math/06a-correct.mp3",
+      "screenText": "Pas banget! Karena sudut apitnya 60°, total tariknya √(300² + 500² + 2·300·500·0,5) = √490.000 = 700 N. Suku silang cos 60° membantu mendorong ke depan sehingga lebih besar dari Pythagoras biasa!",
+      "spokenText": "Pas banget! Karena sudut apitnya enam puluh derajat, total tariknya akar dari tiga ratus kuadrat tambah lima ratus kuadrat tambah dua kali tiga ratus kali lima ratus kali nol koma lima, sama dengan akar empat ratus sembilan puluh ribu, yaitu tujuh ratus newton... Suku silang kos enam puluh derajat membantu mendorong ke depan sehingga lebih besar dari Pythagoras biasa!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06a-wrong-800",
+      "outputPath": "public/audio/phy-04-vector-math/06a-wrong-800.mp3",
+      "screenText": "Total 800 N cuma tercapai kalau kedua kapal menarik persis searah (0°). Karena talinya membuka 60°, sebagian tarikan saling menyamping sehingga hasilnya lebih kecil dari 800 N.",
+      "spokenText": "Total delapan ratus newton cuma tercapai kalau kedua kapal menarik persis searah di nol derajat... Karena talinya membuka enam puluh derajat, sebagian tarikan saling menyamping sehingga hasilnya lebih kecil dari delapan ratus newton."
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06a-wrong-583",
+      "outputPath": "public/audio/phy-04-vector-math/06a-wrong-583.mp3",
+      "screenText": "Hampir! Angka 583 N itu dari √(300² + 500²), seolah sudut talinya 90°. Padahal sudutnya lancip 60° (cos 60° = 0,5), jadi masih ada tambahan suku +2AB cos 60°!",
+      "spokenText": "Hampir! Angka lima ratus delapan puluh tiga newton itu dari akar tiga ratus kuadrat tambah lima ratus kuadrat, seolah sudut talinya sembilan puluh derajat... Padahal sudutnya lancip enam puluh derajat, jadi masih ada tambahan suku plus dua a be kos enam puluh derajat!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06b-disguise",
+      "outputPath": "public/audio/phy-04-vector-math/06b-disguise.mp3",
+      "screenText": "Misi terakhir! Drone kurir terbang miring 10 m/s pada sudut 53° dari Timur (cos 53° = 0,6; sin 53° = 0,8). Tiba-tiba angin bertiup 6 m/s dari Timur ke Barat. Ke mana dan seberapa cepat drone melaju sekarang?",
+      "spokenText": "Misi terakhir! Drone kurir terbang miring sepuluh meter per detik pada sudut lima puluh tiga derajat dari timur, dengan kos lima puluh tiga derajat sama dengan nol koma enam dan sin lima puluh tiga derajat sama dengan nol koma delapan... Tiba-tiba angin bertiup enam meter per detik dari timur ke barat. Ke mana dan seberapa cepat drone melaju sekarang?"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06b-correct",
+      "outputPath": "public/audio/phy-04-vector-math/06b-correct.mp3",
+      "screenText": "Plot twist terpecahkan! Laju miring 10 m/s di 53° pecah jadi +6 m/s Timur dan +8 m/s Utara. Angin -6 m/s dari Timur menyapu bersih komponen timurnya sampai nol, jadi drone melaju lurus sempurna ke Utara 8 m/s!",
+      "spokenText": "Plot twist terpecahkan! Laju miring sepuluh meter per detik di lima puluh tiga derajat pecah jadi plus enam meter per detik ke timur dan plus delapan meter per detik ke utara... Angin minus enam meter per detik dari timur menyapu bersih komponen timurnya sampai nol, jadi drone melaju lurus sempurna ke utara delapan meter per detik!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06b-wrong-4",
+      "outputPath": "public/audio/phy-04-vector-math/06b-wrong-4.mp3",
+      "screenText": "Hati-hati! Jangan langsung kurangi 10 - 6 = 4 m/s, karena 10 m/s itu miring sedangkan angin 6 m/s murni mendatar ke Barat. Pecah dulu 10 m/s ke sumbu Timur dan Utara!",
+      "spokenText": "Hati-hati! Jangan langsung kurangi sepuluh kurang enam sama dengan empat meter per detik, karena sepuluh meter per detik itu miring, sedangkan angin enam meter per detik murni mendatar ke barat... Pecah dulu sepuluh meter per detik ke sumbu timur dan utara!"
+    },
+    {
+      "batchId": "phy-04-vector-math-part2",
+      "id": "phy-04-vector-math-06b-wrong-10",
+      "outputPath": "public/audio/phy-04-vector-math/06b-wrong-10.mp3",
+      "screenText": "Angin 6 m/s dari Timur memang melawan komponen Timur drone, tapi besarnya pas 6 m/s, bukan lebih besar dari 6 m/s. Cek sisa kecepatan di sumbu Timur setelah dikurangi angin!",
+      "spokenText": "Angin enam meter per detik dari timur memang melawan komponen timur drone, tapi besarnya pas enam meter per detik, bukan lebih besar dari enam meter per detik... Cek sisa kecepatan di sumbu timur setelah dikurangi angin!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-01-hook",
+      "outputPath": "public/audio/phy-05-motion-1d/01-hook.mp3",
+      "screenText": "Selamat datang di Kinematika! Di wilayah ini kita fokus mengamati bagaimana benda bergerak dulu tanpa memedulikan gaya dorongnya. Kurir ini jalan lurus ke Timur 40 m lalu balik mundur ke Barat 30 m dalam 10 detik. Dari titik start, berapa perpindahan bersih kurir sekarang?",
+      "spokenText": "Selamat datang di Kinematika! Di wilayah ini kita fokus mengamati bagaimana benda bergerak dulu tanpa memedulikan gaya dorongnya... Kurir ini jalan lurus ke timur empat puluh meter lalu balik mundur ke barat tiga puluh meter dalam sepuluh detik. Dari titik start, berapa perpindahan bersih kurir sekarang?"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-01-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/01-correct.mp3",
+      "screenText": "Tepat! Total tapak kakinya memang 70 m (itu Jarak, skalar), tapi posisi akhirnya cuma geser +10 m ke Timur dari start (itu Perpindahan, vektor). Karena dibagi 10 detik, kelajuannya 7 m/s, sedangkan kecepatannya cuma +1 m/s ke Timur!",
+      "spokenText": "Tepat! Total tapak kakinya memang tujuh puluh meter, itu jarak yang bersifat skalar... tapi posisi akhirnya cuma geser plus sepuluh meter ke timur dari start, itu perpindahan yang bersifat vektor. Karena dibagi sepuluh detik, kelajuannya tujuh meter per detik, sedangkan kecepatannya cuma plus satu meter per detik ke timur!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-01-wrong-70",
+      "outputPath": "public/audio/phy-05-motion-1d/01-wrong-70.mp3",
+      "screenText": "Angka 70 m (40 + 30) itu total panjang tapak kaki alias Jarak tempuh. Yang ditanya adalah perpindahan bersih dari titik start sampai posisi akhir sekarang!",
+      "spokenText": "Angka tujuh puluh meter, empat puluh ditambah tiga puluh, itu total panjang tapak kaki alias jarak tempuh... Yang ditanya adalah perpindahan bersih dari titik start sampai posisi akhir sekarang!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-01-wrong-0",
+      "outputPath": "public/audio/phy-05-motion-1d/01-wrong-0.mp3",
+      "screenText": "Perpindahan baru jadi 0 m kalau kurir mundur penuh 40 m balik tepat ke titik start. Di sini dia baru mundur 30 m, jadi masih tersisa di sebelah Timur start!",
+      "spokenText": "Perpindahan baru jadi nol meter kalau kurir mundur penuh empat puluh meter balik tepat ke titik start... Di sini dia baru mundur tiga puluh meter, jadi masih tersisa di sebelah timur start!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-02-sandbox",
+      "outputPath": "public/audio/phy-05-motion-1d/02-sandbox.mp3",
+      "screenText": "Daripada cuma menebak gerak benda lewat cerita, fisika merekam posisi tiap detik ke dalam grafik! Rekam gerak mobil di Fase A, hitung kemiringannya menjadi grafik kecepatan di Fase B, lalu uji 4 skenario gerak di Fase C!",
+      "spokenText": "Daripada cuma menebak gerak benda lewat cerita, fisika merekam posisi tiap detik ke dalam grafik!... Rekam gerak mobil di Fase A, hitung kemiringannya menjadi grafik kecepatan di Fase B, lalu uji empat skenario gerak di Fase C!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-02-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/02-correct.mp3",
+      "screenText": "Keren! Sekarang kamu bisa baca bahasa grafik langsung dari polanya: kemiringan grafik x terhadap t adalah kecepatan. Makin curam makin ngebut, datar artinya diam, miring turun artinya mundur, dan di grafik v terhadap t gerak beraturan selalu berupa garis mendatar!",
+      "spokenText": "Keren! Sekarang kamu bisa baca bahasa grafik langsung dari polanya... kemiringan grafik eks terhadap te adalah kecepatan. Makin curam makin ngebut, datar artinya diam, miring turun artinya mundur, dan di grafik ve terhadap te, gerak beraturan selalu berupa garis mendatar!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-03-sandbox",
+      "outputPath": "public/audio/phy-05-motion-1d/03-sandbox.mp3",
+      "screenText": "Kalau kemiringan grafik x terhadap t menghasilkan kecepatan, bagaimana cara membalik bacaan dari grafik v terhadap t kembali ke perpindahan? Geser slider waktu sampai 5 detik dan lihat kecocokan luas arsiran dengan posisi mobil!",
+      "spokenText": "Kalau kemiringan grafik eks terhadap te menghasilkan kecepatan, bagaimana cara membalik bacaan dari grafik ve terhadap te kembali ke perpindahan?... Geser slider waktu sampai lima detik dan lihat kecocokan luas arsiran dengan posisi mobil!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-03-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/03-correct.mp3",
+      "screenText": "Pas banget! Setiap 1 detik muncul 1 blok seluas 4 meter, jadi dalam 5 detik luas total di bawah garis v terhadap t adalah 4 × 5 = 20 m, sama persis dengan jarak tempuh mobil di lintasan!",
+      "spokenText": "Pas banget! Setiap satu detik muncul satu blok seluas empat meter... jadi dalam lima detik, luas total di bawah garis ve terhadap te adalah empat kali lima sama dengan dua puluh meter, sama persis dengan jarak tempuh mobil di lintasan!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-03-fallback",
+      "outputPath": "public/audio/phy-05-motion-1d/03-fallback.mp3",
+      "screenText": "Ingat trik detektor dimensi di materi sebelumnya? Luas persegi panjang itu tinggi dikali lebar. Begitu satuan tinggi meter per detik dikalikan satuan lebar detik, detiknya langsung saling coret dan menyisakan meter!",
+      "spokenText": "Ingat trik detektor dimensi di materi sebelumnya?... Luas persegi panjang itu tinggi dikali lebar. Begitu satuan tinggi meter per detik dikalikan satuan lebar detik, detiknya langsung saling coret dan menyisakan meter!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-04-sandbox",
+      "outputPath": "public/audio/phy-05-motion-1d/04-sandbox.mp3",
+      "screenText": "Mobil A melaju 6 m/s dari titik 0 m mengejar Mobil B yang sudah start duluan di 20 m dengan laju 2 m/s. Geser slider waktu sampai kedua mobil tepat sejajar dan lihat apa arti titik potong dua garis di grafik x terhadap t!",
+      "spokenText": "Mobil A melaju enam meter per detik dari titik nol meter mengejar Mobil B yang sudah start duluan di dua puluh meter dengan laju dua meter per detik... Geser slider waktu sampai kedua mobil tepat sejajar dan lihat apa arti titik potong dua garis di grafik eks terhadap te!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part1",
+      "id": "phy-05-motion-1d-04-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/04-correct.mp3",
+      "screenText": "Ketemu! Titik potong pada grafik x terhadap t artinya kedua mobil berada di posisi yang persis sama pada waktu yang sama (xA = xB). Tanpa menghafal rumus kejar-kejaran, aljabar sederhana langsung menemukan t = 5 detik di posisi 30 m!",
+      "spokenText": "Ketemu! Titik potong pada grafik eks terhadap te artinya kedua mobil berada di posisi yang persis sama pada waktu yang sama, yaitu eks A sama dengan eks B... Tanpa menghafal rumus kejar-kejaran, aljabar sederhana langsung menemukan te sama dengan lima detik di posisi tiga puluh meter!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-05-spot-flaw",
+      "outputPath": "public/audio/phy-05-motion-1d/05-spot-flaw.mp3",
+      "screenText": "Perhatikan baik-baik label sumbu tegak grafik ini sebelum menyimpulkan! Garisnya lurus mendatar di angka 4 selama 5 detik. Salah satu kesimpulan di bawah jatuh ke jebakan klasik salah baca sumbu. Klik kartu yang janggal!",
+      "spokenText": "Perhatikan baik-baik label sumbu tegak grafik ini sebelum menyimpulkan!... Garisnya lurus mendatar di angka empat selama lima detik. Salah satu kesimpulan di bawah jatuh ke jebakan klasik salah baca sumbu. Klik kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-05-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/05-correct.mp3",
+      "screenText": "Jeli banget! Kartu kanan terkecoh mengira ini grafik posisi. Padahal sumbu tegaknya adalah kecepatan v, jadi garis datar di angka 4 artinya benda terus melaju stabil 4 m/s dan berpindah sejauh 20 m!",
+      "spokenText": "Jeli banget! Kartu kanan terkecoh mengira ini grafik posisi... Padahal sumbu tegaknya adalah kecepatan ve, jadi garis datar di angka empat artinya benda terus melaju stabil empat meter per detik dan berpindah sejauh dua puluh meter!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-05-wrong-honest",
+      "outputPath": "public/audio/phy-05-motion-1d/05-wrong-honest.mp3",
+      "screenText": "Cek lagi kartu kiri: karena sumbu tegaknya adalah v (kecepatan), garis mendatar di 4 m/s memang berarti laju konstan dan perpindahannya luas 4 × 5 = 20 m. Bandingkan dengan kartu kanan!",
+      "spokenText": "Cek lagi kartu kiri... karena sumbu tegaknya adalah ve alias kecepatan, garis mendatar di empat meter per detik memang berarti laju konstan dan perpindahannya luas empat kali lima sama dengan dua puluh meter. Bandingkan dengan kartu kanan!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06a-disguise",
+      "outputPath": "public/audio/phy-05-motion-1d/06a-disguise.mp3",
+      "screenText": "Uji penyamaran pertama! Drone survei melaju +5 m/s selama 4 detik pertama, lalu berbalik arah -4 m/s selama 2 detik berikutnya seperti grafik v terhadap t di papan. Berapa perpindahan dan jarak tempuh drone setelah 6 detik?",
+      "spokenText": "Uji penyamaran pertama! Drone survei melaju plus lima meter per detik selama empat detik pertama, lalu berbalik arah minus empat meter per detik selama dua detik berikutnya seperti grafik ve terhadap te di papan... Berapa perpindahan dan jarak tempuh drone setelah enam detik?"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06a-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/06a-correct.mp3",
+      "screenText": "Mantap! Luas di atas sumbu (+20 m) berarti maju, sedangkan luas di bawah sumbu (-8 m) berarti mundur. Jadi perpindahannya +20 ditambah minus 8 sama dengan +12 m, sementara total jarak tempuhnya 20 ditambah 8 sama dengan 28 m!",
+      "spokenText": "Mantap! Luas di atas sumbu, plus dua puluh meter, berarti maju, sedangkan luas di bawah sumbu, minus delapan meter, berarti mundur... Jadi perpindahannya plus dua puluh ditambah minus delapan sama dengan plus dua belas meter, sementara total jarak tempuhnya dua puluh ditambah delapan sama dengan dua puluh delapan meter!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06a-wrong-28",
+      "outputPath": "public/audio/phy-05-motion-1d/06a-wrong-28.mp3",
+      "screenText": "Total jarak tempuh 28 m sudah benar, tapi ingat blok kedua ada di bawah sumbu waktu (-4 m/s) artinya drone berbalik mundur 8 m! Perpindahan harus mengurangkan arah mundur.",
+      "spokenText": "Total jarak tempuh dua puluh delapan meter sudah benar, tapi ingat blok kedua ada di bawah sumbu waktu, minus empat meter per detik, artinya drone berbalik mundur delapan meter... Perpindahan harus mengurangkan arah mundur."
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06a-wrong-12",
+      "outputPath": "public/audio/phy-05-motion-1d/06a-wrong-12.mp3",
+      "screenText": "Perpindahan +12 m sudah pas, tapi jarak tempuh menghitung seluruh panjang lintasan bolak-balik tanpa peduli tanda minus. Jumlahkan 20 m maju dan 8 m mundur!",
+      "spokenText": "Perpindahan plus dua belas meter sudah pas, tapi jarak tempuh menghitung seluruh panjang lintasan bolak-balik tanpa peduli tanda minus... Jumlahkan dua puluh meter maju dan delapan meter mundur!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06b-disguise",
+      "outputPath": "public/audio/phy-05-motion-1d/06b-disguise.mp3",
+      "screenText": "Misi terakhir! Kereta A berangkat dari Stasiun Barat (0 m) ke Timur dengan kecepatan +20 m/s. Bersamaan, Kereta B berangkat dari Stasiun Timur (300 m) ke Barat dengan kecepatan -10 m/s. Kapan dan di mana keduanya berpapasan?",
+      "spokenText": "Misi terakhir! Kereta A berangkat dari Stasiun Barat di nol meter ke timur dengan kecepatan plus dua puluh meter per detik... Bersamaan, Kereta B berangkat dari Stasiun Timur di tiga ratus meter ke barat dengan kecepatan minus sepuluh meter per detik. Kapan dan di mana keduanya berpapasan?"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06b-correct",
+      "outputPath": "public/audio/phy-05-motion-1d/06b-correct.mp3",
+      "screenText": "Sempurna! Cukup pakai satu prinsip inti berpapasan: posisi sama (xA = xB), jadi 20t = 300 - 10t. Ketemu 30t = 300 alias t = 10 detik, tepat di 200 m dari Stasiun Barat. Fondasi Kinematika gerak lurusmu tuntas!",
+      "spokenText": "Sempurna! Cukup pakai satu prinsip inti berpapasan... posisi sama, eks A sama dengan eks B, jadi dua puluh te sama dengan tiga ratus dikurang sepuluh te. Ketemu tiga puluh te sama dengan tiga ratus, alias te sama dengan sepuluh detik, tepat di dua ratus meter dari Stasiun Barat. Fondasi Kinematika gerak lurusmu tuntas!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06b-wrong-15",
+      "outputPath": "public/audio/phy-05-motion-1d/06b-wrong-15.mp3",
+      "screenText": "Angka 15 detik biasanya muncul kalau cuma dibagi 20 m/s seolah Kereta B diam. Padahal Kereta B juga melaju mendekat dari Timur 10 m/s, jadi keduanya bertemu lebih cepat!",
+      "spokenText": "Angka lima belas detik biasanya muncul kalau cuma dibagi dua puluh meter per detik seolah Kereta B diam... Padahal Kereta B juga melaju mendekat dari timur sepuluh meter per detik, jadi keduanya bertemu lebih cepat!"
+    },
+    {
+      "batchId": "phy-05-motion-1d-part2",
+      "id": "phy-05-motion-1d-06b-wrong-100",
+      "outputPath": "public/audio/phy-05-motion-1d/06b-wrong-100.mp3",
+      "screenText": "Waktunya 10 detik sudah tepat! Tapi hati-hati menukar posisi: 100 m itu jarak tempuh Kereta B dari Timur. Diukur dari Stasiun Barat, Kereta A yang lebih cepat sudah menempuh 20 × 10 = 200 m!",
+      "spokenText": "Waktunya sepuluh detik sudah tepat! Tapi hati-hati menukar posisi... seratus meter itu jarak tempuh Kereta B dari timur. Diukur dari Stasiun Barat, Kereta A yang lebih cepat sudah menempuh dua puluh kali sepuluh sama dengan dua ratus meter!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-01-hook",
+      "outputPath": "public/audio/phy-06-glbb/01-hook.mp3",
+      "screenText": "Di bab sebelumnya, mobilnya selalu melaju santai dengan kecepatan tetap. Tapi di dunia nyata kan nggak selamanya konstan! Begitu lampu merah berubah hijau atau kamu mulai menarik gas, jarum spidometer terus merangkak naik tiap detik. Dari pola 0 s → 2 m/s, 1 s → 4 m/s, 2 s → 6 m/s, 3 s → 8 m/s, 4 s → 10 m/s, berapa kecepatannya pada detik ke-6?",
+      "spokenText": "Di bab sebelumnya kita cuma ketemu gerak yang kecepatannya tetap terus. Tapi di dunia nyata kan nggak selamanya konstan! Pas lampu hijau nyala dan gas mulai ditarik, kecepatan terus berubah tiap detik... Lihat pola spidometer ini: nol detik dua meter per detik, satu detik empat, dua detik enam, tiga detik delapan, empat detik sepuluh meter per detik. Coba tebak, berapa kecepatannya pada detik ke-enam?"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-01-correct",
+      "outputPath": "public/audio/phy-06-glbb/01-correct.mp3",
+      "screenText": "Tepat! Setiap 1 detik, spidometer selalu meloncat naik +2 m/s secara teratur—itulah percepatan (a = +2 m/s²). Jadi dari kecepatan awal 2 m/s, setelah 6 detik loncatannya 2 × 6 = 12 m/s, sehingga kecepatannya menjadi 14 m/s. Dari pola inilah Rumus 1 GLBB (vₜ = v₀ + at) lahir!",
+      "spokenText": "Tepat! Setiap satu detik, spidometer selalu meloncat naik plus dua meter per detik secara teratur... itulah percepatan, a sama dengan plus dua meter per detik kuadrat. Jadi dari kecepatan awal dua meter per detik, setelah enam detik loncatannya dua kali enam sama dengan dua belas meter per detik, sehingga kecepatannya menjadi empat belas meter per detik. Dari pola inilah Rumus satu Ge El Be Be, v t sama dengan v nol ditambah a kali t, lahir!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-01-wrong-12",
+      "outputPath": "public/audio/phy-06-glbb/01-wrong-12.mp3",
+      "screenText": "Hampir! Angka 12 m/s itu baru loncatannya saja (2 × 6 = 12) atau baru sampai detik ke-5. Jangan lupa, saat t = 0 s mobil sudah punya kecepatan awal 2 m/s, dan kita melompat sampai detik ke-6!",
+      "spokenText": "Hampir! Angka dua belas meter per detik itu baru loncatannya saja, dua kali enam sama dengan dua belas, atau baru sampai detik ke-lima... Jangan lupa, saat t sama dengan nol detik mobil sudah punya kecepatan awal dua meter per detik, dan kita melompat sampai detik ke-enam!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-01-wrong-16",
+      "outputPath": "public/audio/phy-06-glbb/01-wrong-16.mp3",
+      "screenText": "Kelewatan satu detik! Dari 4 s (10 m/s) ke 6 s hanya bertambah 2 detik—berarti cuma ada dua kali loncatan +2 m/s (+4 m/s), bukan tiga kali!",
+      "spokenText": "Kelewatan satu detik! Dari empat detik yang sepuluh meter per detik menuju enam detik, waktunya cuma bertambah dua detik... berarti hanya ada dua kali loncatan plus dua meter per detik, alias tambah empat, bukan tiga kali!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-02-sandbox",
+      "outputPath": "public/audio/phy-06-glbb/02-sandbox.mp3",
+      "screenText": "Saat kecepatan naik teratur tiap detik, bagaimana rupa grafiknya? Plot data spidometer dan hitung kemiringannya di Fase A, bongkar jebakan \"Grafik Kembar Beda Makna\" di Fase B, lalu bandingkan ngegas vs ngerem di Fase C!",
+      "spokenText": "Saat kecepatan naik teratur tiap detik, bagaimana rupa grafiknya?... Plot data spidometer dan hitung kemiringannya di Fase A, bongkar jebakan Grafik Kembar Beda Makna di Fase B, lalu bandingkan ngegas lawan ngerem di Fase C!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-02-correct",
+      "outputPath": "public/audio/phy-06-glbb/02-correct.mp3",
+      "screenText": "Mantap! Sekarang trio grafik GLBB sudah nyambung utuh: kemiringan grafik v terhadap t adalah percepatan (a), grafik a terhadap t berbentuk garis mendatar konstan, dan grafik x terhadap t melengkung karena tiap detik jarak yang ditempuh terus berubah. Ingat selalu baca label sumbu tegak dulu!",
+      "spokenText": "Mantap! Sekarang trio grafik Ge El Be Be sudah nyambung utuh... kemiringan grafik v terhadap t adalah percepatan a, grafik a terhadap t berbentuk garis mendatar konstan, dan grafik eks terhadap t melengkung karena tiap detik jarak yang ditempuh terus berubah. Ingat, selalu baca label sumbu tegak dulu!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-03-sandbox",
+      "outputPath": "public/audio/phy-06-glbb/03-sandbox.mp3",
+      "screenText": "Mobil mulai dari 4 m/s lalu ngegas 2 m/s² selama 4 detik sampai 12 m/s. Karena kecepatannya berubah terus, kita tidak bisa langsung v × t—tapi perpindahan tetap sama dengan luas di bawah grafik v-t yang kini berbentuk trapesium! Belah trapesium ini dalam 3 langkah untuk melahirkan Rumus 2.",
+      "spokenText": "Mobil mulai dari empat meter per detik lalu ngegas dua meter per detik kuadrat selama empat detik sampai dua belas meter per detik... Karena kecepatannya berubah terus, kita tidak bisa langsung v kali t, tapi perpindahan tetap sama dengan luas di bawah grafik v terhadap t yang kini berbentuk trapesium! Belah trapesium ini dalam tiga langkah untuk melahirkan Rumus dua."
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-03-correct",
+      "outputPath": "public/audio/phy-06-glbb/03-correct.mp3",
+      "screenText": "Keren! Rumus Δx = v₀t + ½at² bukan hafalan yang jatuh dari langit—dia murni penjumlahan luas persegi panjang bawah (v₀t = 16 m) ditambah luas segitiga atas (½at² = 16 m) menjadi 32 m!",
+      "spokenText": "Keren! Rumus delta eks sama dengan v nol kali t ditambah setengah a t kuadrat bukan hafalan yang jatuh dari langit... dia murni penjumlahan luas persegi panjang bawah sebesar enam belas meter ditambah luas segitiga atas sebesar enam belas meter, menjadi tiga puluh dua meter!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-03-fallback",
+      "outputPath": "public/audio/phy-06-glbb/03-fallback.mp3",
+      "screenText": "Lihat sisi tegak segitiga di sebelah kanan: bagian bawahnya mulai di v₀ = 4 m/s dan puncaknya berhenti di vₜ = 12 m/s. Selisih tingginya persis total kenaikan kecepatan selama 4 detik, yaitu a × t!",
+      "spokenText": "Lihat sisi tegak segitiga di sebelah kanan... bagian bawahnya mulai di v nol empat meter per detik dan puncaknya berhenti di v t dua belas meter per detik. Selisih tingginya persis total kenaikan kecepatan selama empat detik, yaitu a dikali t, dua kali empat sama dengan delapan meter per detik!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-04-sandbox",
+      "outputPath": "public/audio/phy-06-glbb/04-sandbox.mp3",
+      "screenText": "Gimana kalau kita tahu kecepatan awal, kecepatan akhir, dan percepatannya, tapi stopwatch-nya rusak sehingga waktu t tidak diketahui? Ratakan atap trapesiumnya lalu usir variabel t untuk melahirkan Rumus 3!",
+      "spokenText": "Gimana kalau kita tahu kecepatan awal, kecepatan akhir, dan percepatannya, tapi stopwatch-nya rusak sehingga waktu t tidak diketahui?... Ratakan atap trapesiumnya lalu usir variabel t untuk melahirkan Rumus tiga!"
+    },
+    {
+      "batchId": "phy-06-glbb-part1",
+      "id": "phy-06-glbb-04-correct",
+      "outputPath": "public/audio/phy-06-glbb/04-correct.mp3",
+      "screenText": "Berhasil! Dengan meratakan atap trapesium menjadi kecepatan rata-rata lalu mengganti t memakai Rumus 1, lahirlah Rumus 3: vₜ² = v₀² + 2aΔx. Senjata andalan saat soal sama sekali tidak menyebut waktu!",
+      "spokenText": "Berhasil! Dengan meratakan atap trapesium menjadi kecepatan rata-rata lalu mengganti t memakai Rumus satu, lahirlah Rumus tiga: v t kuadrat sama dengan v nol kuadrat ditambah dua a delta eks... Senjata andalan saat soal sama sekali tidak menyebut waktu!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-05-spot-flaw",
+      "outputPath": "public/audio/phy-06-glbb/05-spot-flaw.mp3",
+      "screenText": "Mobil ini sedang melaju ke KIRI dengan kecepatan awal −4 m/s dan mengalami percepatan −2 m/s². Dua kartu analisis di bawah mengomentari gerak mobil tersebut — temukan kartu yang JANGGAL!",
+      "spokenText": "Mobil ini sedang melaju ke kiri dengan kecepatan awal minus empat meter per detik dan mengalami percepatan minus dua meter per detik kuadrat... Dua kartu analisis di bawah mengomentari gerak mobil tersebut. Coba temukan kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-05-correct",
+      "outputPath": "public/audio/phy-06-glbb/05-correct.mp3",
+      "screenText": "Jeli banget! Tanda minus di Fisika itu penunjuk arah (ke kiri), bukan otomatis berarti mengerem! Karena panah kecepatan dan panah percepatan sama-sama menunjuk ke kiri, mobil justru didorong makin kencang ke kiri (−6, −8, −10 m/s). Mobil baru melambat kalau arah v dan a saling berlawanan!",
+      "spokenText": "Jeli banget! Tanda minus di Fisika itu penunjuk arah ke kiri, bukan otomatis berarti mengerem... Karena panah kecepatan dan panah percepatan sama-sama menunjuk ke kiri, mobil justru didorong makin kencang ke kiri, dari minus empat jadi minus enam, minus delapan, minus sepuluh meter per detik! Mobil baru melambat kalau arah v dan a saling berlawanan."
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-05-wrong-honest",
+      "outputPath": "public/audio/phy-06-glbb/05-wrong-honest.mp3",
+      "screenText": "Kartu Kiri justru tepat! Coba perhatikan arah kedua panah di papan tulis: panah v ke kiri dan panah a juga ke kiri. Kalau seseorang yang lari ke kiri kamu dorong lagi ke kiri, dia melambat atau malah makin kencang?",
+      "spokenText": "Kartu Kiri justru tepat! Coba perhatikan arah kedua panah di papan tulis: panah v ke kiri dan panah a juga ke kiri... Kalau seseorang yang lagi lari ke kiri kamu dorong lagi ke kiri, dia melambat atau malah makin kencang?"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06a-disguise",
+      "outputPath": "public/audio/phy-06-glbb/06a-disguise.mp3",
+      "screenText": "Uji Penyamaran 1: Sebuah mobil melaju 20 m/s di jalan tol lalu melihat penghalang jalan sejauh 45 m di depan. Pengemudi langsung mengerem penuh dengan perlambatan konstan 5 m/s² (a = −5 m/s²). Apakah mobil aman berhenti sebelum menabrak?",
+      "spokenText": "Uji penyamaran pertama... Sebuah mobil melaju dua puluh meter per detik di jalan tol lalu melihat penghalang jalan sejauh empat puluh lima meter di depan. Pengemudi langsung mengerem penuh dengan perlambatan konstan lima meter per detik kuadrat, alias a sama dengan minus lima meter per detik kuadrat. Apakah mobil aman berhenti sebelum menabrak?"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06a-correct",
+      "outputPath": "public/audio/phy-06-glbb/06a-correct.mp3",
+      "screenText": "Aman terkendali! Karena waktu pengereman tidak diketahui, Rumus 3 langsung menemukan jarak henti 40 m. Dibanding penghalang di 45 m, masih tersisa jarak aman 5 m!",
+      "spokenText": "Aman terkendali! Karena waktu pengereman tidak diketahui, Rumus tiga langsung menemukan jarak henti empat puluh meter... Dibanding penghalang di empat puluh lima meter, masih tersisa jarak aman lima meter!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06a-wrong-50",
+      "outputPath": "public/audio/phy-06-glbb/06a-wrong-50.mp3",
+      "screenText": "Hampir tepat rumus tapi cek lagi pembaginya! Di Rumus 3 ada faktor 2a, jadi 2 × (−5) = −10, bukan −8. Hitung ulang 400 dibagi 10!",
+      "spokenText": "Hampir tepat rumusnya, tapi cek lagi pembaginya... Di Rumus tiga ada faktor dua kali a, jadi dua dikali minus lima sama dengan minus sepuluh, bukan minus delapan. Coba hitung ulang empat ratus dibagi sepuluh!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06a-wrong-45",
+      "outputPath": "public/audio/phy-06-glbb/06a-wrong-45.mp3",
+      "screenText": "Belum tepat! Coba substitusi ke vₜ² = v₀² + 2aΔx dengan vₜ = 0, v₀ = 20, dan a = −5. Jarak hentinya jatuh tepat di angka bulat yang lebih pendek dari 45 m!",
+      "spokenText": "Belum tepat! Coba substitusi ke v t kuadrat sama dengan v nol kuadrat ditambah dua a delta eks, dengan v t nol, v nol dua puluh, dan a minus lima... Jarak hentinya jatuh tepat di angka bulat yang lebih pendek dari empat puluh lima meter!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06b-disguise",
+      "outputPath": "public/audio/phy-06-glbb/06b-disguise.mp3",
+      "screenText": "Uji Penyamaran 2: Mobil pelanggar melaju konstan 10 m/s melewati pos polisi (x = 0). Tepat saat dilewati (t = 0), motor polisi tancap gas dari diam (v₀ = 0) dengan percepatan konstan 4 m/s². Kapan dan di jarak berapa dari pos motor polisi berhasil menyusul pelanggar?",
+      "spokenText": "Uji penyamaran kedua... Mobil pelanggar melaju konstan sepuluh meter per detik melewati pos polisi di eks sama dengan nol. Tepat saat dilewati, motor polisi tancap gas dari diam dengan percepatan konstan empat meter per detik kuadrat. Kapan dan di jarak berapa dari pos motor polisi berhasil menyusul pelanggar?"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06b-correct",
+      "outputPath": "public/audio/phy-06-glbb/06b-correct.mp3",
+      "screenText": "Sempurna! Cukup samakan posisi x polisi sama dengan x pelanggar: 2t² = 10t, ketemu t = 5 detik pada jarak 50 m. Menariknya, di detik ke-5 itu laju polisi sudah 20 m/s—dua kali lipat laju pelanggar—untuk menebus ketinggalan di detik-detik awal. GLBB horizontal tuntas!",
+      "spokenText": "Sempurna! Cukup samakan posisi eks polisi sama dengan eks pelanggar: dua t kuadrat sama dengan sepuluh t, langsung ketemu t sama dengan lima detik pada jarak lima puluh meter... Menariknya, di detik ke-lima itu laju polisi sudah dua puluh meter per detik, dua kali lipat laju pelanggar, untuk menebus ketinggalan di detik-detik awal. Ge El Be Be horizontal tuntas!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06b-wrong-25",
+      "outputPath": "public/audio/phy-06-glbb/06b-wrong-25.mp3",
+      "screenText": "Hati-hati jebakan klasik! Di t = 2,5 s, kecepatan polisi memang baru menyamai pelanggar (10 m/s), tapi posisinya masih jauh tertinggal di belakang. Polisi butuh waktu dua kali lebih lama untuk mengejar ketertinggalan jarak!",
+      "spokenText": "Hati-hati jebakan klasik! Di dua koma lima detik, kecepatan polisi memang baru menyamai pelanggar di sepuluh meter per detik, tapi posisinya masih jauh tertinggal di belakang... Polisi butuh waktu dua kali lebih lama untuk mengejar ketertinggalan jarak!"
+    },
+    {
+      "batchId": "phy-06-glbb-part2",
+      "id": "phy-06-glbb-06b-wrong-100",
+      "outputPath": "public/audio/phy-06-glbb/06b-wrong-100.mp3",
+      "screenText": "Terlalu jauh! Coba cek lagi faktor setengah pada Rumus 2: ½ × 4 × t² menghasilkan 2t², bukan t². Samakan 2t² = 10t untuk mendapat waktunya!",
+      "spokenText": "Terlalu jauh! Coba cek lagi faktor setengah pada Rumus dua: setengah dikali empat dikali t kuadrat menghasilkan dua t kuadrat, bukan satu t kuadrat... Samakan dua t kuadrat sama dengan sepuluh t untuk mendapat waktunya!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-01-hook",
+      "outputPath": "public/audio/phy-06b-vertical/01-hook.mp3",
+      "screenText": "Di dalam tabung kaca besar yang seluruh udaranya sudah disedot habis (ruang hampa), bola besi 5 kg dan sehelai bulu ayam dijatuhkan bersamaan dari ketinggian yang sama. Mana yang sampai dasar tabung duluan?",
+      "spokenText": "Di dalam tabung kaca besar yang seluruh udaranya sudah disedot habis alias ruang hampa... bola besi lima kilogram dan sehelai bulu ayam dijatuhkan bersamaan dari ketinggian yang sama. Menurutmu, mana yang sampai dasar tabung duluan?"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-01-correct",
+      "outputPath": "public/audio/phy-06b-vertical/01-correct.mp3",
+      "screenText": "Tepat sekali! Tanpa hambatan udara, Bumi menarik semua benda dengan percepatan jatuh yang sama: sekitar 9,8 m/s² ke bawah (kita pakai g = 10 m/s² agar fokus ke fisikanya), tidak peduli berat atau ringannya benda!",
+      "spokenText": "Tepat sekali! Tanpa hambatan udara, Bumi menarik semua benda dengan percepatan jatuh yang sama... sekitar sembilan koma delapan meter per detik kuadrat ke bawah, dan kita bulatkan jadi sepuluh meter per detik kuadrat agar fokus ke fisikanya, tidak peduli berat atau ringannya benda!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-01-wrong-iron",
+      "outputPath": "public/audio/phy-06b-vertical/01-wrong-iron.mp3",
+      "screenText": "Itu yang terjadi kalau masih ada udara! Di ruang biasa bulu ayam melayang pelan karena tertahan angin. Coba geser saklar ke \"Ruang Hampa\" lalu klik \"Jatuhkan!\" dan lihat sendiri apa yang terjadi!",
+      "spokenText": "Itu yang terjadi kalau masih ada udara! Di ruang biasa bulu ayam melayang pelan karena tertahan angin... Coba geser saklar ke Ruang Hampa lalu klik Jatuhkan, dan lihat sendiri apa yang terjadi!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-01-wrong-feather",
+      "outputPath": "public/audio/phy-06b-vertical/01-wrong-feather.mp3",
+      "screenText": "Bulu ayam tidak jatuh lebih cepat dari bola besi—tanpa udara, keduanya justru mengalami percepatan gravitasi yang persis sama. Coba uji langsung dengan saklar \"Ruang Hampa\"!",
+      "spokenText": "Bulu ayam tidak jatuh lebih cepat dari bola besi... tanpa udara, keduanya justru mengalami percepatan gravitasi yang persis sama. Coba uji langsung pakai saklar Ruang Hampa!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-02-sandbox",
+      "outputPath": "public/audio/phy-06b-vertical/02-sandbox.mp3",
+      "screenText": "Banyak orang mengira Gerak Vertikal punya 9 rumus hafalan baru. Padahal tidak ada satu pun rumus baru! Putar jalanan GLBB tadi 90° ke atas di Fase A, lalu uji 3 kasus gerak vertikal di Fase B untuk melihat bahwa hanya kecepatan awalnya saja yang berubah.",
+      "spokenText": "Banyak orang mengira Gerak Vertikal punya sembilan rumus hafalan baru... Padahal tidak ada satu pun rumus baru! Putar jalanan Ge El Be Be tadi sembilan puluh derajat ke atas di Fase A, lalu uji tiga kasus gerak vertikal di Fase B untuk melihat bahwa hanya kecepatan awalnya saja yang berubah."
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-02-correct",
+      "outputPath": "public/audio/phy-06b-vertical/02-correct.mp3",
+      "screenText": "Mantap! Dengan konvensi tanda vektor yang konsisten (atas = +, bawah = −), percepatan gravitasi selalu a = −g = −10 m/s². Mau jatuh bebas, lempar ke bawah, atau lempar ke atas, ketiga persamaan GLBB dasarnya sama persis—cukup atur nilai v₀!",
+      "spokenText": "Mantap! Dengan konvensi tanda vektor yang konsisten, atas positif dan bawah negatif, percepatan gravitasi selalu a sama dengan minus g, yaitu minus sepuluh meter per detik kuadrat... Mau jatuh bebas, lempar ke bawah, atau lempar ke atas, ketiga persamaan Ge El Be Be dasarnya sama persis, cukup atur nilai v nol!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-03-sandbox",
+      "outputPath": "public/audio/phy-06b-vertical/03-sandbox.mp3",
+      "screenText": "Sebuah batu dilepaskan begitu saja (v₀ = 0) dari atap gedung setinggi 45 m (g = 10 m/s²). Geser slider waktu sampai 3 detik dan amati jarak antar detik yang makin melebar serta bagaimana rumus GLBB dasar langsung menemukan waktunya!",
+      "spokenText": "Sebuah batu dilepaskan begitu saja, v nol sama dengan nol, dari atap gedung setinggi empat puluh lima meter... Geser slider waktu sampai tiga detik dan amati jarak antar detik yang makin melebar serta bagaimana rumus Ge El Be Be dasar langsung menemukan waktunya!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-03-correct",
+      "outputPath": "public/audio/phy-06b-vertical/03-correct.mp3",
+      "screenText": "Pas banget! Tanpa menghafal rumus pintas akar 2h per g, cukup masukkan Δy = −45 m dan v₀ = 0 ke rumus GLBB dasar: langsung ketemu t = 3 detik dan kecepatan tepat sebelum menyentuh tanah vₜ = −30 m/s ke bawah!",
+      "spokenText": "Pas banget! Tanpa menghafal rumus pintas akar dua ha per ge, cukup masukkan delta y sama dengan minus empat puluh lima meter dan v nol sama dengan nol ke rumus Ge El Be Be dasar... langsung ketemu t sama dengan tiga detik dan kecepatan tepat sebelum menyentuh tanah v t sama dengan minus tiga puluh meter per detik ke bawah!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-03-fallback",
+      "outputPath": "public/audio/phy-06b-vertical/03-fallback.mp3",
+      "screenText": "Ingat definisi perpindahan: posisi akhir dikurangi posisi awal. Karena batu mulai di atap (45 m) dan berakhir di tanah (0 m), perpindahannya adalah 0 − 45 = −45 m—bertanda minus karena arahnya turun ke bawah!",
+      "spokenText": "Ingat definisi perpindahan: posisi akhir dikurangi posisi awal... Karena batu mulai di atap empat puluh lima meter dan berakhir di tanah nol meter, perpindahannya adalah nol dikurangi empat puluh lima sama dengan minus empat puluh lima meter. Bertanda minus karena arahnya turun ke bawah!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-04-sandbox",
+      "outputPath": "public/audio/phy-06b-vertical/04-sandbox.mp3",
+      "screenText": "Sekarang bola dilempar tegak lurus ke atas dari tanah dengan v₀ = +20 m/s (g = 10 m/s²). Geser slider waktu dari 0 sampai 4 detik, perhatikan panah kecepatan dan panah gravitasi tepat di Titik Puncak (t = 2 s), serta simetri naik-turunnya!",
+      "spokenText": "Sekarang bola dilempar tegak lurus ke atas dari tanah dengan v nol plus dua puluh meter per detik... Geser slider waktu dari nol sampai empat detik, perhatikan panah kecepatan dan panah gravitasi tepat di Titik Puncak pada dua detik, serta simetri naik turunnya!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part1",
+      "id": "phy-06b-vertical-04-correct",
+      "outputPath": "public/audio/phy-06b-vertical/04-correct.mp3",
+      "screenText": "Keren! Gerak lempar ke atas itu simetris sempurna: butuh 2 detik untuk naik ke puncak 20 m (saat v = 0, tapi g tetap −10 m/s² ke bawah!) dan persis 2 detik lagi untuk turun kembali ke tanah dengan laju yang sama tapi arah berbalik!",
+      "spokenText": "Keren! Gerak lempar ke atas itu simetris sempurna... butuh dua detik untuk naik ke puncak dua puluh meter, saat v nol tapi g tetap minus sepuluh meter per detik kuadrat ke bawah, dan persis dua detik lagi untuk turun kembali ke tanah dengan laju yang sama tapi arah berbalik!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-05-spot-flaw",
+      "outputPath": "public/audio/phy-06b-vertical/05-spot-flaw.mp3",
+      "screenText": "Foto ini membekukan sebuah bola tepat di titik tertingginya setelah dilempar lurus ke atas. Dua kartu analisis di bawah mengomentari kondisi bola di puncak tersebut — temukan kartu yang JANGGAL!",
+      "spokenText": "Foto ini membekukan sebuah bola tepat di titik tertingginya setelah dilempar lurus ke atas... Dua kartu analisis di bawah mengomentari kondisi bola di puncak tersebut. Coba temukan kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-05-correct",
+      "outputPath": "public/audio/phy-06b-vertical/05-correct.mp3",
+      "screenText": "Tepat sasaran! Di titik tertinggi, kecepatan memang sesaat nol (v = 0) untuk berbalik arah, tapi gravitasi Bumi tidak pernah cuti (a = −10 m/s²). Kalau di puncak v = 0 sekaligus a = 0, bola itu bakal melayang diam selamanya di udara kayak di luar angkasa!",
+      "spokenText": "Tepat sasaran! Di titik tertinggi, kecepatan memang sesaat nol untuk berbalik arah, tapi gravitasi Bumi tidak pernah cuti, a tetap minus sepuluh meter per detik kuadrat... Kalau di puncak v sama dengan nol sekaligus a sama dengan nol, bola itu bakal melayang diam selamanya di udara kayak di luar angkasa!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-05-wrong-honest",
+      "outputPath": "public/audio/phy-06b-vertical/05-wrong-honest.mp3",
+      "screenText": "Kartu Kiri justru benar! Coba bayangkan apa yang terjadi pada bola jika di puncak kecepatannya nol dan gravitasinya juga ikut nol—apakah bola bisa jatuh kembali ke bawah?",
+      "spokenText": "Kartu Kiri justru benar! Coba bayangkan apa yang terjadi pada bola jika di puncak kecepatannya nol dan gravitasinya juga ikut nol... apakah bola bisa jatuh kembali ke bawah?"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06a-disguise",
+      "outputPath": "public/audio/phy-06b-vertical/06a-disguise.mp3",
+      "screenText": "Uji Penyamaran 1: Kamu menjatuhkan batu kecil (tanpa dorongan, v₀ = 0) ke dalam sumur tua yang gelap. Tepat 4 detik kemudian batu menyentuh permukaan air (g = 10 m/s², abaikan waktu rambat bunyi). Berapa kedalaman sumur dan laju batu saat menyentuh air?",
+      "spokenText": "Uji penyamaran pertama... Kamu menjatuhkan batu kecil tanpa dorongan, v nol sama dengan nol, ke dalam sumur tua yang gelap. Tepat empat detik kemudian batu menyentuh permukaan air. Dengan g sepuluh meter per detik kuadrat, berapa kedalaman sumur dan laju batu saat menyentuh air?"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06a-correct",
+      "outputPath": "public/audio/phy-06b-vertical/06a-correct.mp3",
+      "screenText": "Jitu! Pakai rumus GLBB dasar dengan v₀ = 0 dan t = 4 s: Δy = −½(10)(4²) = −80 m (kedalaman 80 m), dan kecepatan akhirnya vₜ = −10(4) = −40 m/s alias laju 40 m/s ke bawah!",
+      "spokenText": "Jitu! Pakai rumus Ge El Be Be dasar dengan v nol sama dengan nol dan t empat detik... delta y sama dengan minus setengah dikali sepuluh dikali empat kuadrat, hasilnya minus delapan puluh meter alias kedalaman delapan puluh meter, dan kecepatan akhirnya minus empat puluh meter per detik alias laju empat puluh meter per detik ke bawah!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06a-wrong-40",
+      "outputPath": "public/audio/phy-06b-vertical/06a-wrong-40.mp3",
+      "screenText": "Lajunya memang 40 m/s, tapi cek lagi kuadrat waktunya saat menghitung kedalaman! Pada ½ × g × t², nilai t = 4 harus dikuadratkan menjadi 16, lalu dikali 5!",
+      "spokenText": "Lajunya memang empat puluh meter per detik, tapi cek lagi kuadrat waktunya saat menghitung kedalaman... Pada setengah g t kuadrat, nilai t sama dengan empat harus dikuadratkan menjadi enam belas, lalu dikali lima!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06a-wrong-160",
+      "outputPath": "public/audio/phy-06b-vertical/06a-wrong-160.mp3",
+      "screenText": "Jangan lupa faktor setengah di ½ × g × t²! Dan untuk laju akhir setelah 4 detik dengan g = 10 m/s², kalikan 10 × 4, bukan 10 × 2!",
+      "spokenText": "Jangan lupa faktor setengah di setengah g t kuadrat!... Dan untuk laju akhir setelah empat detik dengan g sepuluh meter per detik kuadrat, kalikan sepuluh dikali empat, bukan sepuluh dikali dua!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06b-disguise",
+      "outputPath": "public/audio/phy-06b-vertical/06b-disguise.mp3",
+      "screenText": "Uji Penyamaran 2: Dari tepi atap gedung setinggi 25 m, kamu melempar bola lurus ke atas dengan kecepatan awal +20 m/s (g = 10 m/s²). Bola naik ke puncak, lalu jatuh melewati atap sampai menghantam tanah di bawah. Berapa total waktu bola melayang di udara?",
+      "spokenText": "Uji penyamaran kedua... Dari tepi atap gedung setinggi dua puluh lima meter, kamu melempar bola lurus ke atas dengan kecepatan awal plus dua puluh meter per detik. Bola naik ke puncak, lalu jatuh melewati atap sampai menghantam tanah di bawah. Berapa total waktu bola melayang di udara?"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06b-correct",
+      "outputPath": "public/audio/phy-06b-vertical/06b-correct.mp3",
+      "screenText": "Luar biasa! Inilah kekuatan konvensi tanda vektor: cukup masukkan Δy = −25 m (posisi akhir 25 m di bawah titik lempar) ke satu persamaan GLBB, langsung ketemu t = 5 detik tanpa perlu memecah soal jadi tahap naik dan turun secara terpisah. Gerak Vertikal tuntas!",
+      "spokenText": "Luar biasa! Inilah kekuatan konvensi tanda vektor... cukup masukkan delta y sama dengan minus dua puluh lima meter ke satu persamaan Ge El Be Be, langsung ketemu t sama dengan lima detik tanpa perlu memecah soal jadi tahap naik dan turun secara terpisah. Gerak Vertikal tuntas!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06b-wrong-4",
+      "outputPath": "public/audio/phy-06b-vertical/06b-wrong-4.mp3",
+      "screenText": "Di t = 4 detik, bola baru kembali melewati ketinggian atap gedung (y = 25 m), belum jatuh sampai ke tanah di bawahnya! Masih perlu waktu ekstra untuk turun 25 m lagi.",
+      "spokenText": "Di empat detik, bola baru kembali melewati ketinggian atap gedung di dua puluh lima meter, belum jatuh sampai ke tanah di bawahnya... Masih perlu waktu ekstra untuk turun dua puluh lima meter lagi!"
+    },
+    {
+      "batchId": "phy-06b-vertical-part2",
+      "id": "phy-06b-vertical-06b-wrong-3",
+      "outputPath": "public/audio/phy-06b-vertical/06b-wrong-3.mp3",
+      "screenText": "Di t = 3 detik bola bahkan masih di atas ketinggian atap! Masukkan Δy = −25 m dan v₀ = +20 m/s ke persamaan Δy = v₀t − ½gt², lalu faktorkan persamaan kuadratnya.",
+      "spokenText": "Di tiga detik bola bahkan masih di atas ketinggian atap!... Masukkan delta y sama dengan minus dua puluh lima meter dan v nol plus dua puluh meter per detik ke persamaan delta y sama dengan v nol t dikurangi setengah g t kuadrat, lalu faktorkan persamaan kuadratnya!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-01-hook",
+      "outputPath": "public/audio/phy-07-projectile/01-hook.mp3",
+      "screenText": "Di atas tebing setinggi 45 m, Bola A dijatuhkan lurus ke bawah (v₀ = 0), sedangkan di detik yang sama Bola B ditembakkan lurus mendatar ke kanan dengan kecepatan 20 m/s (g = 10 m/s²). Mana yang menyentuh tanah duluan?",
+      "spokenText": "Di atas tebing setinggi empat puluh lima meter, Bola A dijatuhkan lurus ke bawah tanpa dorongan, jadi ve nol sama dengan nol... sedangkan di detik yang sama, Bola B ditembakkan lurus mendatar ke kanan dengan kecepatan dua puluh meter per detik, dengan ge sama dengan sepuluh meter per detik kuadrat. Menurut kamu, mana yang menyentuh tanah duluan?"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-01-correct",
+      "outputPath": "public/audio/phy-07-projectile/01-correct.mp3",
+      "screenText": "Tepat banget! Lihat garis putus-putus horizontal yang menghubungkan kedua bola tiap detik: ketinggian mereka selalu persis sejajar (40 m, 25 m, lalu 0 m pada t = 3 s). Gerak ke samping tidak pernah menghambat maupun mempercepat gerak jatuh—Sumbu X dan Sumbu Y 100% saling bebas!",
+      "spokenText": "Tepat banget! Lihat garis putus-putus horizontal yang menghubungkan kedua bola tiap detik... ketinggian mereka selalu persis sejajar, empat puluh meter, dua puluh lima meter, lalu nol meter pada tiga detik. Gerak ke samping tidak pernah menghambat maupun mempercepat gerak jatuh, karena Sumbu eks dan Sumbu ye seratus persen saling bebas!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-01-wrong-a",
+      "outputPath": "public/audio/phy-07-projectile/01-wrong-a.mp3",
+      "screenText": "Sekilas memang terasa Bola A menempuh jalan lebih pendek! Tapi ingat, gravitasi hanya menarik ke bawah. Kecepatan awal ke bawah Bola A dan Bola B sama-sama 0 m/s—coba lihat lagi siapa yang benar-benar jatuh lebih cepat!",
+      "spokenText": "Sekilas memang terasa Bola A menempuh jalan lebih pendek... Tapi ingat, gravitasi hanya menarik ke bawah. Kecepatan awal ke bawah Bola A dan Bola B sama-sama nol meter per detik. Coba lihat lagi, siapa yang benar-benar jatuh lebih cepat?"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-01-wrong-b",
+      "outputPath": "public/audio/phy-07-projectile/01-wrong-b.mp3",
+      "screenText": "Ditembak kencang ke kanan cuma membuat Bola B mendarat lebih jauh ke samping (60 m), bukan membuatnya melayang lebih lama di udara! Tarikan gravitasi ke bawahnya sama persis dengan Bola A.",
+      "spokenText": "Ditembak kencang ke kanan cuma membuat Bola B mendarat lebih jauh ke samping sebesar enam puluh meter, bukan membuatnya melayang lebih lama di udara... Tarikan gravitasi ke bawahnya sama persis dengan Bola A!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-02-sandbox",
+      "outputPath": "public/audio/phy-07-projectile/02-sandbox.mp3",
+      "screenText": "Bola ditendang miring 25 m/s pada sudut 53° (cos 53° = 0,6 dan sin 53° = 0,8). Nyalakan 2 Senter di Fase A untuk memecah geraknya jadi bayangan X dan Y, lalu geser slider waktu di Fase B untuk melihat bahwa Parabola murni gabungan GLB + Gerak Vertikal!",
+      "spokenText": "Bola ditendang miring dua puluh lima meter per detik pada sudut lima puluh tiga derajat, dengan kos lima puluh tiga derajat nol koma enam, dan sin lima puluh tiga derajat nol koma delapan... Nyalakan dua senter di Fase A untuk memecah geraknya jadi bayangan eks dan bayangan ye, lalu putar atau geser slider waktu di Fase B untuk melihat bahwa Parabola itu murni gabungan Ge El Be dan Gerak Vertikal!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-02-correct",
+      "outputPath": "public/audio/phy-07-projectile/02-correct.mp3",
+      "screenText": "Mantap! Tidak ada rumus parabola baru yang perlu dihafal: bayangan kuning di lantai selalu maju konstan +15 m tiap detik (GLB), sedangkan bayangan merah muda di tembok naik-turun persis seperti Gerak Vertikal (+20 → +10 → 0 → −10 → −20 m/s)!",
+      "spokenText": "Mantap! Tidak ada rumus parabola baru yang perlu kita hafal... bayangan kuning di lantai selalu maju konstan lima belas meter tiap detik seperti Ge El Be, sedangkan bayangan merah muda di tembok naik turun persis seperti Gerak Vertikal, dari plus dua puluh, plus sepuluh, nol, minus sepuluh, sampai minus dua puluh meter per detik!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-02-fallback",
+      "outputPath": "public/audio/phy-07-projectile/02-fallback.mp3",
+      "screenText": "Lihat arah panah gravitasi g: dia selalu menunjuk lurus ke bawah (sepanjang Sumbu Y). Selama kita mengabaikan angin, tidak ada tarikan apa pun ke kiri maupun ke kanan pada Sumbu X, jadi laju mendatar vₓ tetap awet konstan!",
+      "spokenText": "Lihat arah panah gravitasi ge... dia selalu menunjuk lurus ke bawah sepanjang Sumbu ye. Selama kita mengabaikan angin, tidak ada tarikan apa pun ke kiri maupun ke kanan pada Sumbu eks, jadi laju mendatar ve eks tetap awet konstan!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-03-sandbox",
+      "outputPath": "public/audio/phy-07-projectile/03-sandbox.mp3",
+      "screenText": "Pakai bola yang sama (vₓ = 15 m/s dan v₀ᵧ = 20 m/s, g = 10 m/s²). Kita tidak perlu menghafal rumus puncak maupun rumus jarak terjauh—ikuti 3 langkah klik ini untuk menurunkannya langsung dari Gerak Vertikal dan GLB!",
+      "spokenText": "Pakai bola yang sama, ve eks lima belas meter per detik, ve nol ye dua puluh meter per detik, dan ge sama dengan sepuluh meter per detik kuadrat... Kita tidak perlu menghafal rumus puncak maupun rumus jarak terjauh. Ikuti tiga langkah klik ini untuk menurunkannya langsung dari Gerak Vertikal dan Ge El Be!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-03-correct",
+      "outputPath": "public/audio/phy-07-projectile/03-correct.mp3",
+      "screenText": "Gampang banget kan? Dari Sumbu Y ketemu waktu puncak 2 s dan tinggi maksimum 20 m. Karena lintasan simetris, total waktu di udara 4 s—tinggal dikalikan vₓ = 15 m/s di Sumbu X, langsung ketemu jarak terjauh 60 m!",
+      "spokenText": "Gampang banget kan? Dari Sumbu ye, ketemu waktu puncak dua detik dan tinggi maksimum dua puluh meter... Karena lintasan simetris, total waktu di udara empat detik, tinggal dikalikan ve eks lima belas meter per detik di Sumbu eks, langsung ketemu jarak terjauh enam puluh meter!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-04-sandbox",
+      "outputPath": "public/audio/phy-07-projectile/04-sandbox.mp3",
+      "screenText": "Sekarang uji meriam bersudut dengan kecepatan tembak tetap 20 m/s! Tembakkan minimal 3 sudut berbeda (coba 45° dan pasangan sudut yang jumlahnya 90° seperti 30° & 60° atau 15° & 75°) lalu amati titik mendaratnya!",
+      "spokenText": "Sekarang uji meriam bersudut dengan kecepatan tembak tetap dua puluh meter per detik!... Tembakkan minimal tiga sudut berbeda, coba empat puluh lima derajat serta pasangan sudut yang jumlahnya sembilan puluh derajat seperti tiga puluh dan enam puluh derajat, atau lima belas dan tujuh puluh lima derajat, lalu amati titik mendaratnya!"
+    },
+    {
+      "batchId": "phy-07-projectile-part1",
+      "id": "phy-07-projectile-04-correct",
+      "outputPath": "public/audio/phy-07-projectile/04-correct.mp3",
+      "screenText": "Keren! Sudut 45° memberi jarak terjauh maksimum (40,0 m) karena kompromi paling pas antara melayang lama dan maju cepat. Sementara pasangan sudut komplemen yang jumlahnya 90° (30° & 60°, atau 15° & 75°) selalu jatuh di titik mendarat yang persis sama!",
+      "spokenText": "Keren! Sudut empat puluh lima derajat memberi jarak terjauh maksimum empat puluh meter karena kompromi paling pas antara melayang lama dan maju cepat... Sementara pasangan sudut komplemen yang jumlahnya sembilan puluh derajat, seperti tiga puluh dan enam puluh derajat, atau lima belas dan tujuh puluh lima derajat, selalu jatuh di titik mendarat yang persis sama!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-05-spot-flaw",
+      "outputPath": "public/audio/phy-07-projectile/05-spot-flaw.mp3",
+      "screenText": "Foto ini membekukan bola tepat di titik puncak lintasan parabolanya (dengan vₓ = 15 m/s dan g = −10 m/s²). Dua kartu analisis di bawah mengomentari kondisi bola di titik puncak — temukan kartu yang JANGGAL!",
+      "spokenText": "Foto ini membekukan bola tepat di titik puncak lintasan parabolanya, dengan ve eks lima belas meter per detik dan ge sama dengan minus sepuluh meter per detik kuadrat... Dua kartu analisis di bawah mengomentari kondisi bola di titik puncak. Coba kamu temukan kartu yang janggal!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-05-correct",
+      "outputPath": "public/audio/phy-07-projectile/05-correct.mp3",
+      "screenText": "Jeli banget! Di puncak parabola yang nol hanyalah kecepatan vertikalnya (vᵧ = 0). Bola masih melaju penuh ke kanan sebesar vₓ = 15 m/s—kalau kecepatan totalnya ikut nol, bola itu bakal jatuh lurus tegak ke bawah seperti batu, bukan melengkung mulus!",
+      "spokenText": "Jeli banget! Di puncak parabola, yang nol hanyalah kecepatan vertikalnya, yaitu ve ye sama dengan nol... Bola masih melaju penuh ke kanan sebesar ve eks lima belas meter per detik. Kalau kecepatan totalnya ikut nol, bola itu bakal jatuh lurus tegak ke bawah seperti batu, bukan melengkung mulus!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-05-wrong-honest",
+      "outputPath": "public/audio/phy-07-projectile/05-wrong-honest.mp3",
+      "screenText": "Kartu Kiri justru tepat! Perhatikan panah mendatar vₓ di papan tulis: apakah bola di puncak parabola berhenti maju ke kanan, atau tetap bergerak maju sambil berbalik turun?",
+      "spokenText": "Kartu Kiri justru tepat! Perhatikan panah mendatar ve eks di papan tulis... apakah bola di puncak parabola berhenti maju ke kanan, atau tetap bergerak maju sambil berbalik turun?"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06a-disguise",
+      "outputPath": "public/audio/phy-07-projectile/06a-disguise.mp3",
+      "screenText": "Uji Penyamaran 1: Pesawat kargo terbang lurus mendatar pada ketinggian 80 m dengan kecepatan tetap 50 m/s (g = 10 m/s²). Pilot melepaskan paket bantuan dari pintu kargo (v₀ᵧ = 0, vₓ = 50 m/s). Seberapa jauh sebelum posko target paket harus dilepaskan agar tepat sasaran?",
+      "spokenText": "Uji penyamaran pertama... Pesawat kargo terbang lurus mendatar pada ketinggian delapan puluh meter dengan kecepatan tetap lima puluh meter per detik, dengan ge sama dengan sepuluh meter per detik kuadrat. Pilot melepaskan paket bantuan dari pintu kargo sehingga ve nol ye sama dengan nol, dan ve eks sama dengan lima puluh meter per detik. Seberapa jauh sebelum posko target paket harus dilepaskan agar tepat sasaran?"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06a-correct",
+      "outputPath": "public/audio/phy-07-projectile/06a-correct.mp3",
+      "screenText": "Tepat sasaran! Sumbu Y (jatuh bebas 80 m) menentukan waktu jatuh tepat 4 detik. Selama 4 detik itu paket tetap membawa kecepatan mendatar pesawat 50 m/s, sehingga meluncur maju 200 m dan mendarat persis di posko!",
+      "spokenText": "Tepat sasaran! Dari Sumbu ye jatuh bebas delapan puluh meter, kita dapat te kuadrat sama dengan enam belas, jadi te sama dengan akar enam belas, yaitu empat detik... Selama empat detik itu paket tetap membawa kecepatan mendatar pesawat lima puluh meter per detik, sehingga meluncur maju dua ratus meter dan mendarat persis di posko!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06a-wrong-400",
+      "outputPath": "public/audio/phy-07-projectile/06a-wrong-400.mp3",
+      "screenText": "Waktu jatuhnya ketinggian 80 m bukan 8 detik! Ingat rumus jatuh bebas Δy = −½gt²: bagi 80 dengan 5 dulu menjadi 16, lalu tarik akarnya untuk dapat t = 4 detik!",
+      "spokenText": "Waktu jatuh dari ketinggian delapan puluh meter bukan delapan detik!... Ingat rumus jatuh bebas, bagi delapan puluh dengan lima dulu menjadi enam belas, lalu tarik akar enam belas untuk mendapat te sama dengan empat detik!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06a-wrong-0",
+      "outputPath": "public/audio/phy-07-projectile/06a-wrong-0.mp3",
+      "screenText": "Kalau dilepas tepat di atas target (0 m), paket bakal meleset jauh ke depan! Begitu dilepas dari pesawat yang ngebut 50 m/s, paket ikut membawa kecepatan mendatar 50 m/s ke depan.",
+      "spokenText": "Kalau dilepas tepat di atas target nol meter, paket bakal meleset jauh ke depan!... Begitu dilepas dari pesawat yang ngebut lima puluh meter per detik, paket ikut membawa kecepatan mendatar lima puluh meter per detik ke depan."
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06b-disguise",
+      "outputPath": "public/audio/phy-07-projectile/06b-disguise.mp3",
+      "screenText": "Uji Penyamaran 2: Bola ditendang dari tanah dengan kecepatan awal 25 m/s pada sudut 37° (cos 37° = 0,8 dan sin 37° = 0,6, g = 10 m/s²). Tepat sejauh 20 m di depannya berdiri tembok setinggi 8 m. Apakah bola berhasil melewati atas tembok atau menabrak?",
+      "spokenText": "Uji penyamaran kedua... Bola ditendang dari tanah dengan kecepatan awal dua puluh lima meter per detik pada sudut tiga puluh tujuh derajat, dengan kos tiga puluh tujuh derajat nol koma delapan, sin tiga puluh tujuh derajat nol koma enam, dan ge sama dengan sepuluh meter per detik kuadrat. Tepat sejauh dua puluh meter di depannya berdiri tembok setinggi delapan meter. Apakah bola berhasil melewati atas tembok atau menabrak?"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06b-correct",
+      "outputPath": "public/audio/phy-07-projectile/06b-correct.mp3",
+      "screenText": "Gol indah! Pecah kecepatan awal menjadi vₓ = 20 m/s dan v₀ᵧ = 15 m/s. Untuk menempuh jarak 20 m sampai tembok butuh tepat 1 detik, dan pada t = 1 s ketinggian bola adalah 10 m—lolos 2 m di atas tembok 8 m! Selamat, Wilayah 1 Kinematika resmi tuntas!",
+      "spokenText": "Gol indah! Pecah kecepatan awal menjadi ve eks dua puluh meter per detik dan ve nol ye lima belas meter per detik... Untuk menempuh jarak dua puluh meter sampai tembok butuh tepat satu detik, dan pada satu detik ketinggian bola adalah sepuluh meter, lolos dua meter di atas tembok delapan meter! Selamat, Wilayah satu Kinematika resmi tuntas!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06b-wrong-6",
+      "outputPath": "public/audio/phy-07-projectile/06b-wrong-6.mp3",
+      "screenText": "Cek lagi v₀ᵧ-nya! Karena sudutnya 37°, v₀ᵧ bernilai 15 m/s (dari 25 × 0,6). Di t = 1 s, hitung 15(1) dikurangi ½(10)(1²)—hasilnya jauh di atas 6 m!",
+      "spokenText": "Cek lagi ve nol ye-nya! Karena sudutnya tiga puluh tujuh derajat, ve nol ye bernilai dua puluh lima dikali nol koma enam, sama dengan lima belas meter per detik... Di satu detik, hitung lima belas dikurangi lima, hasilnya jauh di atas enam meter!"
+    },
+    {
+      "batchId": "phy-07-projectile-part2",
+      "id": "phy-07-projectile-06b-wrong-8",
+      "outputPath": "public/audio/phy-07-projectile/06b-wrong-8.mp3",
+      "screenText": "Hampir! Cek lagi pengurangan ½(10)(1²) = 5 m dari 15 m. Bola berada di ketinggian 10 m, bukan 8 m—jadi masih ada celah aman di atas ujung tembok!",
+      "spokenText": "Hampir! Cek lagi pengurangan setengah dikali sepuluh dikali satu kuadrat, yaitu lima meter, dari lima belas meter... Bola berada di ketinggian sepuluh meter, bukan delapan meter, jadi masih ada celah aman di atas ujung tembok!"
+    }
+  ]
+}

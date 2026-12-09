@@ -1,0 +1,48 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Gaya dua puluh newton menarik benda ke kiri atas, alias kuadran dua, dengan sudut tiga puluh tujuh derajat menempel pada sumbu ye... Salah satu catatan papan ini jatuh ke dua jebakan sekaligus. Coba klik kartu yang janggal!
+
+[jeda panjang 3 detik]
+
+Jeli banget! Kartu kanan memaksa eks pakai kos padahal sudut tiga puluh tujuh derajat nempel di sumbu ye, plus lupa tanda minus padahal panahnya condong ke kiri... Yang benar, ef ye sama dengan plus dua puluh kos tiga puluh tujuh derajat yaitu plus enam belas newton, dan ef eks sama dengan minus dua puluh sin tiga puluh tujuh derajat yaitu minus dua belas newton.
+
+[jeda panjang 3 detik]
+
+Cek pelan-pelan kartu kiri... sudut tiga puluh tujuh derajat menempel di sumbu ye, jadi sisi samping memang ef ye sebesar plus enam belas newton, dan sisi depan itu ef eks ke kiri sebesar minus dua belas newton. Nah, bandingkan dengan kartu kanan!
+
+[jeda panjang 3 detik]
+
+Masuk ke pelabuhan! Dua kapal tunda menarik tongkang raksasa dengan gaya tiga ratus newton dan lima ratus newton membentuk sudut enam puluh derajat, dengan kos enam puluh derajat sama dengan nol koma lima... Berapa total gaya tarik bersih yang dirasakan tongkang?
+
+[jeda panjang 3 detik]
+
+Pas banget! Karena sudut apitnya enam puluh derajat, total tariknya akar dari tiga ratus kuadrat tambah lima ratus kuadrat tambah dua kali tiga ratus kali lima ratus kali nol koma lima, sama dengan akar empat ratus sembilan puluh ribu, yaitu tujuh ratus newton... Suku silang kos enam puluh derajat membantu mendorong ke depan sehingga lebih besar dari Pythagoras biasa!
+
+[jeda panjang 3 detik]
+
+Total delapan ratus newton cuma tercapai kalau kedua kapal menarik persis searah di nol derajat... Karena talinya membuka enam puluh derajat, sebagian tarikan saling menyamping sehingga hasilnya lebih kecil dari delapan ratus newton.
+
+[jeda panjang 3 detik]
+
+Hampir! Angka lima ratus delapan puluh tiga newton itu dari akar tiga ratus kuadrat tambah lima ratus kuadrat, seolah sudut talinya sembilan puluh derajat... Padahal sudutnya lancip enam puluh derajat, jadi masih ada tambahan suku plus dua a be kos enam puluh derajat!
+
+[jeda panjang 3 detik]
+
+Misi terakhir! Drone kurir terbang miring sepuluh meter per detik pada sudut lima puluh tiga derajat dari timur, dengan kos lima puluh tiga derajat sama dengan nol koma enam dan sin lima puluh tiga derajat sama dengan nol koma delapan... Tiba-tiba angin bertiup enam meter per detik dari timur ke barat. Ke mana dan seberapa cepat drone melaju sekarang?
+
+[jeda panjang 3 detik]
+
+Plot twist terpecahkan! Laju miring sepuluh meter per detik di lima puluh tiga derajat pecah jadi plus enam meter per detik ke timur dan plus delapan meter per detik ke utara... Angin minus enam meter per detik dari timur menyapu bersih komponen timurnya sampai nol, jadi drone melaju lurus sempurna ke utara delapan meter per detik!
+
+[jeda panjang 3 detik]
+
+Hati-hati! Jangan langsung kurangi sepuluh kurang enam sama dengan empat meter per detik, karena sepuluh meter per detik itu miring, sedangkan angin enam meter per detik murni mendatar ke barat... Pecah dulu sepuluh meter per detik ke sumbu timur dan utara!
+
+[jeda panjang 3 detik]
+
+Angin enam meter per detik dari timur memang melawan komponen timur drone, tapi besarnya pas enam meter per detik, bukan lebih besar dari enam meter per detik... Cek sisa kecepatan di sumbu timur setelah dikurangi angin!

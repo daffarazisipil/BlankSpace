@@ -1,0 +1,47 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+Di bab sebelumnya kita cuma ketemu gerak yang kecepatannya tetap terus. Tapi di dunia nyata kan nggak selamanya konstan! Pas lampu hijau nyala dan gas mulai ditarik, kecepatan terus berubah tiap detik... Lihat pola spidometer ini: nol detik dua meter per detik, satu detik empat, dua detik enam, tiga detik delapan, empat detik sepuluh meter per detik. Coba tebak, berapa kecepatannya pada detik ke-enam?
+
+[jeda panjang 3 detik]
+
+Tepat! Setiap satu detik, spidometer selalu meloncat naik plus dua meter per detik secara teratur... itulah percepatan, a sama dengan plus dua meter per detik kuadrat. Jadi dari kecepatan awal dua meter per detik, setelah enam detik loncatannya dua kali enam sama dengan dua belas meter per detik, sehingga kecepatannya menjadi empat belas meter per detik. Dari pola inilah Rumus satu Ge El Be Be, v t sama dengan v nol ditambah a kali t, lahir!
+
+[jeda panjang 3 detik]
+
+Hampir! Angka dua belas meter per detik itu baru loncatannya saja, dua kali enam sama dengan dua belas, atau baru sampai detik ke-lima... Jangan lupa, saat t sama dengan nol detik mobil sudah punya kecepatan awal dua meter per detik, dan kita melompat sampai detik ke-enam!
+
+[jeda panjang 3 detik]
+
+Kelewatan satu detik! Dari empat detik yang sepuluh meter per detik menuju enam detik, waktunya cuma bertambah dua detik... berarti hanya ada dua kali loncatan plus dua meter per detik, alias tambah empat, bukan tiga kali!
+
+[jeda panjang 3 detik]
+
+Saat kecepatan naik teratur tiap detik, bagaimana rupa grafiknya?... Plot data spidometer dan hitung kemiringannya di Fase A, bongkar jebakan Grafik Kembar Beda Makna di Fase B, lalu bandingkan ngegas lawan ngerem di Fase C!
+
+[jeda panjang 3 detik]
+
+Mantap! Sekarang trio grafik Ge El Be Be sudah nyambung utuh... kemiringan grafik v terhadap t adalah percepatan a, grafik a terhadap t berbentuk garis mendatar konstan, dan grafik eks terhadap t melengkung karena tiap detik jarak yang ditempuh terus berubah. Ingat, selalu baca label sumbu tegak dulu!
+
+[jeda panjang 3 detik]
+
+Mobil mulai dari empat meter per detik lalu ngegas dua meter per detik kuadrat selama empat detik sampai dua belas meter per detik... Karena kecepatannya berubah terus, kita tidak bisa langsung v kali t, tapi perpindahan tetap sama dengan luas di bawah grafik v terhadap t yang kini berbentuk trapesium! Belah trapesium ini dalam tiga langkah untuk melahirkan Rumus dua.
+
+[jeda panjang 3 detik]
+
+Keren! Rumus delta eks sama dengan v nol kali t ditambah setengah a t kuadrat bukan hafalan yang jatuh dari langit... dia murni penjumlahan luas persegi panjang bawah sebesar enam belas meter ditambah luas segitiga atas sebesar enam belas meter, menjadi tiga puluh dua meter!
+
+[jeda panjang 3 detik]
+
+Lihat sisi tegak segitiga di sebelah kanan... bagian bawahnya mulai di v nol empat meter per detik dan puncaknya berhenti di v t dua belas meter per detik. Selisih tingginya persis total kenaikan kecepatan selama empat detik, yaitu a dikali t, dua kali empat sama dengan delapan meter per detik!
+
+[jeda panjang 3 detik]
+
+Gimana kalau kita tahu kecepatan awal, kecepatan akhir, dan percepatannya, tapi stopwatch-nya rusak sehingga waktu t tidak diketahui?... Ratakan atap trapesiumnya lalu usir variabel t untuk melahirkan Rumus tiga!
+
+[jeda panjang 3 detik]
+
+Berhasil! Dengan meratakan atap trapesium menjadi kecepatan rata-rata lalu mengganti t memakai Rumus satu, lahirlah Rumus tiga: v t kuadrat sama dengan v nol kuadrat ditambah dua a delta eks... Senjata andalan saat soal sama sekali tidak menyebut waktu!

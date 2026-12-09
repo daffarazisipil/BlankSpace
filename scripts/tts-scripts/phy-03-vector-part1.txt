@@ -1,0 +1,44 @@
+STYLE INSTRUCTIONS (tempel ke kolom Style Instructions di Google AI Studio):
+Bicara dengan bahasa Indonesia yang santai, hangat, dan akrab seperti teman pintar yang lagi menjelaskan di papan tulis. Tempo natural, jangan terdengar seperti penyiar berita. SANGAT PENTING: setiap bertemu tanda [jeda panjang 3 detik] atau baris pemisah ===, berhenti diam sepenuhnya sekitar 3 detik tanpa bersuara sebelum lanjut ke paragraf berikutnya.
+
+======================================================================
+NASKAH (tempel SEMUA teks di bawah garis ini ke kolom teks utama TTS):
+======================================================================
+
+Oke, lupakan dulu rumus yang bikin pusing... Kamu lagi dayung perahu, pengin lurus nyebrang ke dermaga di depan, tapi arus sungainya deras banget ke kanan. Kalau moncong perahumu lurus aja, kira-kira bakal mendarat di mana?
+
+[jeda panjang 3 detik]
+
+Nah, kebayang kan! Kamu dorong lurus ke atas, tapi airnya ikut dorong ke kanan, jadinya melenceng miring... Di alam nyata, kita nggak bisa cuma peduli seberapa kuat dorongannya, tapi juga ke mana arahnya.
+
+[jeda panjang 3 detik]
+
+Masuk akal sih karena kamu dayung lurus... Tapi coba lihat deh, selama kamu mendayung, air di bawah perahumu ikut jalan ke kanan, persis kayak jalan lurus di atas eskalator samping. Pasti ikut keseret miring, kan?
+
+[jeda panjang 3 detik]
+
+Eh, tunggu dulu... coba lihat arah aliran airnya. Arusnya kan mendorong ke kanan, bukan ke kiri. Coba klik sekali lagi, ke arah mana perahumu bakal keseret.
+
+[jeda panjang 3 detik]
+
+Biar gampang dilihat mata, dorongan atau kecepatan tadi kita gambar pakai anak panah... Kalau kecepatan sepuluh ke kanan panjangnya dua kotak, coba seret ujung panah di bawah, supaya jadi dua puluh ke kiri.
+
+[jeda panjang 3 detik]
+
+Pas banget! Panjang panah nunjukin seberapa besar nilainya, sementara ujung lancipnya nunjukin ke mana arahnya... Kalau arahnya dibalik ke kiri, di matematika nanti kita cukup kasih tanda minus.
+
+[jeda panjang 3 detik]
+
+Panjangnya udah cakep nih, pas dua kali lipat! Cuma arahnya masih ke kanan... coba balik seret ke sebelah kiri.
+
+[jeda panjang 3 detik]
+
+Arahnya udah bener ke kiri, tapi panjangnya belum konsisten... Kalau sepuluh itu dua kotak, berarti dua puluh harus sepanjang berapa kotak?
+
+[jeda panjang 3 detik]
+
+Coba seret ujung panah ke sebelah kiri dulu, lalu hitung panjangnya... Ingat patokan di atas, tiap sepuluh nilainya dua kotak.
+
+[jeda panjang 3 detik]
+
+Sekarang, kita rusak aturan waktu sekolah dasar dulu... Ada peti didorong dua orang, satu tenaganya empat ke kanan, satu lagi tiga. Coba putar arah orang kedua, sampai kamu nemu gimana empat dan tiga bisa menghasilkan tujuh, satu, dan lima.
